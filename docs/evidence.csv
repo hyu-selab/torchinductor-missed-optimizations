@@ -1,0 +1,102 @@
+study,unit,model_or_pattern,scope,source,analysis,method,generated,archived_computation
+baseline,tv00,mobilenet_v3_large,full inference,outputs/survey/raw/tv00/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,timm00,deit_tiny_patch16_224.fb_in1k,full inference,outputs/survey/raw/timm00/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,hf00,google/mobilebert-uncased,full inference,outputs/survey/raw/hf00/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,tv01,resnet18,full inference,outputs/survey/raw/tv01/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,timm01,mobilevit_xxs.cvnets_in1k,full inference,outputs/survey/raw/timm01/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,hf01,tiiuae/falcon-rw-1b,full inference,outputs/survey/raw/hf01/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,tv02,shufflenet_v2_x1_0,full inference,outputs/survey/raw/tv02/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,timm02,lcnet_050.ra2_in1k,full inference,outputs/survey/raw/timm02/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,hf02,google-t5/t5-small,full inference,outputs/survey/raw/hf02/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,tv03,efficientnet_b0,full inference,outputs/survey/raw/tv03/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,timm03,vit_tiny_patch16_224.augreg_in21k_ft_in1k,full inference,outputs/survey/raw/timm03/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,hf03,YituTech/conv-bert-small,full inference,outputs/survey/raw/hf03/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,tv04,regnet_y_400mf,full inference,outputs/survey/raw/tv04/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,timm04,tiny_vit_5m_224.in1k,full inference,outputs/survey/raw/timm04/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,hf04,prajjwal1/bert-tiny,full inference,outputs/survey/retry/hf04/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,tv05,squeezenet1_1,full inference,outputs/survey/raw/tv05/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,timm05,convnext_atto.d2_in1k,full inference,outputs/survey/raw/timm05/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,hf05,google/electra-small-discriminator,full inference,outputs/survey/raw/hf05/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,tv06,mobilenet_v3_small,full inference,outputs/survey/raw/tv06/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,timm06,efficientformerv2_s0.snap_dist_in1k,full inference,outputs/survey/raw/timm06/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,hf06,albert/albert-base-v2,full inference,outputs/survey/raw/hf06/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,tv07,alexnet,full inference,outputs/survey/raw/tv07/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,timm07,edgenext_xx_small.in1k,full inference,outputs/survey/raw/timm07/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,hf07,distilbert/distilgpt2,full inference,outputs/survey/raw/hf07/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,tv08,densenet121,full inference,outputs/survey/retry/tv08/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,timm08,ghostnet_100.in1k,full inference,outputs/survey/raw/timm08/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,hf08,facebook/bart-base,full inference,outputs/survey/raw/hf08/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,tv09,resnext50_32x4d,full inference,outputs/survey/raw/tv09/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,timm09,repghostnet_050.in1k,full inference,outputs/survey/raw/timm09/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,hf09,Helsinki-NLP/opus-mt-en-de,full inference,outputs/survey/raw/hf09/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,tv10,resnet34,full inference,outputs/survey/raw/tv10/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,timm10,semnasnet_075.rmsp_in1k,full inference,outputs/survey/raw/timm10/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,hf10,HuggingFaceTB/SmolLM2-135M,full inference,outputs/survey/raw/hf10/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,tv11,mobilenet_v2,full inference,outputs/survey/raw/tv11/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,timm11,cait_xxs24_224.fb_dist_in1k,full inference,outputs/survey/raw/timm11/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,hf11,EleutherAI/pythia-70m,full inference,outputs/survey/raw/hf11/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,tv12,efficientnet_b1,full inference,outputs/survey/raw/tv12/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,timm12,pit_ti_224.in1k,full inference,outputs/survey/raw/timm12/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,hf12,google/bert_uncased_L-4_H-256_A-4,full inference,outputs/survey/raw/hf12/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,tv13,regnet_x_400mf,full inference,outputs/survey/raw/tv13/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,timm13,pvt_v2_b0.in1k,full inference,outputs/survey/raw/timm13/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,hf13,microsoft/Multilingual-MiniLM-L12-H384,full inference,outputs/survey/raw/hf13/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,tv14,mnasnet1_0,full inference,outputs/survey/raw/tv14/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,timm14,mobilevitv2_050.cvnets_in1k,full inference,outputs/survey/raw/timm14/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,hf14,microsoft/deberta-v3-xsmall,full inference,outputs/survey/raw/hf14/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,tv15,googlenet,full inference,outputs/survey/raw/tv15/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,tv16,convnext_tiny,full inference,outputs/survey/raw/tv16/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,tv17,swin_t,full inference,outputs/survey/raw/tv17/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,tv18,shufflenet_v2_x0_5,full inference,outputs/survey/raw/tv18/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+baseline,tv19,squeezenet1_0,full inference,outputs/survey/raw/tv19/status.json,analysis/extended.py,FX scan and stored error counts,build/extended/baseline.csv,VERIFIED
+transformation,tv00-P,P,full inference,outputs/survey/variants/tv00-P/result.json,analysis/extended.py,Event delta and four output comparisons if mapped,build/extended/cases.csv,VERIFIED
+timing,tv00-P,P,request and forward modes,outputs/survey/timing/tv00-P,analysis/extended.py,Paired log ratios of process medians and simultaneous intervals,build/extended/times.csv,VERIFIED
+transformation,hf00-Q,Q,full inference,outputs/survey/variants/hf00-Q/result.json,analysis/extended.py,Event delta and four output comparisons if mapped,build/extended/cases.csv,VERIFIED
+timing,hf00-Q,Q,request and forward modes,outputs/survey/timing/hf00-Q,analysis/extended.py,Paired log ratios of process medians and simultaneous intervals,build/extended/times.csv,VERIFIED
+transformation,hf00-V,V,full inference,outputs/survey/variants/hf00-V/result.json,analysis/extended.py,Event delta and four output comparisons if mapped,build/extended/cases.csv,VERIFIED
+timing,hf00-V,V,request and forward modes,outputs/survey/timing/hf00-V,analysis/extended.py,Paired log ratios of process medians and simultaneous intervals,build/extended/times.csv,VERIFIED
+transformation,hf01-V,V,full inference,outputs/survey/variants/hf01-V/result.json,analysis/extended.py,Event delta and four output comparisons if mapped,build/extended/cases.csv,VERIFIED
+transformation,timm02-P,P,full inference,outputs/survey/variants/timm02-P/result.json,analysis/extended.py,Event delta and four output comparisons if mapped,build/extended/cases.csv,VERIFIED
+timing,timm02-P,P,request and forward modes,outputs/survey/timing/timm02-P,analysis/extended.py,Paired log ratios of process medians and simultaneous intervals,build/extended/times.csv,VERIFIED
+transformation,hf02-V,V,full inference,outputs/survey/variants/hf02-V/result.json,analysis/extended.py,Event delta and four output comparisons if mapped,build/extended/cases.csv,VERIFIED
+timing,hf02-V,V,request and forward modes,outputs/survey/timing/hf02-V,analysis/extended.py,Paired log ratios of process medians and simultaneous intervals,build/extended/times.csv,VERIFIED
+transformation,tv03-P,P,full inference,outputs/survey/variants/tv03-P/result.json,analysis/extended.py,Event delta and four output comparisons if mapped,build/extended/cases.csv,VERIFIED
+timing,tv03-P,P,request and forward modes,outputs/survey/timing/tv03-P,analysis/extended.py,Paired log ratios of process medians and simultaneous intervals,build/extended/times.csv,VERIFIED
+transformation,hf03-V,V,full inference,outputs/survey/variants/hf03-V/result.json,analysis/extended.py,Event delta and four output comparisons if mapped,build/extended/cases.csv,VERIFIED
+timing,hf03-V,V,request and forward modes,outputs/survey/timing/hf03-V,analysis/extended.py,Paired log ratios of process medians and simultaneous intervals,build/extended/times.csv,VERIFIED
+transformation,tv04-P,P,full inference,outputs/survey/variants/tv04-P/result.json,analysis/extended.py,Event delta and four output comparisons if mapped,build/extended/cases.csv,VERIFIED
+timing,tv04-P,P,request and forward modes,outputs/survey/timing/tv04-P,analysis/extended.py,Paired log ratios of process medians and simultaneous intervals,build/extended/times.csv,VERIFIED
+transformation,tv06-P,P,full inference,outputs/survey/variants/tv06-P/result.json,analysis/extended.py,Event delta and four output comparisons if mapped,build/extended/cases.csv,VERIFIED
+timing,tv06-P,P,request and forward modes,outputs/survey/timing/tv06-P,analysis/extended.py,Paired log ratios of process medians and simultaneous intervals,build/extended/times.csv,VERIFIED
+transformation,timm07-V,V,full inference,outputs/survey/variants/timm07-V/result.json,analysis/extended.py,Event delta and four output comparisons if mapped,build/extended/cases.csv,VERIFIED
+transformation,timm08-P,P,full inference,outputs/survey/variants/timm08-P/result.json,analysis/extended.py,Event delta and four output comparisons if mapped,build/extended/cases.csv,VERIFIED
+timing,timm08-P,P,request and forward modes,outputs/survey/timing/timm08-P,analysis/extended.py,Paired log ratios of process medians and simultaneous intervals,build/extended/times.csv,VERIFIED
+transformation,timm09-P,P,full inference,outputs/survey/variants/timm09-P/result.json,analysis/extended.py,Event delta and four output comparisons if mapped,build/extended/cases.csv,VERIFIED
+timing,timm09-P,P,request and forward modes,outputs/survey/timing/timm09-P,analysis/extended.py,Paired log ratios of process medians and simultaneous intervals,build/extended/times.csv,VERIFIED
+transformation,timm10-P,P,full inference,outputs/survey/variants/timm10-P/result.json,analysis/extended.py,Event delta and four output comparisons if mapped,build/extended/cases.csv,VERIFIED
+timing,timm10-P,P,request and forward modes,outputs/survey/timing/timm10-P,analysis/extended.py,Paired log ratios of process medians and simultaneous intervals,build/extended/times.csv,VERIFIED
+transformation,hf10-V,V,full inference,outputs/survey/variants/hf10-V/result.json,analysis/extended.py,Event delta and four output comparisons if mapped,build/extended/cases.csv,VERIFIED
+timing,hf10-V,V,request and forward modes,outputs/survey/timing/hf10-V,analysis/extended.py,Paired log ratios of process medians and simultaneous intervals,build/extended/times.csv,VERIFIED
+transformation,timm11-V,V,full inference,outputs/survey/variants/timm11-V/result.json,analysis/extended.py,Event delta and four output comparisons if mapped,build/extended/cases.csv,VERIFIED
+timing,timm11-V,V,request and forward modes,outputs/survey/timing/timm11-V,analysis/extended.py,Paired log ratios of process medians and simultaneous intervals,build/extended/times.csv,VERIFIED
+transformation,tv12-P,P,full inference,outputs/survey/variants/tv12-P/result.json,analysis/extended.py,Event delta and four output comparisons if mapped,build/extended/cases.csv,VERIFIED
+timing,tv12-P,P,request and forward modes,outputs/survey/timing/tv12-P,analysis/extended.py,Paired log ratios of process medians and simultaneous intervals,build/extended/times.csv,VERIFIED
+transformation,tv17-V,V,full inference,outputs/survey/variants/tv17-V/result.json,analysis/extended.py,Event delta and four output comparisons if mapped,build/extended/cases.csv,VERIFIED
+training,tv00,one SGD step,training,outputs/survey/train/tv00/result.json,analysis/extended.py,Output gradient parameter and buffer violations,build/extended/training_errors.csv,VERIFIED
+training,tv01,one SGD step,training,outputs/survey/train/tv01/result.json,analysis/extended.py,Output gradient parameter and buffer violations,build/extended/training_errors.csv,VERIFIED
+training,hf04,one SGD step,training,outputs/survey/train-retry/hf04/result.json,analysis/extended.py,Output gradient parameter and buffer violations,build/extended/training_errors.csv,VERIFIED
+training,hf11,one SGD step,training,outputs/survey/train/hf11/result.json,analysis/extended.py,Output gradient parameter and buffer violations,build/extended/training_errors.csv,VERIFIED
+supplement,extra input and intervention,see test column,supplemental only,outputs/survey/extra,analysis/replay.py,Supplemental recomputation,build/historical/summary/extra_checks.csv,VERIFIED
+supplement,post hoc time,see test column,supplemental only,outputs/survey/extra,analysis/replay.py,Supplemental recomputation,build/historical/summary/extra_effects.csv,VERIFIED
+supplement,four-image comparisons,see test column,supplemental only,outputs/survey/extra,analysis/replay.py,Supplemental recomputation,build/historical/summary/photos.csv,VERIFIED
+pilot,MobileBERT-QK,see docs/preliminary.md,full forward,outputs/followup/mobile/runs,analysis/preliminary.py,Paired CUDA event times by invocation mode,build/preliminary/effects.csv,VERIFIED
+pilot,MobileNetV3-small,see docs/preliminary.md,full forward,outputs/followup/vision/data,analysis/preliminary.py,Paired CUDA event times by invocation mode,build/preliminary/effects.csv,VERIFIED
+pilot,MobileNetV3-small-b4,see docs/preliminary.md,full forward,outputs/followup/vision_batch4/raw,analysis/preliminary.py,Paired CUDA event times by invocation mode,build/preliminary/effects.csv,VERIFIED
+pilot,ConvBERT-small,see docs/preliminary.md,full forward,outputs/followup/attention/raw,analysis/preliminary.py,Paired CUDA event times by invocation mode,build/preliminary/effects.csv,VERIFIED
+pilot,Falcon-RW-1B-QKV,see docs/preliminary.md,module,outputs/falcon/raw,analysis/preliminary.py,Paired CUDA event times by invocation mode,build/preliminary/effects.csv,VERIFIED
+pilot,Falcon-RW-1B-full,see docs/preliminary.md,full forward,outputs/falcon/raw,analysis/preliminary.py,Paired CUDA event times by invocation mode,build/preliminary/effects.csv,VERIFIED
+pilot,linear,see docs/preliminary.md,pilot specific,outputs/experiment1/raw,analysis/preliminary.py,Archived analysis replay and numerical flags,build/preliminary,VERIFIED
+pilot,activation and RoPE,see docs/preliminary.md,pilot specific,outputs/cases2/raw,analysis/preliminary.py,Archived analysis replay and numerical flags,build/preliminary,VERIFIED
+pilot,MLM and full model,see docs/preliminary.md,pilot specific,outputs/model/runs,analysis/preliminary.py,Archived analysis replay and numerical flags,build/preliminary,VERIFIED
+pilot,sensitivity,see docs/preliminary.md,pilot specific,outputs/model/sensitivity,analysis/preliminary.py,Archived analysis replay and numerical flags,build/preliminary,VERIFIED
+pilot,exploratory screens,see docs/preliminary.md,pilot specific,outputs/followup,analysis/preliminary.py,Archived analysis replay and numerical flags,build/preliminary,VERIFIED

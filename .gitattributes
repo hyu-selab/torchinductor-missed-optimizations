@@ -1,0 +1,3 @@
+* -text
+outputs/** linguist-vendored
+outputs/survey/code/** -linguist-vendored
