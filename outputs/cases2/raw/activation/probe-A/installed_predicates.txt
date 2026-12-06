@@ -1,0 +1,79 @@
+/artifact/work/venv/lib/python3.14/site-packages/torch/_inductor/ir.py:11237
+    def should_realize_on_reuse(self, users: int, *, graph_reuse: bool = True) -> bool:
+        """
+        A heuristic to decide if we should realize a tensor
+        that is used multiple times.
+        """
+        if users > 1 and isinstance(self.data, (Pointwise, Reduction)):
+            opcount = self.data.inner_fn_opcount()
+            if "inline_asm_elementwise" in opcount.used_ops:
+                return True
+            if is_cpu(self.data):
+                # Heuristic for realizing reused result of heavy ops on cpu
+                heavy_ops = [
+                    "exp",
+                    "log",
+                    "log10",
+                    "log1p",
+                    "log2",
+                    "sigmoid",
+                    "tanh",
+                ]
+                if any(x in opcount.used_ops for x in heavy_ops):
+                    return True
+                realize_threshold = self.data.get_realize_opcount_threshold()
+                if (
+                    isinstance(self.data, Pointwise)
+                    and graph_reuse
+                    and users > config.realize_opusers_threshold
+                    and opcount.num_ops > max(0, realize_threshold - 2)
+                ):
+                    return True
+            if self.has_large_inner_fn():
+                return True
+            return graph_reuse and self.num_reads() > config.realize_reads_threshold
+        return False
+
+/artifact/work/venv/lib/python3.14/site-packages/torch/_inductor/ir.py:1189
+    def has_large_inner_fn(self, threshold: int | None = None) -> bool:
+        return self.inner_fn_opcount().num_ops > self.get_realize_opcount_threshold(
+            threshold
+        )
+
+/artifact/work/venv/lib/python3.14/site-packages/torch/_inductor/ir.py:11212
+    def has_exceeded_max_reads(self) -> bool:
+        realize_acc_reads_threshold = config.realize_acc_reads_threshold
+        if realize_acc_reads_threshold is None:
+            if is_cpu(self.data):
+                realize_acc_reads_threshold = config.realize_cpu_acc_reads_threshold
+            else:
+                realize_acc_reads_threshold = (
+                    config._realize_acc_reads_threshold_default
+                )
+        else:
+            if not isinstance(realize_acc_reads_threshold, int):
+                raise AssertionError(
+                    f"expected int realize_acc_reads_threshold, got {type(realize_acc_reads_threshold)}"
+                )
+        return isinstance(self.data, Pointwise) and (
+            self.num_reads() > realize_acc_reads_threshold
+            or self.has_large_inner_fn()
+            or (
+                config.realize_acc_reads_size_threshold is not None
+                and self.has_accumulated_enough_reads_by_size(
+                    config.realize_acc_reads_size_threshold
+                )
+            )
+        )
+
+/artifact/work/venv/lib/python3.14/site-packages/torch/_inductor/ir.py:11183
+    def realize_hint(self) -> None:
+        """
+        Called on buffers we expect to be forced to realize later.
+        """
+        if (
+            isinstance(self.data, (Pointwise, Reduction))
+            and self.data.inner_fn_opcount().nontrivial_read_count > 1
+        ):
+            self.realize()
+

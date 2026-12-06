@@ -1,0 +1,42 @@
+{
+  "issue203230": {
+    "title": "[Inductor] Reconvergent where/mul uses prematurely materialize cheap Pointwise producers",
+    "html_url": "https://github.com/pytorch/pytorch/issues/203230",
+    "state": "open",
+    "updated_at": "2026-11-03T15:34:22Z",
+    "created_at": "2026-11-03T15:31:14Z"
+  },
+  "issue203231": {
+    "title": "[Inductor] Result reshape blocks profitable mm+bias\u2192addmm candidates for FP32 3-D linear expressions",
+    "html_url": "https://github.com/pytorch/pytorch/issues/203231",
+    "state": "open",
+    "updated_at": "2026-11-03T15:33:56Z",
+    "created_at": "2026-11-03T15:31:21Z"
+  },
+  "issue203232": {
+    "title": "[Inductor] RoPE real-pair cat/view chain crosses the opcount realization threshold and adds avoidable kernels",
+    "html_url": "https://github.com/pytorch/pytorch/issues/203232",
+    "state": "open",
+    "updated_at": "2026-11-20T11:13:51Z",
+    "created_at": "2026-11-03T15:31:31Z"
+  },
+  "pr19830": {
+    "title": "[Perf][fp8] Use CustomOp abstraction for fp8 quant for better perf",
+    "html_url": "https://github.com/vllm-project/vllm/pull/19830",
+    "state": "closed",
+    "updated_at": "2025-07-11T04:56:29Z",
+    "created_at": "2025-06-19T02:23:00Z",
+    "base_commit": "b854321ffe50fd04c6b1ac58eecdab4caf5b4295",
+    "head_commit": "47a25b5cc1b694c6c6650ed613abf212881e02cf",
+    "merge_commit": "31d5c1797f320b2f407c893673330b3a8766ae47",
+    "merged_at": "2025-07-11T04:56:28Z"
+  },
+  "sha256": {
+    "pr19830.json": "a8acd601786a074f19fc4012c0ef4b3c59cad6bf95a452f63466f44810188f79",
+    "issue203232_comments.json": "e573ff13096c125c1f68d4a535c125aa8c400a03fc44028f7150a4b3b18223f1",
+    "issue203232.json": "a4e3a5f76ac1481512752a2990489f19e2abba4e258fe06e920d517bb96c6ccb",
+    "issue203230.json": "1c62976eed2bf4dfe2b90a73e56491cc9fe412183cdbc2133f45ce75ad0e19e2",
+    "issue203231.json": "dbb7559982c7fea641e3bb16405004bb0c45475a1a11c76d430bfb4137cad31c",
+    "pr19830_files.json": "aaf5bef9ecb6abb62826df5821eaf35ff91527f6c8272cba5c6ee9f2cdc0bc62"
+  }
+}

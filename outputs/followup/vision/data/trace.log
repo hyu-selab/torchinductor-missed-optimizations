@@ -1,0 +1,6 @@
+W1202 03:31:18.651000 4092859 torch/_inductor/debug.py:587] [0/0] model__0_inference_0 debug trace: /artifact/outputs/followup/vision/data/trace/trace/B/torchinductor/model__0_inference_0.0
+W1202 03:31:27.931000 4092859 torch/_inductor/debug.py:587] [1/0] model__1_inference_1 debug trace: /artifact/outputs/followup/vision/data/trace/trace/A/torchinductor/model__1_inference_1.1
+USDT:2026-12-02 03:31:29 4092859:4092859 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:31:29 4092859:4092859 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-02 03:31:29 4092859:4092859 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:31:29 4092859:4092859 SyncActivityProfilerHandler.cpp:46] profiler_stop

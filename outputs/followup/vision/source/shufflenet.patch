@@ -1,0 +1,23 @@
+--- a/torchvision/models/shufflenetv2.py
++++ b/torchvision/models/shufflenetv2.py
+@@ -90,16 +90,13 @@
+         return nn.Conv2d(i, o, kernel_size, stride, padding, bias=bias, groups=i)
+ 
+     def forward(self, x: Tensor) -> Tensor:
+         if self.stride == 1:
+-            x1, x2 = x.chunk(2, dim=1)
+-            out = torch.cat((x1, self.branch2(x2)), dim=1)
++            x1,x2=x.chunk(2,dim=1)
++            x2=self.branch2(x2)
+         else:
+-            out = torch.cat((self.branch1(x), self.branch2(x)), dim=1)
+-
+-        out = channel_shuffle(out, 2)
+-
+-        return out
++            x1,x2=self.branch1(x),self.branch2(x)
++        return torch.stack((x1,x2), dim=2).flatten(1,2)
+ 
+ 
+ class ShuffleNetV2(nn.Module):
+     def __init__(

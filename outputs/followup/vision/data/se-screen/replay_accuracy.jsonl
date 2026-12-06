@@ -1,0 +1,4 @@
+{"label": "A", "shape": [1, 1000], "dtype": "torch.float32", "pass_tol": true, "max_abs_finite": 0.0, "max_rel_finite": 0.0, "bits": 0, "elements": 1000, "nonfinite_mismatch": 0}
+{"label": "P", "shape": [1, 1000], "dtype": "torch.float32", "pass_tol": true, "max_abs_finite": 0.0, "max_rel_finite": 0.0, "bits": 0, "elements": 1000, "nonfinite_mismatch": 0}
+{"label": "B", "shape": [1, 1000], "dtype": "torch.float32", "pass_tol": true, "max_abs_finite": 0.0, "max_rel_finite": 0.0, "bits": 0, "elements": 1000, "nonfinite_mismatch": 0}
+{"label": "S", "shape": [1, 1000], "dtype": "torch.float32", "pass_tol": true, "max_abs_finite": 0.0, "max_rel_finite": 0.0, "bits": 0, "elements": 1000, "nonfinite_mismatch": 0}

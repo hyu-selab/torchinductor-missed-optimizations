@@ -1,0 +1,18 @@
+[
+  {
+    "node": "add_1",
+    "target": "aten.add.Tensor",
+    "users": [
+      "aten.relu.default"
+    ],
+    "shape": [
+      2,
+      58,
+      28,
+      28
+    ],
+    "type_before": "Pointwise",
+    "stock": false,
+    "off": false
+  }
+]

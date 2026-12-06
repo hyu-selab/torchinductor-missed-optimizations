@@ -1,0 +1,47 @@
+{
+  "generated_kernels": 6,
+  "check_Ae": {
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 4.0978193283081055e-08,
+    "max_rel_finite": 0.225,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 115698,
+    "different_fraction": 0.8827056884765625,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  "check_same_eager": {
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 4.0978193283081055e-08,
+    "max_rel_finite": 0.225,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 115698,
+    "different_fraction": 0.8827056884765625,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  }
+}

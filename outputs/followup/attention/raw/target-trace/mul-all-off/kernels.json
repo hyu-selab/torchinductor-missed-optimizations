@@ -1,0 +1,2001 @@
+{
+ "events": [
+  {
+   "name": "triton_per_fused_add_embedding_expand_native_layer_norm_slice_0",
+   "us": 1.824,
+   "ts": 5325616398859.559
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 5.728,
+   "ts": 5325616398930.472
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.384,
+   "ts": 5325616398960.424
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.312,
+   "ts": 5325616398966.504
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.416,
+   "ts": 5325616398984.872
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.312,
+   "ts": 5325616398989.544
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_transpose_view_1",
+   "us": 0.864,
+   "ts": 5325616399029.609
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_transpose_view_2",
+   "us": 0.928,
+   "ts": 5325616399062.025
+  },
+  {
+   "name": "void magma_sgemmEx_kernel<float, float, float, false, false, 6, 3, 5, 3, 3>(int, int, int, BatchedTensor, int, BatchedTensor, int, BatchedTensor, int, BatchedTensor, int, int, int, float const*, float const*, float, float, int, cublasLtEpilogue_t, int, void const*, long)",
+   "us": 5.472,
+   "ts": 5325616399090.953
+  },
+  {
+   "name": "triton_per_fused__softmax__to_copy_add_arange_bitwise_and_div_expand_ge_index_new_ones_prepare_softmax_online_scalar_tensor_unsqueeze_view_where_zeros_3",
+   "us": 1.28,
+   "ts": 5325616399125.257
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.416,
+   "ts": 5325616399147.977
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.312,
+   "ts": 5325616399152.681
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_transpose_view_1",
+   "us": 0.896,
+   "ts": 5325616399177.77
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_64x64_8x5_nn_align1>(cutlass_80_simt_sgemm_64x64_8x5_nn_align1::Params)",
+   "us": 5.376,
+   "ts": 5325616399197.066
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.416,
+   "ts": 5325616399211.658
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.312,
+   "ts": 5325616399216.33
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_im2col_transpose_unsqueeze_view_4",
+   "us": 2.624,
+   "ts": 5325616399245.45
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_convolution_transpose_5",
+   "us": 0.928,
+   "ts": 5325616399270.282
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_convolution_transpose_6",
+   "us": 0.864,
+   "ts": 5325616399293.162
+  },
+  {
+   "name": "void at::native::(anonymous namespace)::conv_depthwise2d_forward_kernel_generic<float, int>(torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float const, 3ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<4ul, int>, float const, 4ul, torch::headeronly::DefaultPtrTraits, int>, torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float, 3ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<4ul, int>, float, 4ul, torch::headeronly::DefaultPtrTraits, int>, torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float const, 3ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<4ul, int>, float const, 4ul, torch::headeronly::DefaultPtrTraits, int>, torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float const, 0ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<1ul, int>, float const, 1ul, torch::headeronly::DefaultPtrTraits, int>, bool, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int)",
+   "us": 4.224,
+   "ts": 5325616399357.483
+  },
+  {
+   "name": "triton_poi_fused_convolution_7",
+   "us": 0.896,
+   "ts": 5325616399400.747
+  },
+  {
+   "name": "void implicit_convolve_sgemm<float, float, int, 1024, 5, 5, 3, 3, 3, 1, false, false, true>(int, int, int, float const*, int, float*, float const*, kernel_conv_params, unsigned long long, int, float, float, int, float const*, float const*, bool, bool, int, int)",
+   "us": 10.528,
+   "ts": 5325616399440.779
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_add_addmm_clone_mul_transpose_8",
+   "us": 0.928,
+   "ts": 5325616399481.963
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_32x128_8x5_nn_align1>(cutlass_80_simt_sgemm_32x128_8x5_nn_align1::Params)",
+   "us": 3.168,
+   "ts": 5325616399511.916
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.152,
+   "ts": 5325616399523.596
+  },
+  {
+   "name": "triton_per_fused__unsafe_view_add_prepare_softmax_online_view_9",
+   "us": 1.248,
+   "ts": 5325616399557.228
+  },
+  {
+   "name": "triton_per_fused__softmax__unsafe_view_add_cat_clone_mul_permute_sum_transpose_view_10",
+   "us": 3.68,
+   "ts": 5325616399581.228
+  },
+  {
+   "name": "triton_poi_fused_clone_permute_view_11",
+   "us": 0.832,
+   "ts": 5325616399602.22
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x64_8x5_nn_align1>(cutlass_80_simt_sgemm_128x64_8x5_nn_align1::Params)",
+   "us": 4.96,
+   "ts": 5325616399625.676
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 2.016,
+   "ts": 5325616399630.892
+  },
+  {
+   "name": "triton_per_fused__unsafe_view_add_addmm_native_layer_norm_12",
+   "us": 1.536,
+   "ts": 5325616399658.573
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x64_8x5_nn_align1>(cutlass_80_simt_sgemm_128x64_8x5_nn_align1::Params)",
+   "us": 12.64,
+   "ts": 5325616399679.949
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_gelu_13",
+   "us": 2.24,
+   "ts": 5325616399701.261
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x128_8x4_nn_align1>(cutlass_80_simt_sgemm_128x128_8x4_nn_align1::Params)",
+   "us": 12.192,
+   "ts": 5325616399720.557
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 2.24,
+   "ts": 5325616399733.133
+  },
+  {
+   "name": "triton_per_fused__unsafe_view_add_addmm_convolution_native_layer_norm_transpose_14",
+   "us": 3.392,
+   "ts": 5325616399753.581
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.448,
+   "ts": 5325616399772.461
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.312,
+   "ts": 5325616399777.165
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.384,
+   "ts": 5325616399791.885
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.312,
+   "ts": 5325616399796.525
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_transpose_view_1",
+   "us": 0.864,
+   "ts": 5325616399820.11
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_transpose_view_2",
+   "us": 0.864,
+   "ts": 5325616399840.398
+  },
+  {
+   "name": "void magma_sgemmEx_kernel<float, float, float, false, false, 6, 3, 5, 3, 3>(int, int, int, BatchedTensor, int, BatchedTensor, int, BatchedTensor, int, BatchedTensor, int, int, int, float const*, float const*, float, float, int, cublasLtEpilogue_t, int, void const*, long)",
+   "us": 5.472,
+   "ts": 5325616399858.67
+  },
+  {
+   "name": "triton_per_fused__softmax__to_copy_add_arange_bitwise_and_div_expand_ge_index_new_ones_prepare_softmax_online_scalar_tensor_unsqueeze_view_where_zeros_3",
+   "us": 1.28,
+   "ts": 5325616399883.822
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.448,
+   "ts": 5325616399903.374
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.312,
+   "ts": 5325616399908.078
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_transpose_view_1",
+   "us": 0.896,
+   "ts": 5325616399928.686
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_64x64_8x5_nn_align1>(cutlass_80_simt_sgemm_64x64_8x5_nn_align1::Params)",
+   "us": 5.407,
+   "ts": 5325616399946.063
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.416,
+   "ts": 5325616399960.879
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.312,
+   "ts": 5325616399965.583
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_im2col_transpose_unsqueeze_view_4",
+   "us": 2.464,
+   "ts": 5325616399988.495
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_convolution_transpose_6",
+   "us": 0.928,
+   "ts": 5325616400006.927
+  },
+  {
+   "name": "void at::native::(anonymous namespace)::conv_depthwise2d_forward_kernel_generic<float, int>(torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float const, 3ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<4ul, int>, float const, 4ul, torch::headeronly::DefaultPtrTraits, int>, torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float, 3ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<4ul, int>, float, 4ul, torch::headeronly::DefaultPtrTraits, int>, torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float const, 3ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<4ul, int>, float const, 4ul, torch::headeronly::DefaultPtrTraits, int>, torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float const, 0ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<1ul, int>, float const, 1ul, torch::headeronly::DefaultPtrTraits, int>, bool, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int)",
+   "us": 4.224,
+   "ts": 5325616400034.511
+  },
+  {
+   "name": "triton_poi_fused_convolution_7",
+   "us": 0.896,
+   "ts": 5325616400060.943
+  },
+  {
+   "name": "void implicit_convolve_sgemm<float, float, int, 1024, 5, 5, 3, 3, 3, 1, false, false, true>(int, int, int, float const*, int, float*, float const*, kernel_conv_params, unsigned long long, int, float, float, int, float const*, float const*, bool, bool, int, int)",
+   "us": 10.72,
+   "ts": 5325616400087.535
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_add_addmm_clone_mul_transpose_8",
+   "us": 0.928,
+   "ts": 5325616400116.687
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_32x128_8x5_nn_align1>(cutlass_80_simt_sgemm_32x128_8x5_nn_align1::Params)",
+   "us": 3.2,
+   "ts": 5325616400143.824
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.152,
+   "ts": 5325616400148.624
+  },
+  {
+   "name": "triton_per_fused__unsafe_view_add_prepare_softmax_online_view_9",
+   "us": 1.248,
+   "ts": 5325616400175.28
+  },
+  {
+   "name": "triton_per_fused__softmax__unsafe_view_add_cat_clone_mul_permute_sum_transpose_view_10",
+   "us": 3.776,
+   "ts": 5325616400193.904
+  },
+  {
+   "name": "triton_poi_fused_clone_permute_view_11",
+   "us": 0.832,
+   "ts": 5325616400210.96
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x64_8x5_nn_align1>(cutlass_80_simt_sgemm_128x64_8x5_nn_align1::Params)",
+   "us": 4.96,
+   "ts": 5325616400231.824
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.984,
+   "ts": 5325616400237.04
+  },
+  {
+   "name": "triton_per_fused__unsafe_view_add_addmm_native_layer_norm_12",
+   "us": 1.44,
+   "ts": 5325616400259.632
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x64_8x5_nn_align1>(cutlass_80_simt_sgemm_128x64_8x5_nn_align1::Params)",
+   "us": 12.704,
+   "ts": 5325616400278.897
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_gelu_13",
+   "us": 2.208,
+   "ts": 5325616400297.617
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x128_8x4_nn_align1>(cutlass_80_simt_sgemm_128x128_8x4_nn_align1::Params)",
+   "us": 12.128,
+   "ts": 5325616400315.633
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 2.24,
+   "ts": 5325616400328.145
+  },
+  {
+   "name": "triton_per_fused__unsafe_view_add_addmm_convolution_native_layer_norm_transpose_14",
+   "us": 3.296,
+   "ts": 5325616400354.033
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.48,
+   "ts": 5325616400374.257
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.312,
+   "ts": 5325616400378.993
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.416,
+   "ts": 5325616400394.161
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.312,
+   "ts": 5325616400398.833
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_transpose_view_1",
+   "us": 0.896,
+   "ts": 5325616400424.881
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_transpose_view_2",
+   "us": 0.896,
+   "ts": 5325616400443.473
+  },
+  {
+   "name": "void magma_sgemmEx_kernel<float, float, float, false, false, 6, 3, 5, 3, 3>(int, int, int, BatchedTensor, int, BatchedTensor, int, BatchedTensor, int, BatchedTensor, int, int, int, float const*, float const*, float, float, int, cublasLtEpilogue_t, int, void const*, long)",
+   "us": 5.441,
+   "ts": 5325616400461.713
+  },
+  {
+   "name": "triton_per_fused__softmax__to_copy_add_arange_bitwise_and_div_expand_ge_index_new_ones_prepare_softmax_online_scalar_tensor_unsqueeze_view_where_zeros_3",
+   "us": 1.28,
+   "ts": 5325616400485.458
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.384,
+   "ts": 5325616400504.466
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.312,
+   "ts": 5325616400509.106
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_transpose_view_1",
+   "us": 0.896,
+   "ts": 5325616400528.946
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_64x64_8x5_nn_align1>(cutlass_80_simt_sgemm_64x64_8x5_nn_align1::Params)",
+   "us": 5.44,
+   "ts": 5325616400546.418
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.384,
+   "ts": 5325616400561.362
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.312,
+   "ts": 5325616400566.002
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_im2col_transpose_unsqueeze_view_4",
+   "us": 2.496,
+   "ts": 5325616400587.986
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_convolution_transpose_6",
+   "us": 0.896,
+   "ts": 5325616400606.195
+  },
+  {
+   "name": "void at::native::(anonymous namespace)::conv_depthwise2d_forward_kernel_generic<float, int>(torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float const, 3ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<4ul, int>, float const, 4ul, torch::headeronly::DefaultPtrTraits, int>, torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float, 3ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<4ul, int>, float, 4ul, torch::headeronly::DefaultPtrTraits, int>, torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float const, 3ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<4ul, int>, float const, 4ul, torch::headeronly::DefaultPtrTraits, int>, torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float const, 0ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<1ul, int>, float const, 1ul, torch::headeronly::DefaultPtrTraits, int>, bool, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int)",
+   "us": 4.192,
+   "ts": 5325616400632.883
+  },
+  {
+   "name": "triton_poi_fused_convolution_7",
+   "us": 0.864,
+   "ts": 5325616400658.835
+  },
+  {
+   "name": "void implicit_convolve_sgemm<float, float, int, 1024, 5, 5, 3, 3, 3, 1, false, false, true>(int, int, int, float const*, int, float*, float const*, kernel_conv_params, unsigned long long, int, float, float, int, float const*, float const*, bool, bool, int, int)",
+   "us": 10.496,
+   "ts": 5325616400684.307
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_add_addmm_clone_mul_transpose_8",
+   "us": 0.928,
+   "ts": 5325616400713.523
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_32x128_8x5_nn_align1>(cutlass_80_simt_sgemm_32x128_8x5_nn_align1::Params)",
+   "us": 3.168,
+   "ts": 5325616400739.315
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.152,
+   "ts": 5325616400744.051
+  },
+  {
+   "name": "triton_per_fused__unsafe_view_add_prepare_softmax_online_view_9",
+   "us": 1.216,
+   "ts": 5325616400769.459
+  },
+  {
+   "name": "triton_per_fused__softmax__unsafe_view_add_cat_clone_mul_permute_sum_transpose_view_10",
+   "us": 3.679,
+   "ts": 5325616400787.54
+  },
+  {
+   "name": "triton_poi_fused_clone_permute_view_11",
+   "us": 0.864,
+   "ts": 5325616400803.572
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x64_8x5_nn_align1>(cutlass_80_simt_sgemm_128x64_8x5_nn_align1::Params)",
+   "us": 4.896,
+   "ts": 5325616400824.532
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.952,
+   "ts": 5325616400829.716
+  },
+  {
+   "name": "triton_per_fused__unsafe_view_add_addmm_native_layer_norm_12",
+   "us": 1.504,
+   "ts": 5325616400850.932
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x64_8x5_nn_align1>(cutlass_80_simt_sgemm_128x64_8x5_nn_align1::Params)",
+   "us": 12.608,
+   "ts": 5325616400869.684
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_gelu_13",
+   "us": 2.24,
+   "ts": 5325616400887.604
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x128_8x4_nn_align1>(cutlass_80_simt_sgemm_128x128_8x4_nn_align1::Params)",
+   "us": 12.064,
+   "ts": 5325616400905.588
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 2.24,
+   "ts": 5325616400918.036
+  },
+  {
+   "name": "triton_per_fused__unsafe_view_add_addmm_convolution_native_layer_norm_transpose_14",
+   "us": 3.264,
+   "ts": 5325616400933.493
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.448,
+   "ts": 5325616400950.869
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.312,
+   "ts": 5325616400955.605
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.384,
+   "ts": 5325616400970.421
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.312,
+   "ts": 5325616400975.061
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_transpose_view_1",
+   "us": 0.896,
+   "ts": 5325616400994.165
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_transpose_view_2",
+   "us": 0.928,
+   "ts": 5325616401011.285
+  },
+  {
+   "name": "void magma_sgemmEx_kernel<float, float, float, false, false, 6, 3, 5, 3, 3>(int, int, int, BatchedTensor, int, BatchedTensor, int, BatchedTensor, int, BatchedTensor, int, int, int, float const*, float const*, float, float, int, cublasLtEpilogue_t, int, void const*, long)",
+   "us": 5.472,
+   "ts": 5325616401028.085
+  },
+  {
+   "name": "triton_per_fused__softmax__to_copy_add_arange_bitwise_and_div_expand_ge_index_new_ones_prepare_softmax_online_scalar_tensor_unsqueeze_view_where_zeros_3",
+   "us": 1.28,
+   "ts": 5325616401050.517
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.384,
+   "ts": 5325616401069.269
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.344,
+   "ts": 5325616401073.909
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_transpose_view_1",
+   "us": 0.895,
+   "ts": 5325616401092.918
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_64x64_8x5_nn_align1>(cutlass_80_simt_sgemm_64x64_8x5_nn_align1::Params)",
+   "us": 5.376,
+   "ts": 5325616401109.398
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.352,
+   "ts": 5325616401124.662
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.312,
+   "ts": 5325616401129.302
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_im2col_transpose_unsqueeze_view_4",
+   "us": 2.56,
+   "ts": 5325616401151.414
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_convolution_transpose_6",
+   "us": 0.928,
+   "ts": 5325616401171.35
+  },
+  {
+   "name": "void at::native::(anonymous namespace)::conv_depthwise2d_forward_kernel_generic<float, int>(torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float const, 3ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<4ul, int>, float const, 4ul, torch::headeronly::DefaultPtrTraits, int>, torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float, 3ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<4ul, int>, float, 4ul, torch::headeronly::DefaultPtrTraits, int>, torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float const, 3ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<4ul, int>, float const, 4ul, torch::headeronly::DefaultPtrTraits, int>, torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float const, 0ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<1ul, int>, float const, 1ul, torch::headeronly::DefaultPtrTraits, int>, bool, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int)",
+   "us": 4.16,
+   "ts": 5325616401197.206
+  },
+  {
+   "name": "triton_poi_fused_convolution_7",
+   "us": 0.928,
+   "ts": 5325616401232.631
+  },
+  {
+   "name": "void implicit_convolve_sgemm<float, float, int, 1024, 5, 5, 3, 3, 3, 1, false, false, true>(int, int, int, float const*, int, float*, float const*, kernel_conv_params, unsigned long long, int, float, float, int, float const*, float const*, bool, bool, int, int)",
+   "us": 10.624,
+   "ts": 5325616401262.327
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_add_addmm_clone_mul_transpose_8",
+   "us": 0.928,
+   "ts": 5325616401293.719
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_32x128_8x5_nn_align1>(cutlass_80_simt_sgemm_32x128_8x5_nn_align1::Params)",
+   "us": 3.2,
+   "ts": 5325616401319.895
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.12,
+   "ts": 5325616401324.951
+  },
+  {
+   "name": "triton_per_fused__unsafe_view_add_prepare_softmax_online_view_9",
+   "us": 1.248,
+   "ts": 5325616401363.031
+  },
+  {
+   "name": "triton_per_fused__softmax__unsafe_view_add_cat_clone_mul_permute_sum_transpose_view_10",
+   "us": 3.744,
+   "ts": 5325616401382.167
+  },
+  {
+   "name": "triton_poi_fused_clone_permute_view_11",
+   "us": 0.832,
+   "ts": 5325616401398.871
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x64_8x5_nn_align1>(cutlass_80_simt_sgemm_128x64_8x5_nn_align1::Params)",
+   "us": 4.959,
+   "ts": 5325616401421.976
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 2.017,
+   "ts": 5325616401427.191
+  },
+  {
+   "name": "triton_per_fused__unsafe_view_add_addmm_native_layer_norm_12",
+   "us": 1.504,
+   "ts": 5325616401449.784
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x64_8x5_nn_align1>(cutlass_80_simt_sgemm_128x64_8x5_nn_align1::Params)",
+   "us": 12.672,
+   "ts": 5325616401469.304
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_gelu_13",
+   "us": 2.24,
+   "ts": 5325616401488.76
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x128_8x4_nn_align1>(cutlass_80_simt_sgemm_128x128_8x4_nn_align1::Params)",
+   "us": 12.224,
+   "ts": 5325616401506.648
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 2.272,
+   "ts": 5325616401519.224
+  },
+  {
+   "name": "triton_per_fused__unsafe_view_add_addmm_convolution_native_layer_norm_transpose_14",
+   "us": 3.232,
+   "ts": 5325616401535.896
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.481,
+   "ts": 5325616401554.328
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.344,
+   "ts": 5325616401559.417
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.416,
+   "ts": 5325616401575.257
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.312,
+   "ts": 5325616401579.929
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_transpose_view_1",
+   "us": 0.896,
+   "ts": 5325616401601.721
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_transpose_view_2",
+   "us": 0.896,
+   "ts": 5325616401619.609
+  },
+  {
+   "name": "void magma_sgemmEx_kernel<float, float, float, false, false, 6, 3, 5, 3, 3>(int, int, int, BatchedTensor, int, BatchedTensor, int, BatchedTensor, int, BatchedTensor, int, int, int, float const*, float const*, float, float, int, cublasLtEpilogue_t, int, void const*, long)",
+   "us": 5.472,
+   "ts": 5325616401637.753
+  },
+  {
+   "name": "triton_per_fused__softmax__to_copy_add_arange_bitwise_and_div_expand_ge_index_new_ones_prepare_softmax_online_scalar_tensor_unsqueeze_view_where_zeros_3",
+   "us": 1.248,
+   "ts": 5325616401662.105
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.448,
+   "ts": 5325616401681.017
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.344,
+   "ts": 5325616401685.721
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_transpose_view_1",
+   "us": 0.864,
+   "ts": 5325616401705.465
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_64x64_8x5_nn_align1>(cutlass_80_simt_sgemm_64x64_8x5_nn_align1::Params)",
+   "us": 5.376,
+   "ts": 5325616401721.978
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.417,
+   "ts": 5325616401737.369
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.344,
+   "ts": 5325616401742.042
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_im2col_transpose_unsqueeze_view_4",
+   "us": 2.592,
+   "ts": 5325616401764.026
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_convolution_transpose_6",
+   "us": 0.864,
+   "ts": 5325616401783.194
+  },
+  {
+   "name": "void at::native::(anonymous namespace)::conv_depthwise2d_forward_kernel_generic<float, int>(torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float const, 3ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<4ul, int>, float const, 4ul, torch::headeronly::DefaultPtrTraits, int>, torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float, 3ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<4ul, int>, float, 4ul, torch::headeronly::DefaultPtrTraits, int>, torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float const, 3ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<4ul, int>, float const, 4ul, torch::headeronly::DefaultPtrTraits, int>, torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float const, 0ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<1ul, int>, float const, 1ul, torch::headeronly::DefaultPtrTraits, int>, bool, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int)",
+   "us": 4.16,
+   "ts": 5325616401809.562
+  },
+  {
+   "name": "triton_poi_fused_convolution_7",
+   "us": 0.896,
+   "ts": 5325616401837.21
+  },
+  {
+   "name": "void implicit_convolve_sgemm<float, float, int, 1024, 5, 5, 3, 3, 3, 1, false, false, true>(int, int, int, float const*, int, float*, float const*, kernel_conv_params, unsigned long long, int, float, float, int, float const*, float const*, bool, bool, int, int)",
+   "us": 10.497,
+   "ts": 5325616401862.778
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_add_addmm_clone_mul_transpose_8",
+   "us": 0.928,
+   "ts": 5325616401891.291
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_32x128_8x5_nn_align1>(cutlass_80_simt_sgemm_32x128_8x5_nn_align1::Params)",
+   "us": 3.168,
+   "ts": 5325616401917.947
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.152,
+   "ts": 5325616401922.651
+  },
+  {
+   "name": "triton_per_fused__unsafe_view_add_prepare_softmax_online_view_9",
+   "us": 1.248,
+   "ts": 5325616401947.771
+  },
+  {
+   "name": "triton_per_fused__softmax__unsafe_view_add_cat_clone_mul_permute_sum_transpose_view_10",
+   "us": 3.712,
+   "ts": 5325616401965.883
+  },
+  {
+   "name": "triton_poi_fused_clone_permute_view_11",
+   "us": 0.832,
+   "ts": 5325616401981.179
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x64_8x5_nn_align1>(cutlass_80_simt_sgemm_128x64_8x5_nn_align1::Params)",
+   "us": 4.992,
+   "ts": 5325616402001.883
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.984,
+   "ts": 5325616402007.131
+  },
+  {
+   "name": "triton_per_fused__unsafe_view_add_addmm_native_layer_norm_12",
+   "us": 1.504,
+   "ts": 5325616402028.091
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x64_8x5_nn_align1>(cutlass_80_simt_sgemm_128x64_8x5_nn_align1::Params)",
+   "us": 12.64,
+   "ts": 5325616402047.067
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_gelu_13",
+   "us": 2.208,
+   "ts": 5325616402065.148
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x128_8x4_nn_align1>(cutlass_80_simt_sgemm_128x128_8x4_nn_align1::Params)",
+   "us": 12.096,
+   "ts": 5325616402082.684
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 2.24,
+   "ts": 5325616402095.164
+  },
+  {
+   "name": "triton_per_fused__unsafe_view_add_addmm_convolution_native_layer_norm_transpose_14",
+   "us": 3.36,
+   "ts": 5325616402109.82
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.448,
+   "ts": 5325616402128.22
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.312,
+   "ts": 5325616402132.956
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.32,
+   "ts": 5325616402147.644
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.312,
+   "ts": 5325616402152.252
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_transpose_view_1",
+   "us": 0.896,
+   "ts": 5325616402172.156
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_transpose_view_2",
+   "us": 0.928,
+   "ts": 5325616402188.924
+  },
+  {
+   "name": "void magma_sgemmEx_kernel<float, float, float, false, false, 6, 3, 5, 3, 3>(int, int, int, BatchedTensor, int, BatchedTensor, int, BatchedTensor, int, BatchedTensor, int, int, int, float const*, float const*, float, float, int, cublasLtEpilogue_t, int, void const*, long)",
+   "us": 5.472,
+   "ts": 5325616402206.205
+  },
+  {
+   "name": "triton_per_fused__softmax__to_copy_add_arange_bitwise_and_div_expand_ge_index_new_ones_prepare_softmax_online_scalar_tensor_unsqueeze_view_where_zeros_3",
+   "us": 1.28,
+   "ts": 5325616402228.509
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.48,
+   "ts": 5325616402246.589
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.312,
+   "ts": 5325616402251.325
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_transpose_view_1",
+   "us": 0.896,
+   "ts": 5325616402269.661
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_64x64_8x5_nn_align1>(cutlass_80_simt_sgemm_64x64_8x5_nn_align1::Params)",
+   "us": 5.408,
+   "ts": 5325616402285.949
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.416,
+   "ts": 5325616402300.957
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.312,
+   "ts": 5325616402305.629
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_im2col_transpose_unsqueeze_view_4",
+   "us": 2.56,
+   "ts": 5325616402327.773
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_convolution_transpose_6",
+   "us": 0.896,
+   "ts": 5325616402355.389
+  },
+  {
+   "name": "void at::native::(anonymous namespace)::conv_depthwise2d_forward_kernel_generic<float, int>(torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float const, 3ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<4ul, int>, float const, 4ul, torch::headeronly::DefaultPtrTraits, int>, torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float, 3ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<4ul, int>, float, 4ul, torch::headeronly::DefaultPtrTraits, int>, torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float const, 3ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<4ul, int>, float const, 4ul, torch::headeronly::DefaultPtrTraits, int>, torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float const, 0ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<1ul, int>, float const, 1ul, torch::headeronly::DefaultPtrTraits, int>, bool, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int)",
+   "us": 4.192,
+   "ts": 5325616402383.582
+  },
+  {
+   "name": "triton_poi_fused_convolution_7",
+   "us": 0.896,
+   "ts": 5325616402414.27
+  },
+  {
+   "name": "void implicit_convolve_sgemm<float, float, int, 1024, 5, 5, 3, 3, 3, 1, false, false, true>(int, int, int, float const*, int, float*, float const*, kernel_conv_params, unsigned long long, int, float, float, int, float const*, float const*, bool, bool, int, int)",
+   "us": 10.56,
+   "ts": 5325616402441.31
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_add_addmm_clone_mul_transpose_8",
+   "us": 0.896,
+   "ts": 5325616402470.782
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_32x128_8x5_nn_align1>(cutlass_80_simt_sgemm_32x128_8x5_nn_align1::Params)",
+   "us": 3.168,
+   "ts": 5325616402498.046
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.152,
+   "ts": 5325616402502.75
+  },
+  {
+   "name": "triton_per_fused__unsafe_view_add_prepare_softmax_online_view_9",
+   "us": 1.248,
+   "ts": 5325616402529.471
+  },
+  {
+   "name": "triton_per_fused__softmax__unsafe_view_add_cat_clone_mul_permute_sum_transpose_view_10",
+   "us": 3.776,
+   "ts": 5325616402547.903
+  },
+  {
+   "name": "triton_poi_fused_clone_permute_view_11",
+   "us": 0.864,
+   "ts": 5325616402564.319
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x64_8x5_nn_align1>(cutlass_80_simt_sgemm_128x64_8x5_nn_align1::Params)",
+   "us": 4.96,
+   "ts": 5325616402585.855
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 2.048,
+   "ts": 5325616402598.719
+  },
+  {
+   "name": "triton_per_fused__unsafe_view_add_addmm_native_layer_norm_12",
+   "us": 1.504,
+   "ts": 5325616402622.559
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x64_8x5_nn_align1>(cutlass_80_simt_sgemm_128x64_8x5_nn_align1::Params)",
+   "us": 12.672,
+   "ts": 5325616402643.871
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_gelu_13",
+   "us": 2.272,
+   "ts": 5325616402662.367
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x128_8x4_nn_align1>(cutlass_80_simt_sgemm_128x128_8x4_nn_align1::Params)",
+   "us": 12.161,
+   "ts": 5325616402679.615
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 2.303,
+   "ts": 5325616402692.16
+  },
+  {
+   "name": "triton_per_fused__unsafe_view_add_addmm_convolution_native_layer_norm_transpose_14",
+   "us": 3.264,
+   "ts": 5325616402711.264
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.48,
+   "ts": 5325616402729.568
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.312,
+   "ts": 5325616402734.304
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.352,
+   "ts": 5325616402748.896
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.28,
+   "ts": 5325616402753.536
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_transpose_view_1",
+   "us": 0.928,
+   "ts": 5325616402774.368
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_transpose_view_2",
+   "us": 0.896,
+   "ts": 5325616402792.864
+  },
+  {
+   "name": "void magma_sgemmEx_kernel<float, float, float, false, false, 6, 3, 5, 3, 3>(int, int, int, BatchedTensor, int, BatchedTensor, int, BatchedTensor, int, BatchedTensor, int, int, int, float const*, float const*, float, float, int, cublasLtEpilogue_t, int, void const*, long)",
+   "us": 5.441,
+   "ts": 5325616402810.144
+  },
+  {
+   "name": "triton_per_fused__softmax__to_copy_add_arange_bitwise_and_div_expand_ge_index_new_ones_prepare_softmax_online_scalar_tensor_unsqueeze_view_where_zeros_3",
+   "us": 1.248,
+   "ts": 5325616402832.961
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.352,
+   "ts": 5325616402851.361
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.312,
+   "ts": 5325616402856.001
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_transpose_view_1",
+   "us": 0.896,
+   "ts": 5325616402874.689
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_64x64_8x5_nn_align1>(cutlass_80_simt_sgemm_64x64_8x5_nn_align1::Params)",
+   "us": 5.376,
+   "ts": 5325616402890.849
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.416,
+   "ts": 5325616402905.857
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.28,
+   "ts": 5325616402910.529
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_im2col_transpose_unsqueeze_view_4",
+   "us": 2.592,
+   "ts": 5325616402932.545
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_convolution_transpose_6",
+   "us": 0.928,
+   "ts": 5325616402952.961
+  },
+  {
+   "name": "void at::native::(anonymous namespace)::conv_depthwise2d_forward_kernel_generic<float, int>(torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float const, 3ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<4ul, int>, float const, 4ul, torch::headeronly::DefaultPtrTraits, int>, torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float, 3ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<4ul, int>, float, 4ul, torch::headeronly::DefaultPtrTraits, int>, torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float const, 3ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<4ul, int>, float const, 4ul, torch::headeronly::DefaultPtrTraits, int>, torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float const, 0ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<1ul, int>, float const, 1ul, torch::headeronly::DefaultPtrTraits, int>, bool, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int)",
+   "us": 4.16,
+   "ts": 5325616402979.009
+  },
+  {
+   "name": "triton_poi_fused_convolution_7",
+   "us": 0.897,
+   "ts": 5325616403010.625
+  },
+  {
+   "name": "void implicit_convolve_sgemm<float, float, int, 1024, 5, 5, 3, 3, 3, 1, false, false, true>(int, int, int, float const*, int, float*, float const*, kernel_conv_params, unsigned long long, int, float, float, int, float const*, float const*, bool, bool, int, int)",
+   "us": 10.56,
+   "ts": 5325616403037.826
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_add_addmm_clone_mul_transpose_8",
+   "us": 0.896,
+   "ts": 5325616403067.138
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_32x128_8x5_nn_align1>(cutlass_80_simt_sgemm_32x128_8x5_nn_align1::Params)",
+   "us": 3.168,
+   "ts": 5325616403093.154
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.12,
+   "ts": 5325616403097.986
+  },
+  {
+   "name": "triton_per_fused__unsafe_view_add_prepare_softmax_online_view_9",
+   "us": 1.248,
+   "ts": 5325616403123.394
+  },
+  {
+   "name": "triton_per_fused__softmax__unsafe_view_add_cat_clone_mul_permute_sum_transpose_view_10",
+   "us": 3.68,
+   "ts": 5325616403141.475
+  },
+  {
+   "name": "triton_poi_fused_clone_permute_view_11",
+   "us": 0.833,
+   "ts": 5325616403157.314
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x64_8x5_nn_align1>(cutlass_80_simt_sgemm_128x64_8x5_nn_align1::Params)",
+   "us": 4.96,
+   "ts": 5325616403177.731
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.952,
+   "ts": 5325616403182.979
+  },
+  {
+   "name": "triton_per_fused__unsafe_view_add_addmm_native_layer_norm_12",
+   "us": 1.504,
+   "ts": 5325616403203.97
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x64_8x5_nn_align1>(cutlass_80_simt_sgemm_128x64_8x5_nn_align1::Params)",
+   "us": 12.608,
+   "ts": 5325616403223.011
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_gelu_13",
+   "us": 2.208,
+   "ts": 5325616403244.611
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x128_8x4_nn_align1>(cutlass_80_simt_sgemm_128x128_8x4_nn_align1::Params)",
+   "us": 12.192,
+   "ts": 5325616403262.691
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 2.272,
+   "ts": 5325616403275.235
+  },
+  {
+   "name": "triton_per_fused__unsafe_view_add_addmm_convolution_native_layer_norm_transpose_14",
+   "us": 3.328,
+   "ts": 5325616403290.211
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.48,
+   "ts": 5325616403307.747
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.312,
+   "ts": 5325616403312.483
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.447,
+   "ts": 5325616403326.756
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.28,
+   "ts": 5325616403331.491
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_transpose_view_1",
+   "us": 0.896,
+   "ts": 5325616403369.188
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_transpose_view_2",
+   "us": 0.896,
+   "ts": 5325616403389.092
+  },
+  {
+   "name": "void magma_sgemmEx_kernel<float, float, float, false, false, 6, 3, 5, 3, 3>(int, int, int, BatchedTensor, int, BatchedTensor, int, BatchedTensor, int, BatchedTensor, int, int, int, float const*, float const*, float, float, int, cublasLtEpilogue_t, int, void const*, long)",
+   "us": 5.472,
+   "ts": 5325616403409.22
+  },
+  {
+   "name": "triton_per_fused__softmax__to_copy_add_arange_bitwise_and_div_expand_ge_index_new_ones_prepare_softmax_online_scalar_tensor_unsqueeze_view_where_zeros_3",
+   "us": 1.28,
+   "ts": 5325616403435.268
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.416,
+   "ts": 5325616403455.332
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.344,
+   "ts": 5325616403460.004
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_transpose_view_1",
+   "us": 0.896,
+   "ts": 5325616403480.164
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_64x64_8x5_nn_align1>(cutlass_80_simt_sgemm_64x64_8x5_nn_align1::Params)",
+   "us": 5.44,
+   "ts": 5325616403496.837
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.415,
+   "ts": 5325616403511.845
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.376,
+   "ts": 5325616403518.789
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_im2col_transpose_unsqueeze_view_4",
+   "us": 2.624,
+   "ts": 5325616403558.021
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_convolution_transpose_6",
+   "us": 0.896,
+   "ts": 5325616403575.781
+  },
+  {
+   "name": "void at::native::(anonymous namespace)::conv_depthwise2d_forward_kernel_generic<float, int>(torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float const, 3ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<4ul, int>, float const, 4ul, torch::headeronly::DefaultPtrTraits, int>, torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float, 3ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<4ul, int>, float, 4ul, torch::headeronly::DefaultPtrTraits, int>, torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float const, 3ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<4ul, int>, float const, 4ul, torch::headeronly::DefaultPtrTraits, int>, torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float const, 0ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<1ul, int>, float const, 1ul, torch::headeronly::DefaultPtrTraits, int>, bool, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int)",
+   "us": 4.224,
+   "ts": 5325616403601.669
+  },
+  {
+   "name": "triton_poi_fused_convolution_7",
+   "us": 0.896,
+   "ts": 5325616403626.981
+  },
+  {
+   "name": "void implicit_convolve_sgemm<float, float, int, 1024, 5, 5, 3, 3, 3, 1, false, false, true>(int, int, int, float const*, int, float*, float const*, kernel_conv_params, unsigned long long, int, float, float, int, float const*, float const*, bool, bool, int, int)",
+   "us": 10.656,
+   "ts": 5325616403655.494
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_add_addmm_clone_mul_transpose_8",
+   "us": 0.928,
+   "ts": 5325616403685.414
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_32x128_8x5_nn_align1>(cutlass_80_simt_sgemm_32x128_8x5_nn_align1::Params)",
+   "us": 3.2,
+   "ts": 5325616403711.462
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.152,
+   "ts": 5325616403715.91
+  },
+  {
+   "name": "triton_per_fused__unsafe_view_add_prepare_softmax_online_view_9",
+   "us": 1.248,
+   "ts": 5325616403741.094
+  },
+  {
+   "name": "triton_per_fused__softmax__unsafe_view_add_cat_clone_mul_permute_sum_transpose_view_10",
+   "us": 3.68,
+   "ts": 5325616403758.534
+  },
+  {
+   "name": "triton_poi_fused_clone_permute_view_11",
+   "us": 0.864,
+   "ts": 5325616403775.59
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x64_8x5_nn_align1>(cutlass_80_simt_sgemm_128x64_8x5_nn_align1::Params)",
+   "us": 4.96,
+   "ts": 5325616403797.319
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.984,
+   "ts": 5325616403802.567
+  },
+  {
+   "name": "triton_per_fused__unsafe_view_add_addmm_native_layer_norm_12",
+   "us": 1.472,
+   "ts": 5325616403823.783
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x64_8x5_nn_align1>(cutlass_80_simt_sgemm_128x64_8x5_nn_align1::Params)",
+   "us": 12.641,
+   "ts": 5325616403842.598
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_gelu_13",
+   "us": 2.304,
+   "ts": 5325616403862.567
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x128_8x4_nn_align1>(cutlass_80_simt_sgemm_128x128_8x4_nn_align1::Params)",
+   "us": 12.128,
+   "ts": 5325616403880.199
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 2.208,
+   "ts": 5325616403892.711
+  },
+  {
+   "name": "triton_per_fused__unsafe_view_add_addmm_convolution_native_layer_norm_transpose_14",
+   "us": 3.232,
+   "ts": 5325616403907.655
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.448,
+   "ts": 5325616403925.607
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.312,
+   "ts": 5325616403930.343
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.416,
+   "ts": 5325616403944.807
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.28,
+   "ts": 5325616403949.511
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_transpose_view_1",
+   "us": 0.896,
+   "ts": 5325616403969.415
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_transpose_view_2",
+   "us": 0.928,
+   "ts": 5325616403985.48
+  },
+  {
+   "name": "void magma_sgemmEx_kernel<float, float, float, false, false, 6, 3, 5, 3, 3>(int, int, int, BatchedTensor, int, BatchedTensor, int, BatchedTensor, int, BatchedTensor, int, int, int, float const*, float const*, float, float, int, cublasLtEpilogue_t, int, void const*, long)",
+   "us": 5.472,
+   "ts": 5325616404002.568
+  },
+  {
+   "name": "triton_per_fused__softmax__to_copy_add_arange_bitwise_and_div_expand_ge_index_new_ones_prepare_softmax_online_scalar_tensor_unsqueeze_view_where_zeros_3",
+   "us": 1.248,
+   "ts": 5325616404024.712
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.416,
+   "ts": 5325616404042.76
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.344,
+   "ts": 5325616404047.432
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_transpose_view_1",
+   "us": 0.896,
+   "ts": 5325616404065.928
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_64x64_8x5_nn_align1>(cutlass_80_simt_sgemm_64x64_8x5_nn_align1::Params)",
+   "us": 5.376,
+   "ts": 5325616404081.736
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.416,
+   "ts": 5325616404096.52
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.312,
+   "ts": 5325616404101.192
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_im2col_transpose_unsqueeze_view_4",
+   "us": 2.592,
+   "ts": 5325616404123.369
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_convolution_transpose_6",
+   "us": 0.895,
+   "ts": 5325616404140.905
+  },
+  {
+   "name": "void at::native::(anonymous namespace)::conv_depthwise2d_forward_kernel_generic<float, int>(torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float const, 3ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<4ul, int>, float const, 4ul, torch::headeronly::DefaultPtrTraits, int>, torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float, 3ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<4ul, int>, float, 4ul, torch::headeronly::DefaultPtrTraits, int>, torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float const, 3ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<4ul, int>, float const, 4ul, torch::headeronly::DefaultPtrTraits, int>, torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float const, 0ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<1ul, int>, float const, 1ul, torch::headeronly::DefaultPtrTraits, int>, bool, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int)",
+   "us": 4.192,
+   "ts": 5325616404166.313
+  },
+  {
+   "name": "triton_poi_fused_convolution_7",
+   "us": 0.896,
+   "ts": 5325616404191.145
+  },
+  {
+   "name": "void implicit_convolve_sgemm<float, float, int, 1024, 5, 5, 3, 3, 3, 1, false, false, true>(int, int, int, float const*, int, float*, float const*, kernel_conv_params, unsigned long long, int, float, float, int, float const*, float const*, bool, bool, int, int)",
+   "us": 10.528,
+   "ts": 5325616404216.009
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_add_addmm_clone_mul_transpose_8",
+   "us": 0.928,
+   "ts": 5325616404243.337
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_32x128_8x5_nn_align1>(cutlass_80_simt_sgemm_32x128_8x5_nn_align1::Params)",
+   "us": 3.2,
+   "ts": 5325616404269.129
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.152,
+   "ts": 5325616404274.185
+  },
+  {
+   "name": "triton_per_fused__unsafe_view_add_prepare_softmax_online_view_9",
+   "us": 1.249,
+   "ts": 5325616404298.601
+  },
+  {
+   "name": "triton_per_fused__softmax__unsafe_view_add_cat_clone_mul_permute_sum_transpose_view_10",
+   "us": 3.712,
+   "ts": 5325616404317.546
+  },
+  {
+   "name": "triton_poi_fused_clone_permute_view_11",
+   "us": 0.864,
+   "ts": 5325616404333.034
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x64_8x5_nn_align1>(cutlass_80_simt_sgemm_128x64_8x5_nn_align1::Params)",
+   "us": 4.96,
+   "ts": 5325616404364.618
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 2.016,
+   "ts": 5325616404369.834
+  },
+  {
+   "name": "triton_per_fused__unsafe_view_add_addmm_native_layer_norm_12",
+   "us": 1.472,
+   "ts": 5325616404398.922
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x64_8x5_nn_align1>(cutlass_80_simt_sgemm_128x64_8x5_nn_align1::Params)",
+   "us": 12.737,
+   "ts": 5325616404420.202
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_gelu_13",
+   "us": 2.208,
+   "ts": 5325616404439.819
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x128_8x4_nn_align1>(cutlass_80_simt_sgemm_128x128_8x4_nn_align1::Params)",
+   "us": 12.097,
+   "ts": 5325616404457.482
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 2.271,
+   "ts": 5325616404469.963
+  },
+  {
+   "name": "triton_per_fused__unsafe_view_add_addmm_convolution_native_layer_norm_transpose_14",
+   "us": 3.328,
+   "ts": 5325616404485.259
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.48,
+   "ts": 5325616404502.859
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.312,
+   "ts": 5325616404507.595
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.384,
+   "ts": 5325616404522.411
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.312,
+   "ts": 5325616404527.083
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_transpose_view_1",
+   "us": 0.896,
+   "ts": 5325616404547.147
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_transpose_view_2",
+   "us": 0.896,
+   "ts": 5325616404563.947
+  },
+  {
+   "name": "void magma_sgemmEx_kernel<float, float, float, false, false, 6, 3, 5, 3, 3>(int, int, int, BatchedTensor, int, BatchedTensor, int, BatchedTensor, int, BatchedTensor, int, int, int, float const*, float const*, float, float, int, cublasLtEpilogue_t, int, void const*, long)",
+   "us": 5.472,
+   "ts": 5325616404581.483
+  },
+  {
+   "name": "triton_per_fused__softmax__to_copy_add_arange_bitwise_and_div_expand_ge_index_new_ones_prepare_softmax_online_scalar_tensor_unsqueeze_view_where_zeros_3",
+   "us": 1.28,
+   "ts": 5325616404603.723
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.448,
+   "ts": 5325616404621.74
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.344,
+   "ts": 5325616404626.444
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_transpose_view_1",
+   "us": 0.864,
+   "ts": 5325616404647.436
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_64x64_8x5_nn_align1>(cutlass_80_simt_sgemm_64x64_8x5_nn_align1::Params)",
+   "us": 5.408,
+   "ts": 5325616404664.908
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.384,
+   "ts": 5325616404680.684
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.312,
+   "ts": 5325616404685.324
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_im2col_transpose_unsqueeze_view_4",
+   "us": 2.432,
+   "ts": 5325616404707.244
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_convolution_transpose_6",
+   "us": 0.896,
+   "ts": 5325616404724.78
+  },
+  {
+   "name": "void at::native::(anonymous namespace)::conv_depthwise2d_forward_kernel_generic<float, int>(torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float const, 3ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<4ul, int>, float const, 4ul, torch::headeronly::DefaultPtrTraits, int>, torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float, 3ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<4ul, int>, float, 4ul, torch::headeronly::DefaultPtrTraits, int>, torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float const, 3ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<4ul, int>, float const, 4ul, torch::headeronly::DefaultPtrTraits, int>, torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float const, 0ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<1ul, int>, float const, 1ul, torch::headeronly::DefaultPtrTraits, int>, bool, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int)",
+   "us": 4.192,
+   "ts": 5325616404751.276
+  },
+  {
+   "name": "triton_poi_fused_convolution_7",
+   "us": 0.864,
+   "ts": 5325616404783.436
+  },
+  {
+   "name": "void implicit_convolve_sgemm<float, float, int, 1024, 5, 5, 3, 3, 3, 1, false, false, true>(int, int, int, float const*, int, float*, float const*, kernel_conv_params, unsigned long long, int, float, float, int, float const*, float const*, bool, bool, int, int)",
+   "us": 10.816,
+   "ts": 5325616404812.813
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_add_addmm_clone_mul_transpose_8",
+   "us": 0.96,
+   "ts": 5325616404842.349
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_32x128_8x5_nn_align1>(cutlass_80_simt_sgemm_32x128_8x5_nn_align1::Params)",
+   "us": 3.2,
+   "ts": 5325616404868.557
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.152,
+   "ts": 5325616404873.325
+  },
+  {
+   "name": "triton_per_fused__unsafe_view_add_prepare_softmax_online_view_9",
+   "us": 1.248,
+   "ts": 5325616404898.701
+  },
+  {
+   "name": "triton_per_fused__softmax__unsafe_view_add_cat_clone_mul_permute_sum_transpose_view_10",
+   "us": 3.745,
+   "ts": 5325616404916.077
+  },
+  {
+   "name": "triton_poi_fused_clone_permute_view_11",
+   "us": 0.832,
+   "ts": 5325616404931.149
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x64_8x5_nn_align1>(cutlass_80_simt_sgemm_128x64_8x5_nn_align1::Params)",
+   "us": 4.96,
+   "ts": 5325616404951.918
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.984,
+   "ts": 5325616404957.166
+  },
+  {
+   "name": "triton_per_fused__unsafe_view_add_addmm_native_layer_norm_12",
+   "us": 1.536,
+   "ts": 5325616404978.094
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x64_8x5_nn_align1>(cutlass_80_simt_sgemm_128x64_8x5_nn_align1::Params)",
+   "us": 12.672,
+   "ts": 5325616404996.846
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_gelu_13",
+   "us": 2.208,
+   "ts": 5325616405014.574
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x128_8x4_nn_align1>(cutlass_80_simt_sgemm_128x128_8x4_nn_align1::Params)",
+   "us": 12.16,
+   "ts": 5325616405032.014
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 2.272,
+   "ts": 5325616405044.526
+  },
+  {
+   "name": "triton_per_fused__unsafe_view_add_addmm_convolution_native_layer_norm_transpose_14",
+   "us": 3.296,
+   "ts": 5325616405059.598
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.448,
+   "ts": 5325616405077.774
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.312,
+   "ts": 5325616405082.478
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.353,
+   "ts": 5325616405097.134
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.312,
+   "ts": 5325616405101.743
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_transpose_view_1",
+   "us": 0.896,
+   "ts": 5325616405121.423
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_transpose_view_2",
+   "us": 0.864,
+   "ts": 5325616405139.727
+  },
+  {
+   "name": "void magma_sgemmEx_kernel<float, float, float, false, false, 6, 3, 5, 3, 3>(int, int, int, BatchedTensor, int, BatchedTensor, int, BatchedTensor, int, BatchedTensor, int, int, int, float const*, float const*, float, float, int, cublasLtEpilogue_t, int, void const*, long)",
+   "us": 5.472,
+   "ts": 5325616405157.071
+  },
+  {
+   "name": "triton_per_fused__softmax__to_copy_add_arange_bitwise_and_div_expand_ge_index_new_ones_prepare_softmax_online_scalar_tensor_unsqueeze_view_where_zeros_3",
+   "us": 1.28,
+   "ts": 5325616405179.343
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.416,
+   "ts": 5325616405198.127
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.312,
+   "ts": 5325616405202.799
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_transpose_view_1",
+   "us": 0.864,
+   "ts": 5325616405222.223
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_64x64_8x5_nn_align1>(cutlass_80_simt_sgemm_64x64_8x5_nn_align1::Params)",
+   "us": 5.408,
+   "ts": 5325616405239.023
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.352,
+   "ts": 5325616405254.224
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.312,
+   "ts": 5325616405258.863
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_im2col_transpose_unsqueeze_view_4",
+   "us": 2.56,
+   "ts": 5325616405280.368
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_convolution_transpose_6",
+   "us": 0.896,
+   "ts": 5325616405298.16
+  },
+  {
+   "name": "void at::native::(anonymous namespace)::conv_depthwise2d_forward_kernel_generic<float, int>(torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float const, 3ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<4ul, int>, float const, 4ul, torch::headeronly::DefaultPtrTraits, int>, torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float, 3ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<4ul, int>, float, 4ul, torch::headeronly::DefaultPtrTraits, int>, torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float const, 3ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<4ul, int>, float const, 4ul, torch::headeronly::DefaultPtrTraits, int>, torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float const, 0ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<1ul, int>, float const, 1ul, torch::headeronly::DefaultPtrTraits, int>, bool, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int)",
+   "us": 4.192,
+   "ts": 5325616405323.28
+  },
+  {
+   "name": "triton_poi_fused_convolution_7",
+   "us": 0.896,
+   "ts": 5325616405357.072
+  },
+  {
+   "name": "void implicit_convolve_sgemm<float, float, int, 1024, 5, 5, 3, 3, 3, 1, false, false, true>(int, int, int, float const*, int, float*, float const*, kernel_conv_params, unsigned long long, int, float, float, int, float const*, float const*, bool, bool, int, int)",
+   "us": 10.624,
+   "ts": 5325616405384.336
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_add_addmm_clone_mul_transpose_8",
+   "us": 0.928,
+   "ts": 5325616405413.424
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_32x128_8x5_nn_align1>(cutlass_80_simt_sgemm_32x128_8x5_nn_align1::Params)",
+   "us": 3.169,
+   "ts": 5325616405440.432
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.152,
+   "ts": 5325616405445.393
+  },
+  {
+   "name": "triton_per_fused__unsafe_view_add_prepare_softmax_online_view_9",
+   "us": 1.248,
+   "ts": 5325616405469.841
+  },
+  {
+   "name": "triton_per_fused__softmax__unsafe_view_add_cat_clone_mul_permute_sum_transpose_view_10",
+   "us": 3.68,
+   "ts": 5325616405487.441
+  },
+  {
+   "name": "triton_poi_fused_clone_permute_view_11",
+   "us": 0.832,
+   "ts": 5325616405502.737
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x64_8x5_nn_align1>(cutlass_80_simt_sgemm_128x64_8x5_nn_align1::Params)",
+   "us": 4.928,
+   "ts": 5325616405524.241
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.984,
+   "ts": 5325616405529.425
+  },
+  {
+   "name": "triton_per_fused__unsafe_view_add_addmm_native_layer_norm_12",
+   "us": 1.568,
+   "ts": 5325616405551.537
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x64_8x5_nn_align1>(cutlass_80_simt_sgemm_128x64_8x5_nn_align1::Params)",
+   "us": 12.609,
+   "ts": 5325616405570.961
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_gelu_13",
+   "us": 2.208,
+   "ts": 5325616405590.354
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x128_8x4_nn_align1>(cutlass_80_simt_sgemm_128x128_8x4_nn_align1::Params)",
+   "us": 12.096,
+   "ts": 5325616405607.954
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 2.272,
+   "ts": 5325616405620.402
+  },
+  {
+   "name": "triton_per_fused__unsafe_view_add_addmm_convolution_native_layer_norm_transpose_14",
+   "us": 3.296,
+   "ts": 5325616405635.858
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.448,
+   "ts": 5325616405653.618
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.312,
+   "ts": 5325616405658.354
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.384,
+   "ts": 5325616405672.914
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.28,
+   "ts": 5325616405677.554
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_transpose_view_1",
+   "us": 0.896,
+   "ts": 5325616405697.874
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_transpose_view_2",
+   "us": 0.896,
+   "ts": 5325616405714.386
+  },
+  {
+   "name": "void magma_sgemmEx_kernel<float, float, float, false, false, 6, 3, 5, 3, 3>(int, int, int, BatchedTensor, int, BatchedTensor, int, BatchedTensor, int, BatchedTensor, int, int, int, float const*, float const*, float, float, int, cublasLtEpilogue_t, int, void const*, long)",
+   "us": 5.473,
+   "ts": 5325616405731.826
+  },
+  {
+   "name": "triton_per_fused__softmax__to_copy_add_arange_bitwise_and_div_expand_ge_index_new_ones_prepare_softmax_online_scalar_tensor_unsqueeze_view_where_zeros_3",
+   "us": 1.28,
+   "ts": 5325616405752.979
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.384,
+   "ts": 5325616405771.571
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.344,
+   "ts": 5325616405776.211
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_transpose_view_1",
+   "us": 0.896,
+   "ts": 5325616405795.123
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_64x64_8x5_nn_align1>(cutlass_80_simt_sgemm_64x64_8x5_nn_align1::Params)",
+   "us": 5.376,
+   "ts": 5325616405811.891
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x32_8x5_nn_align1>(cutlass_80_simt_sgemm_128x32_8x5_nn_align1::Params)",
+   "us": 4.448,
+   "ts": 5325616405827.091
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.312,
+   "ts": 5325616405831.795
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_clone_im2col_transpose_unsqueeze_view_4",
+   "us": 2.496,
+   "ts": 5325616405854.227
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_convolution_transpose_6",
+   "us": 0.896,
+   "ts": 5325616405871.507
+  },
+  {
+   "name": "void at::native::(anonymous namespace)::conv_depthwise2d_forward_kernel_generic<float, int>(torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float const, 3ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<4ul, int>, float const, 4ul, torch::headeronly::DefaultPtrTraits, int>, torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float, 3ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<4ul, int>, float, 4ul, torch::headeronly::DefaultPtrTraits, int>, torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float const, 3ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<4ul, int>, float const, 4ul, torch::headeronly::DefaultPtrTraits, int>, torch::headeronly::detail::GenericPackedTensorAccessor<torch::headeronly::detail::TensorAccessor<c10::ArrayRef<long>, float const, 0ul, torch::headeronly::DefaultPtrTraits, int>, at::detail::IndexBoundsCheck<1ul, int>, float const, 1ul, torch::headeronly::DefaultPtrTraits, int>, bool, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int)",
+   "us": 4.192,
+   "ts": 5325616405901.524
+  },
+  {
+   "name": "triton_poi_fused_convolution_7",
+   "us": 0.896,
+   "ts": 5325616405932.564
+  },
+  {
+   "name": "void implicit_convolve_sgemm<float, float, int, 1024, 5, 5, 3, 3, 3, 1, false, false, true>(int, int, int, float const*, int, float*, float const*, kernel_conv_params, unsigned long long, int, float, float, int, float const*, float const*, bool, bool, int, int)",
+   "us": 10.624,
+   "ts": 5325616405961.172
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_add_addmm_clone_mul_transpose_8",
+   "us": 0.896,
+   "ts": 5325616405990.516
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_32x128_8x5_nn_align1>(cutlass_80_simt_sgemm_32x128_8x5_nn_align1::Params)",
+   "us": 3.2,
+   "ts": 5325616406016.756
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.152,
+   "ts": 5325616406021.556
+  },
+  {
+   "name": "triton_per_fused__unsafe_view_add_prepare_softmax_online_view_9",
+   "us": 1.216,
+   "ts": 5325616406047.86
+  },
+  {
+   "name": "triton_per_fused__softmax__unsafe_view_add_cat_clone_mul_permute_sum_transpose_view_10",
+   "us": 3.744,
+   "ts": 5325616406065.173
+  },
+  {
+   "name": "triton_poi_fused_clone_permute_view_11",
+   "us": 0.832,
+   "ts": 5325616406080.629
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x64_8x5_nn_align1>(cutlass_80_simt_sgemm_128x64_8x5_nn_align1::Params)",
+   "us": 4.992,
+   "ts": 5325616406101.429
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 1.984,
+   "ts": 5325616406106.677
+  },
+  {
+   "name": "triton_per_fused__unsafe_view_add_addmm_native_layer_norm_12",
+   "us": 1.472,
+   "ts": 5325616406128.053
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x64_8x5_nn_align1>(cutlass_80_simt_sgemm_128x64_8x5_nn_align1::Params)",
+   "us": 12.672,
+   "ts": 5325616406147.957
+  },
+  {
+   "name": "triton_poi_fused__unsafe_view_addmm_gelu_13",
+   "us": 2.304,
+   "ts": 5325616406166.421
+  },
+  {
+   "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x128_8x4_nn_align1>(cutlass_80_simt_sgemm_128x128_8x4_nn_align1::Params)",
+   "us": 12.257,
+   "ts": 5325616406184.501
+  },
+  {
+   "name": "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+   "us": 2.207,
+   "ts": 5325616406197.142
+  },
+  {
+   "name": "triton_per_fused__unsafe_view_add_addmm_native_layer_norm_12",
+   "us": 1.536,
+   "ts": 5325616406210.55
+  }
+ ],
+ "kernel_count": 399,
+ "kernel_sum_us": 1314.505
+}

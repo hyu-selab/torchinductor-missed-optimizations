@@ -1,0 +1,20 @@
+/artifact/work/venv/lib/python3.14/site-packages/torch/_dynamo/pgo.py:605: UserWarning: dynamo_pgo force disabled by torch.compiler.config.force_disable_caches
+  warn_once(
+W1202 02:58:22.325000 4082365 torch/_inductor/debug.py:587] [0/0] model__0_inference_0 debug trace: /artifact/outputs/cases2/raw/activation/ablation-trace-0/A-off/trace/torchinductor/model__0_inference_0.0
+USDT:2026-12-02 02:58:22 4082365:4082365 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 02:58:22 4082365:4082365 SyncActivityProfilerHandler.cpp:46] profiler_stop
+/artifact/work/venv/lib/python3.14/site-packages/torch/_dynamo/pgo.py:605: UserWarning: dynamo_pgo force disabled by torch.compiler.config.force_disable_caches
+  warn_once(
+W1202 02:58:24.010000 4082365 torch/_inductor/debug.py:587] [0/0] model__1_inference_1 debug trace: /artifact/outputs/cases2/raw/activation/ablation-trace-0/B-on/trace/torchinductor/model__1_inference_1.1
+USDT:2026-12-02 02:58:24 4082365:4082365 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 02:58:24 4082365:4082365 SyncActivityProfilerHandler.cpp:46] profiler_stop
+/artifact/work/venv/lib/python3.14/site-packages/torch/_dynamo/pgo.py:605: UserWarning: dynamo_pgo force disabled by torch.compiler.config.force_disable_caches
+  warn_once(
+W1202 02:58:25.314000 4082365 torch/_inductor/debug.py:587] [0/0] model__2_inference_2 debug trace: /artifact/outputs/cases2/raw/activation/ablation-trace-0/A-on/trace/torchinductor/model__2_inference_2.2
+USDT:2026-12-02 02:58:25 4082365:4082365 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 02:58:25 4082365:4082365 SyncActivityProfilerHandler.cpp:46] profiler_stop
+/artifact/work/venv/lib/python3.14/site-packages/torch/_dynamo/pgo.py:605: UserWarning: dynamo_pgo force disabled by torch.compiler.config.force_disable_caches
+  warn_once(
+W1202 02:58:26.626000 4082365 torch/_inductor/debug.py:587] [0/0] model__3_inference_3 debug trace: /artifact/outputs/cases2/raw/activation/ablation-trace-0/B-off/trace/torchinductor/model__3_inference_3.3
+USDT:2026-12-02 02:58:26 4082365:4082365 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 02:58:26 4082365:4082365 SyncActivityProfilerHandler.cpp:46] profiler_stop

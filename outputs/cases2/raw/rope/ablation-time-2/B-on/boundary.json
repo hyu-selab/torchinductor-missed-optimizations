@@ -1,0 +1,34 @@
+[
+  {
+    "node": "add",
+    "target": "aten.add.Tensor",
+    "users": [
+      "aten.expand.default"
+    ],
+    "shape": [
+      2,
+      8,
+      128,
+      64
+    ],
+    "type_before": "Pointwise",
+    "stock": false,
+    "off": false
+  },
+  {
+    "node": "add_1",
+    "target": "aten.add.Tensor",
+    "users": [
+      "aten.unsqueeze.default"
+    ],
+    "shape": [
+      2,
+      4,
+      128,
+      64
+    ],
+    "type_before": "Pointwise",
+    "stock": false,
+    "off": false
+  }
+]

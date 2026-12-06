@@ -1,0 +1,16 @@
+--- a/src/transformers/models/mobilebert/modeling_mobilebert.py
++++ b/src/transformers/models/mobilebert/modeling_mobilebert.py
+@@ -502,9 +502,10 @@
+ 
+     def forward(self, hidden_states: torch.Tensor) -> torch.Tensor:
+         hidden_states = self.transform(hidden_states)
+-        hidden_states = hidden_states.matmul(torch.cat([self.decoder.weight.t(), self.dense.weight], dim=0))
+-        hidden_states += self.decoder.bias
+-        return hidden_states
++        weight = torch.cat([self.decoder.weight.t(), self.dense.weight], dim=0)
++        flat = hidden_states.reshape(-1, weight.shape[0])
++        flat = flat.matmul(weight) + self.decoder.bias
++        return flat.reshape(*hidden_states.shape[:-1], weight.shape[1])
+ 
+ 
+ class MobileBertOnlyMLMHead(nn.Module):

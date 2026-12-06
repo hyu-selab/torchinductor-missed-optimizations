@@ -1,0 +1,534 @@
+[
+  {
+    "cohort": "target-trace",
+    "arm": "A",
+    "code": "raw/target-trace/A/torchinductor/model__1_inference_1.1/output_code.py",
+    "ir": "raw/target-trace/A/torchinductor/model__1_inference_1.1/ir_pre_fusion.txt",
+    "packed_buffers": [
+      "buf27",
+      "buf64",
+      "buf101",
+      "buf138",
+      "buf175",
+      "buf212",
+      "buf249",
+      "buf286",
+      "buf323",
+      "buf360",
+      "buf397",
+      "buf434"
+    ],
+    "explicit_sum_irs": [],
+    "all_bmm_calls": 36,
+    "weighted_sum_to_packed_window_dependencies": {},
+    "physical_packed_bytes": 28311552,
+    "count_CUPTI": 399,
+    "dynamic_kernel_families": {
+      "triton_poi_fused__unsafe_view_addmm_clone_im2col_transpose_unsqueeze_view_9": 12,
+      "std::enable_if<!(false), void>::type internal::gemvx::kernel<int, int, float, float, float, float, false, true, true, false, 5, false, cublasGemvParamsEx<int, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float>, float> >(cublasGemvParamsEx<int, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float>, float>)": 12
+    },
+    "wrapper_signature": {
+      "as_generated": "052f70eada7abda6fe8fa4e54c2e97c9f0034e48a6ed133ecb83a5be92ed43ed",
+      "kernel_invocations": 315,
+      "argument_call_sha256": "052f70eada7abda6fe8fa4e54c2e97c9f0034e48a6ed133ecb83a5be92ed43ed"
+    },
+    "first_source_call_per_family": [
+      {
+        "position": 1177,
+        "source": "extern_kernels.bmm(reinterpret_tensor(buf27, (1024, 64, 9), (576, 9, 1), 0), buf28, out=buf29)",
+        "name": "dynamic bmm"
+      },
+      {
+        "position": 1173,
+        "source": "triton_poi_fused__unsafe_view_addmm_clone_im2col_transpose_unsqueeze_view_9.run(arg23_1, buf17, buf27, 65536, 9, stream=raw_stream0)",
+        "name": "window packing in generated call"
+      }
+    ]
+  },
+  {
+    "cohort": "target-trace",
+    "arm": "A-off",
+    "code": "raw/target-trace/A-off/torchinductor/model__0_inference_0.0/output_code.py",
+    "ir": "raw/target-trace/A-off/torchinductor/model__0_inference_0.0/ir_pre_fusion.txt",
+    "packed_buffers": [
+      "buf18",
+      "buf55",
+      "buf92",
+      "buf129",
+      "buf166",
+      "buf203",
+      "buf240",
+      "buf277",
+      "buf314",
+      "buf351",
+      "buf388",
+      "buf425"
+    ],
+    "explicit_sum_irs": [],
+    "all_bmm_calls": 36,
+    "weighted_sum_to_packed_window_dependencies": {},
+    "physical_packed_bytes": 28311552,
+    "count_CUPTI": 399,
+    "dynamic_kernel_families": {
+      "triton_poi_fused__unsafe_view_addmm_clone_im2col_transpose_unsqueeze_view_4": 12,
+      "std::enable_if<!(false), void>::type internal::gemvx::kernel<int, int, float, float, float, float, false, true, true, false, 5, false, cublasGemvParamsEx<int, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float>, float> >(cublasGemvParamsEx<int, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float>, float>)": 12
+    },
+    "wrapper_signature": {
+      "as_generated": "4dad2d5f7758b2f0fe28f5d906feacdc880db4588510c8f4bd88a021b0726a1d",
+      "kernel_invocations": 315,
+      "argument_call_sha256": "4dad2d5f7758b2f0fe28f5d906feacdc880db4588510c8f4bd88a021b0726a1d"
+    },
+    "first_source_call_per_family": [
+      {
+        "position": 1178,
+        "source": "extern_kernels.bmm(reinterpret_tensor(buf18, (1024, 64, 9), (576, 9, 1), 0), buf28, out=buf29)",
+        "name": "dynamic bmm"
+      },
+      {
+        "position": 1129,
+        "source": "triton_poi_fused__unsafe_view_addmm_clone_im2col_transpose_unsqueeze_view_4.run(arg23_1, buf17, buf18, 65536, 9, stream=raw_stream0)",
+        "name": "window packing in generated call"
+      }
+    ]
+  },
+  {
+    "cohort": "target-trace",
+    "arm": "mul-all",
+    "code": "raw/target-trace/mul-all/torchinductor/model__3_inference_3.3/output_code.py",
+    "ir": "raw/target-trace/mul-all/torchinductor/model__3_inference_3.3/ir_pre_fusion.txt",
+    "packed_buffers": [],
+    "explicit_sum_irs": [
+      "op27",
+      "op64",
+      "op101",
+      "op138",
+      "op175",
+      "op212",
+      "op249",
+      "op286",
+      "op323",
+      "op360",
+      "op397",
+      "op434"
+    ],
+    "all_bmm_calls": 24,
+    "weighted_sum_to_packed_window_dependencies": {
+      "op27": [],
+      "op64": [],
+      "op101": [],
+      "op138": [],
+      "op175": [],
+      "op212": [],
+      "op249": [],
+      "op286": [],
+      "op323": [],
+      "op360": [],
+      "op397": [],
+      "op434": []
+    },
+    "physical_packed_bytes": 0,
+    "count_CUPTI": 399,
+    "dynamic_kernel_families": {
+      "triton_per_fused__softmax__unsafe_view_add_addmm_clone_im2col_mul_sum_transpose_unsqueeze_view_9": 12
+    },
+    "wrapper_signature": {
+      "as_generated": "be755d489fdf590e538eeb09edc51dec89d7fd74399ccfc3017155a00d95a7b7",
+      "kernel_invocations": 315,
+      "argument_call_sha256": "be755d489fdf590e538eeb09edc51dec89d7fd74399ccfc3017155a00d95a7b7"
+    },
+    "first_source_call_per_family": [
+      {
+        "position": 1233,
+        "source": "triton_per_fused__softmax__unsafe_view_add_addmm_clone_im2col_mul_sum_transpose_unsqueeze_view_9.run(arg23_1, buf17, buf24, arg21_1, buf25, buf26, buf27, 1024, 64, 9, stream=raw_stream0)",
+        "name": "window packing in generated call"
+      }
+    ]
+  },
+  {
+    "cohort": "target-trace",
+    "arm": "mul-all-off",
+    "code": "raw/target-trace/mul-all-off/torchinductor/model__2_inference_2.2/output_code.py",
+    "ir": "raw/target-trace/mul-all-off/torchinductor/model__2_inference_2.2/ir_pre_fusion.txt",
+    "packed_buffers": [
+      "buf18",
+      "buf56",
+      "buf94",
+      "buf132",
+      "buf170",
+      "buf208",
+      "buf246",
+      "buf284",
+      "buf322",
+      "buf360",
+      "buf398",
+      "buf436"
+    ],
+    "explicit_sum_irs": [
+      "op28",
+      "op66",
+      "op104",
+      "op142",
+      "op180",
+      "op218",
+      "op256",
+      "op294",
+      "op332",
+      "op370",
+      "op408",
+      "op446"
+    ],
+    "all_bmm_calls": 24,
+    "weighted_sum_to_packed_window_dependencies": {
+      "op28": [
+        "buf18"
+      ],
+      "op66": [
+        "buf56"
+      ],
+      "op104": [
+        "buf94"
+      ],
+      "op142": [
+        "buf132"
+      ],
+      "op180": [
+        "buf170"
+      ],
+      "op218": [
+        "buf208"
+      ],
+      "op256": [
+        "buf246"
+      ],
+      "op294": [
+        "buf284"
+      ],
+      "op332": [
+        "buf322"
+      ],
+      "op370": [
+        "buf360"
+      ],
+      "op408": [
+        "buf398"
+      ],
+      "op446": [
+        "buf436"
+      ]
+    },
+    "physical_packed_bytes": 28311552,
+    "count_CUPTI": 399,
+    "dynamic_kernel_families": {
+      "triton_poi_fused__unsafe_view_addmm_clone_im2col_transpose_unsqueeze_view_4": 12
+    },
+    "wrapper_signature": {
+      "as_generated": "9db52c9ea0c89a57d03d4c0eda07e170c607ef82735c14ab0668efe25e0409c5",
+      "kernel_invocations": 315,
+      "argument_call_sha256": "9db52c9ea0c89a57d03d4c0eda07e170c607ef82735c14ab0668efe25e0409c5"
+    },
+    "first_source_call_per_family": [
+      {
+        "position": 1195,
+        "source": "triton_poi_fused__unsafe_view_addmm_clone_im2col_transpose_unsqueeze_view_4.run(arg23_1, buf17, buf18, 65536, 9, stream=raw_stream0)",
+        "name": "window packing in generated call"
+      }
+    ]
+  },
+  {
+    "cohort": "consumer-trace",
+    "arm": "A",
+    "code": "raw/consumer-trace/A/torchinductor/model__1_inference_1.1/output_code.py",
+    "ir": "raw/consumer-trace/A/torchinductor/model__1_inference_1.1/ir_pre_fusion.txt",
+    "packed_buffers": [
+      "buf27",
+      "buf64",
+      "buf101",
+      "buf138",
+      "buf175",
+      "buf212",
+      "buf249",
+      "buf286",
+      "buf323",
+      "buf360",
+      "buf397",
+      "buf434"
+    ],
+    "explicit_sum_irs": [],
+    "all_bmm_calls": 36,
+    "weighted_sum_to_packed_window_dependencies": {},
+    "physical_packed_bytes": 28311552,
+    "count_CUPTI": 399,
+    "dynamic_kernel_families": {
+      "triton_poi_fused__unsafe_view_addmm_clone_im2col_transpose_unsqueeze_view_9": 12,
+      "std::enable_if<!(false), void>::type internal::gemvx::kernel<int, int, float, float, float, float, false, true, true, false, 5, false, cublasGemvParamsEx<int, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float>, float> >(cublasGemvParamsEx<int, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float>, float>)": 12
+    },
+    "wrapper_signature": {
+      "as_generated": "052f70eada7abda6fe8fa4e54c2e97c9f0034e48a6ed133ecb83a5be92ed43ed",
+      "kernel_invocations": 315,
+      "argument_call_sha256": "052f70eada7abda6fe8fa4e54c2e97c9f0034e48a6ed133ecb83a5be92ed43ed"
+    },
+    "first_source_call_per_family": [
+      {
+        "position": 1177,
+        "source": "extern_kernels.bmm(reinterpret_tensor(buf27, (1024, 64, 9), (576, 9, 1), 0), buf28, out=buf29)",
+        "name": "dynamic bmm"
+      },
+      {
+        "position": 1173,
+        "source": "triton_poi_fused__unsafe_view_addmm_clone_im2col_transpose_unsqueeze_view_9.run(arg23_1, buf17, buf27, 65536, 9, stream=raw_stream0)",
+        "name": "window packing in generated call"
+      }
+    ],
+    "consumer_before_after": {
+      "aten.bmm.default: Pointwise -> ComputedBuffer": 12
+    }
+  },
+  {
+    "cohort": "consumer-trace",
+    "arm": "A-off",
+    "code": "raw/consumer-trace/A-off/torchinductor/model__3_inference_3.3/output_code.py",
+    "ir": "raw/consumer-trace/A-off/torchinductor/model__3_inference_3.3/ir_pre_fusion.txt",
+    "packed_buffers": [
+      "buf27",
+      "buf64",
+      "buf101",
+      "buf138",
+      "buf175",
+      "buf212",
+      "buf249",
+      "buf286",
+      "buf323",
+      "buf360",
+      "buf397",
+      "buf434"
+    ],
+    "explicit_sum_irs": [],
+    "all_bmm_calls": 36,
+    "weighted_sum_to_packed_window_dependencies": {},
+    "physical_packed_bytes": 28311552,
+    "count_CUPTI": 399,
+    "dynamic_kernel_families": {
+      "triton_poi_fused__unsafe_view_addmm_clone_im2col_transpose_unsqueeze_view_9": 12,
+      "std::enable_if<!(false), void>::type internal::gemvx::kernel<int, int, float, float, float, float, false, true, true, false, 5, false, cublasGemvParamsEx<int, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float>, float> >(cublasGemvParamsEx<int, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float>, float>)": 12
+    },
+    "wrapper_signature": {
+      "as_generated": "052f70eada7abda6fe8fa4e54c2e97c9f0034e48a6ed133ecb83a5be92ed43ed",
+      "kernel_invocations": 315,
+      "argument_call_sha256": "052f70eada7abda6fe8fa4e54c2e97c9f0034e48a6ed133ecb83a5be92ed43ed"
+    },
+    "first_source_call_per_family": [
+      {
+        "position": 1177,
+        "source": "extern_kernels.bmm(reinterpret_tensor(buf27, (1024, 64, 9), (576, 9, 1), 0), buf28, out=buf29)",
+        "name": "dynamic bmm"
+      },
+      {
+        "position": 1173,
+        "source": "triton_poi_fused__unsafe_view_addmm_clone_im2col_transpose_unsqueeze_view_9.run(arg23_1, buf17, buf27, 65536, 9, stream=raw_stream0)",
+        "name": "window packing in generated call"
+      }
+    ],
+    "consumer_before_after": {
+      "aten.bmm.default: Pointwise -> ComputedBuffer": 12
+    }
+  },
+  {
+    "cohort": "consumer-trace",
+    "arm": "P",
+    "code": "raw/consumer-trace/P/torchinductor/model__0_inference_0.0/output_code.py",
+    "ir": "raw/consumer-trace/P/torchinductor/model__0_inference_0.0/ir_pre_fusion.txt",
+    "packed_buffers": [
+      "buf27",
+      "buf64",
+      "buf101",
+      "buf138",
+      "buf175",
+      "buf212",
+      "buf249",
+      "buf286",
+      "buf323",
+      "buf360",
+      "buf397",
+      "buf434"
+    ],
+    "explicit_sum_irs": [],
+    "all_bmm_calls": 36,
+    "weighted_sum_to_packed_window_dependencies": {},
+    "physical_packed_bytes": 28311552,
+    "count_CUPTI": 399,
+    "dynamic_kernel_families": {
+      "triton_poi_fused__unsafe_view_addmm_clone_im2col_transpose_unsqueeze_view_9": 12,
+      "std::enable_if<!(false), void>::type internal::gemvx::kernel<int, int, float, float, float, float, false, true, true, false, 5, false, cublasGemvParamsEx<int, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float>, float> >(cublasGemvParamsEx<int, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStridedBatched<float>, float>)": 12
+    },
+    "wrapper_signature": {
+      "as_generated": "052f70eada7abda6fe8fa4e54c2e97c9f0034e48a6ed133ecb83a5be92ed43ed",
+      "kernel_invocations": 315,
+      "argument_call_sha256": "052f70eada7abda6fe8fa4e54c2e97c9f0034e48a6ed133ecb83a5be92ed43ed"
+    },
+    "first_source_call_per_family": [
+      {
+        "position": 1177,
+        "source": "extern_kernels.bmm(reinterpret_tensor(buf27, (1024, 64, 9), (576, 9, 1), 0), buf28, out=buf29)",
+        "name": "dynamic bmm"
+      },
+      {
+        "position": 1173,
+        "source": "triton_poi_fused__unsafe_view_addmm_clone_im2col_transpose_unsqueeze_view_9.run(arg23_1, buf17, buf27, 65536, 9, stream=raw_stream0)",
+        "name": "window packing in generated call"
+      }
+    ],
+    "consumer_before_after": {
+      "aten.bmm.default: Pointwise -> ComputedBuffer": 12
+    }
+  },
+  {
+    "cohort": "consumer-trace",
+    "arm": "mul-all",
+    "code": "raw/consumer-trace/mul-all/torchinductor/model__2_inference_2.2/output_code.py",
+    "ir": "raw/consumer-trace/mul-all/torchinductor/model__2_inference_2.2/ir_pre_fusion.txt",
+    "packed_buffers": [],
+    "explicit_sum_irs": [
+      "op27",
+      "op64",
+      "op101",
+      "op138",
+      "op175",
+      "op212",
+      "op249",
+      "op286",
+      "op323",
+      "op360",
+      "op397",
+      "op434"
+    ],
+    "all_bmm_calls": 24,
+    "weighted_sum_to_packed_window_dependencies": {
+      "op27": [],
+      "op64": [],
+      "op101": [],
+      "op138": [],
+      "op175": [],
+      "op212": [],
+      "op249": [],
+      "op286": [],
+      "op323": [],
+      "op360": [],
+      "op397": [],
+      "op434": []
+    },
+    "physical_packed_bytes": 0,
+    "count_CUPTI": 399,
+    "dynamic_kernel_families": {
+      "triton_per_fused__softmax__unsafe_view_add_addmm_clone_im2col_mul_sum_transpose_unsqueeze_view_9": 12
+    },
+    "wrapper_signature": {
+      "as_generated": "be755d489fdf590e538eeb09edc51dec89d7fd74399ccfc3017155a00d95a7b7",
+      "kernel_invocations": 315,
+      "argument_call_sha256": "be755d489fdf590e538eeb09edc51dec89d7fd74399ccfc3017155a00d95a7b7"
+    },
+    "first_source_call_per_family": [
+      {
+        "position": 1233,
+        "source": "triton_per_fused__softmax__unsafe_view_add_addmm_clone_im2col_mul_sum_transpose_unsqueeze_view_9.run(arg23_1, buf17, buf24, arg21_1, buf25, buf26, buf27, 1024, 64, 9, stream=raw_stream0)",
+        "name": "window packing in generated call"
+      }
+    ],
+    "consumer_before_after": {
+      "aten.mul.Tensor: Pointwise -> Pointwise": 12
+    }
+  },
+  {
+    "cohort": "consumer-trace",
+    "arm": "mul-all-off",
+    "code": "raw/consumer-trace/mul-all-off/torchinductor/model__4_inference_4.4/output_code.py",
+    "ir": "raw/consumer-trace/mul-all-off/torchinductor/model__4_inference_4.4/ir_pre_fusion.txt",
+    "packed_buffers": [
+      "buf27",
+      "buf65",
+      "buf103",
+      "buf141",
+      "buf179",
+      "buf217",
+      "buf255",
+      "buf293",
+      "buf331",
+      "buf369",
+      "buf407",
+      "buf445"
+    ],
+    "explicit_sum_irs": [
+      "op28",
+      "op66",
+      "op104",
+      "op142",
+      "op180",
+      "op218",
+      "op256",
+      "op294",
+      "op332",
+      "op370",
+      "op408",
+      "op446"
+    ],
+    "all_bmm_calls": 24,
+    "weighted_sum_to_packed_window_dependencies": {
+      "op28": [
+        "buf27"
+      ],
+      "op66": [
+        "buf65"
+      ],
+      "op104": [
+        "buf103"
+      ],
+      "op142": [
+        "buf141"
+      ],
+      "op180": [
+        "buf179"
+      ],
+      "op218": [
+        "buf217"
+      ],
+      "op256": [
+        "buf255"
+      ],
+      "op294": [
+        "buf293"
+      ],
+      "op332": [
+        "buf331"
+      ],
+      "op370": [
+        "buf369"
+      ],
+      "op408": [
+        "buf407"
+      ],
+      "op446": [
+        "buf445"
+      ]
+    },
+    "physical_packed_bytes": 28311552,
+    "count_CUPTI": 399,
+    "dynamic_kernel_families": {
+      "triton_poi_fused__unsafe_view_addmm_clone_im2col_transpose_unsqueeze_view_9": 12,
+      "triton_per_fused__softmax__unsafe_view_add_addmm_cat_clone_im2col_mul_permute_sum_transpose_unsqueeze_view_10": 12
+    },
+    "wrapper_signature": {
+      "as_generated": "1f902fe90261fa6f6b0f42bf05f445e11eef2abaca569e5e6d6fb448d36a90a9",
+      "kernel_invocations": 315,
+      "argument_call_sha256": "1f902fe90261fa6f6b0f42bf05f445e11eef2abaca569e5e6d6fb448d36a90a9"
+    },
+    "first_source_call_per_family": [
+      {
+        "position": 1270,
+        "source": "triton_poi_fused__unsafe_view_addmm_clone_im2col_transpose_unsqueeze_view_9.run(arg23_1, buf17, buf27, 65536, 9, stream=raw_stream0)",
+        "name": "window packing in generated call"
+      }
+    ],
+    "consumer_before_after": {
+      "aten.mul.Tensor: Pointwise -> ComputedBuffer": 12
+    }
+  }
+]

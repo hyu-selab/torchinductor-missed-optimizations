@@ -1,0 +1,28 @@
+{
+  "torch": "2.15.0+cu132",
+  "torch_commit": "d0f2af8b66b20da4baa50644c0cd3f887a2eae2e",
+  "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+  "transformers": "5.25.0",
+  "model_class": "MobileBertForPreTraining",
+  "parameter_count": 36597564,
+  "attention_implementation": "sdpa",
+  "autocast_cuda": false,
+  "cuda_version": "13.2",
+  "allow_tf32_matmul": false,
+  "allow_tf32_cudnn": false,
+  "triton_cudagraphs": false,
+  "max_autotune": false,
+  "max_autotune_gemm": false,
+  "freezing": false,
+  "epilogue_fusion": true,
+  "pattern_matcher": true,
+  "fullgraph": true,
+  "dynamic": false,
+  "inference_mode": true,
+  "batch_size": 2,
+  "seq_length_timed": 64,
+  "correctness_seq": [
+    64,
+    17
+  ]
+}

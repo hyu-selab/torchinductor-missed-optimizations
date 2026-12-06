@@ -1,0 +1,16 @@
+compiling B-off
+W1202 03:07:58.391000 4088354 torch/_inductor/debug.py:587] [0/0] model__0_inference_0 debug trace: /artifact/outputs/falcon/raw/full-trace-0-32/B-off/torchinductor/model__0_inference_0.0
+USDT:2026-12-02 03:07:58 4088354:4088354 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:07:58 4088354:4088354 SyncActivityProfilerHandler.cpp:46] profiler_stop
+compiling A-on
+W1202 03:08:08.101000 4088354 torch/_inductor/debug.py:587] [1/0] model__1_inference_1 debug trace: /artifact/outputs/falcon/raw/full-trace-0-32/A-on/torchinductor/model__1_inference_1.1
+USDT:2026-12-02 03:08:08 4088354:4088354 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:08:08 4088354:4088354 SyncActivityProfilerHandler.cpp:46] profiler_stop
+compiling A-off
+W1202 03:08:17.506000 4088354 torch/_inductor/debug.py:587] [2/0] model__2_inference_2 debug trace: /artifact/outputs/falcon/raw/full-trace-0-32/A-off/torchinductor/model__2_inference_2.2
+USDT:2026-12-02 03:08:17 4088354:4088354 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:08:17 4088354:4088354 SyncActivityProfilerHandler.cpp:46] profiler_stop
+compiling B-on
+W1202 03:08:26.776000 4088354 torch/_inductor/debug.py:587] [3/0] model__3_inference_3 debug trace: /artifact/outputs/falcon/raw/full-trace-0-32/B-on/torchinductor/model__3_inference_3.3
+USDT:2026-12-02 03:08:27 4088354:4088354 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:08:27 4088354:4088354 SyncActivityProfilerHandler.cpp:46] profiler_stop

@@ -1,0 +1,4 @@
+{"label": "A", "first_s": 5.942080766893923, "unique_delta": 1, "kernels": 72, "config": {"max_autotune": "False", "triton.cudagraphs": "False", "fx_graph_cache": "False"}}
+{"label": "P", "first_s": 4.318490274017677, "unique_delta": 1, "kernels": 72, "config": {"max_autotune": "False", "triton.cudagraphs": "False", "fx_graph_cache": "False"}}
+{"label": "B", "first_s": 3.935271441936493, "unique_delta": 1, "kernels": 72, "config": {"max_autotune": "False", "triton.cudagraphs": "False", "fx_graph_cache": "False"}}
+{"label": "S", "first_s": 7.5886431119870394, "unique_delta": 1, "kernels": 72, "config": {"max_autotune": "False", "triton.cudagraphs": "False", "fx_graph_cache": "False"}}

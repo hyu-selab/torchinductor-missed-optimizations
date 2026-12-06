@@ -1,0 +1,90 @@
+outputs/experiment1/raw/trace/2_197_192_576/A-on
+/artifact/work/venv/lib/python3.14/site-packages/torch/_dynamo/pgo.py:605: UserWarning: dynamo_pgo force disabled by torch.compiler.config.force_disable_caches
+  warn_once(
+W1202 02:56:19.984000 4080009 torch/_inductor/debug.py:587] [0/0] model__0_inference_0 debug trace: /artifact/outputs/experiment1/raw/trace/2_197_192_576/A-on/torchinductor/model__0_inference_0.0
+USDT:2026-12-02 02:56:20 4080009:4080009 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 02:56:20 4080009:4080009 SyncActivityProfilerHandler.cpp:46] profiler_stop
+outputs/experiment1/raw/trace/2_197_192_576/B-on
+/artifact/work/venv/lib/python3.14/site-packages/torch/_dynamo/pgo.py:605: UserWarning: dynamo_pgo force disabled by torch.compiler.config.force_disable_caches
+  warn_once(
+W1202 02:56:20.122000 4080009 torch/_inductor/debug.py:587] [0/0] model__1_inference_1 debug trace: /artifact/outputs/experiment1/raw/trace/2_197_192_576/B-on/torchinductor/model__1_inference_1.1
+USDT:2026-12-02 02:56:20 4080009:4080009 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 02:56:20 4080009:4080009 SyncActivityProfilerHandler.cpp:46] profiler_stop
+outputs/experiment1/raw/trace/2_197_192_576/C-on
+/artifact/work/venv/lib/python3.14/site-packages/torch/_dynamo/pgo.py:605: UserWarning: dynamo_pgo force disabled by torch.compiler.config.force_disable_caches
+  warn_once(
+W1202 02:56:20.256000 4080009 torch/_inductor/debug.py:587] [0/0] model__2_inference_2 debug trace: /artifact/outputs/experiment1/raw/trace/2_197_192_576/C-on/torchinductor/model__2_inference_2.2
+USDT:2026-12-02 02:56:20 4080009:4080009 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 02:56:20 4080009:4080009 SyncActivityProfilerHandler.cpp:46] profiler_stop
+outputs/experiment1/raw/trace/2_197_192_576/A-off
+/artifact/work/venv/lib/python3.14/site-packages/torch/_dynamo/pgo.py:605: UserWarning: dynamo_pgo force disabled by torch.compiler.config.force_disable_caches
+  warn_once(
+W1202 02:56:20.415000 4080009 torch/_inductor/debug.py:587] [0/0] model__3_inference_3 debug trace: /artifact/outputs/experiment1/raw/trace/2_197_192_576/A-off/torchinductor/model__3_inference_3.3
+USDT:2026-12-02 02:56:20 4080009:4080009 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 02:56:20 4080009:4080009 SyncActivityProfilerHandler.cpp:46] profiler_stop
+outputs/experiment1/raw/trace/2_197_192_576/B-off
+/artifact/work/venv/lib/python3.14/site-packages/torch/_dynamo/pgo.py:605: UserWarning: dynamo_pgo force disabled by torch.compiler.config.force_disable_caches
+  warn_once(
+W1202 02:56:20.620000 4080009 torch/_inductor/debug.py:587] [0/0] model__4_inference_4 debug trace: /artifact/outputs/experiment1/raw/trace/2_197_192_576/B-off/torchinductor/model__4_inference_4.4
+USDT:2026-12-02 02:56:20 4080009:4080009 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 02:56:20 4080009:4080009 SyncActivityProfilerHandler.cpp:46] profiler_stop
+outputs/experiment1/raw/trace/1_128_128_384/A-on
+/artifact/work/venv/lib/python3.14/site-packages/torch/_dynamo/pgo.py:605: UserWarning: dynamo_pgo force disabled by torch.compiler.config.force_disable_caches
+  warn_once(
+W1202 02:56:20.817000 4080009 torch/_inductor/debug.py:587] [0/0] model__5_inference_5 debug trace: /artifact/outputs/experiment1/raw/trace/1_128_128_384/A-on/torchinductor/model__5_inference_5.5
+USDT:2026-12-02 02:56:20 4080009:4080009 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 02:56:20 4080009:4080009 SyncActivityProfilerHandler.cpp:46] profiler_stop
+outputs/experiment1/raw/trace/1_128_128_384/B-on
+/artifact/work/venv/lib/python3.14/site-packages/torch/_dynamo/pgo.py:605: UserWarning: dynamo_pgo force disabled by torch.compiler.config.force_disable_caches
+  warn_once(
+W1202 02:56:20.946000 4080009 torch/_inductor/debug.py:587] [0/0] model__6_inference_6 debug trace: /artifact/outputs/experiment1/raw/trace/1_128_128_384/B-on/torchinductor/model__6_inference_6.6
+USDT:2026-12-02 02:56:20 4080009:4080009 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 02:56:20 4080009:4080009 SyncActivityProfilerHandler.cpp:46] profiler_stop
+outputs/experiment1/raw/trace/1_128_128_384/C-on
+/artifact/work/venv/lib/python3.14/site-packages/torch/_dynamo/pgo.py:605: UserWarning: dynamo_pgo force disabled by torch.compiler.config.force_disable_caches
+  warn_once(
+W1202 02:56:21.021000 4080009 torch/_inductor/debug.py:587] [0/0] model__7_inference_7 debug trace: /artifact/outputs/experiment1/raw/trace/1_128_128_384/C-on/torchinductor/model__7_inference_7.7
+USDT:2026-12-02 02:56:21 4080009:4080009 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 02:56:21 4080009:4080009 SyncActivityProfilerHandler.cpp:46] profiler_stop
+outputs/experiment1/raw/trace/1_128_128_384/A-off
+/artifact/work/venv/lib/python3.14/site-packages/torch/_dynamo/pgo.py:605: UserWarning: dynamo_pgo force disabled by torch.compiler.config.force_disable_caches
+  warn_once(
+W1202 02:56:21.170000 4080009 torch/_inductor/debug.py:587] [0/0] model__8_inference_8 debug trace: /artifact/outputs/experiment1/raw/trace/1_128_128_384/A-off/torchinductor/model__8_inference_8.8
+USDT:2026-12-02 02:56:21 4080009:4080009 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 02:56:21 4080009:4080009 SyncActivityProfilerHandler.cpp:46] profiler_stop
+outputs/experiment1/raw/trace/1_128_128_384/B-off
+/artifact/work/venv/lib/python3.14/site-packages/torch/_dynamo/pgo.py:605: UserWarning: dynamo_pgo force disabled by torch.compiler.config.force_disable_caches
+  warn_once(
+W1202 02:56:21.364000 4080009 torch/_inductor/debug.py:587] [0/0] model__9_inference_9 debug trace: /artifact/outputs/experiment1/raw/trace/1_128_128_384/B-off/torchinductor/model__9_inference_9.9
+USDT:2026-12-02 02:56:21 4080009:4080009 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 02:56:21 4080009:4080009 SyncActivityProfilerHandler.cpp:46] profiler_stop
+outputs/experiment1/raw/trace/4_256_256_768/A-on
+/artifact/work/venv/lib/python3.14/site-packages/torch/_dynamo/pgo.py:605: UserWarning: dynamo_pgo force disabled by torch.compiler.config.force_disable_caches
+  warn_once(
+W1202 02:56:21.572000 4080009 torch/_inductor/debug.py:587] [0/0] model__10_inference_10 debug trace: /artifact/outputs/experiment1/raw/trace/4_256_256_768/A-on/torchinductor/model__10_inference_10.10
+USDT:2026-12-02 02:56:21 4080009:4080009 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 02:56:21 4080009:4080009 SyncActivityProfilerHandler.cpp:46] profiler_stop
+outputs/experiment1/raw/trace/4_256_256_768/B-on
+/artifact/work/venv/lib/python3.14/site-packages/torch/_dynamo/pgo.py:605: UserWarning: dynamo_pgo force disabled by torch.compiler.config.force_disable_caches
+  warn_once(
+W1202 02:56:21.701000 4080009 torch/_inductor/debug.py:587] [0/0] model__11_inference_11 debug trace: /artifact/outputs/experiment1/raw/trace/4_256_256_768/B-on/torchinductor/model__11_inference_11.11
+USDT:2026-12-02 02:56:21 4080009:4080009 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 02:56:21 4080009:4080009 SyncActivityProfilerHandler.cpp:46] profiler_stop
+outputs/experiment1/raw/trace/4_256_256_768/C-on
+/artifact/work/venv/lib/python3.14/site-packages/torch/_dynamo/pgo.py:605: UserWarning: dynamo_pgo force disabled by torch.compiler.config.force_disable_caches
+  warn_once(
+W1202 02:56:21.778000 4080009 torch/_inductor/debug.py:587] [0/0] model__12_inference_12 debug trace: /artifact/outputs/experiment1/raw/trace/4_256_256_768/C-on/torchinductor/model__12_inference_12.12
+USDT:2026-12-02 02:56:21 4080009:4080009 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 02:56:21 4080009:4080009 SyncActivityProfilerHandler.cpp:46] profiler_stop
+outputs/experiment1/raw/trace/4_256_256_768/A-off
+/artifact/work/venv/lib/python3.14/site-packages/torch/_dynamo/pgo.py:605: UserWarning: dynamo_pgo force disabled by torch.compiler.config.force_disable_caches
+  warn_once(
+W1202 02:56:21.933000 4080009 torch/_inductor/debug.py:587] [0/0] model__13_inference_13 debug trace: /artifact/outputs/experiment1/raw/trace/4_256_256_768/A-off/torchinductor/model__13_inference_13.13
+USDT:2026-12-02 02:56:21 4080009:4080009 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 02:56:21 4080009:4080009 SyncActivityProfilerHandler.cpp:46] profiler_stop
+outputs/experiment1/raw/trace/4_256_256_768/B-off
+/artifact/work/venv/lib/python3.14/site-packages/torch/_dynamo/pgo.py:605: UserWarning: dynamo_pgo force disabled by torch.compiler.config.force_disable_caches
+  warn_once(
+W1202 02:56:22.131000 4080009 torch/_inductor/debug.py:587] [0/0] model__14_inference_14 debug trace: /artifact/outputs/experiment1/raw/trace/4_256_256_768/B-off/torchinductor/model__14_inference_14.14
+USDT:2026-12-02 02:56:22 4080009:4080009 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 02:56:22 4080009:4080009 SyncActivityProfilerHandler.cpp:46] profiler_stop

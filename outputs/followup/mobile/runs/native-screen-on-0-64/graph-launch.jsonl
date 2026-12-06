@@ -1,0 +1,4 @@
+{"arm": "all", "graph_launch": ["cudaGraphLaunch"]}
+{"arm": "A", "graph_launch": ["cudaGraphLaunch"]}
+{"arm": "Aprime", "graph_launch": ["cudaGraphLaunch"]}
+{"arm": "one", "graph_launch": ["cudaGraphLaunch"]}

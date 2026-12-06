@@ -1,0 +1,15 @@
+   493	class MobileBertLMPredictionHead(nn.Module):
+   494	    def __init__(self, config):
+   495	        super().__init__()
+   496	        self.transform = MobileBertPredictionHeadTransform(config)
+   497	        # The output weights are the same as the input embeddings, but there is
+   498	        # an output-only bias for each token.
+   499	        self.dense = nn.Linear(config.vocab_size, config.hidden_size - config.embedding_size, bias=False)
+   500	        self.decoder = nn.Linear(config.embedding_size, config.vocab_size, bias=True)
+   501	        self.bias = nn.Parameter(torch.zeros(config.vocab_size))
+   502	
+   503	    def forward(self, hidden_states: torch.Tensor) -> torch.Tensor:
+   504	        hidden_states = self.transform(hidden_states)
+   505	        hidden_states = hidden_states.matmul(torch.cat([self.decoder.weight.t(), self.dense.weight], dim=0))
+   506	        hidden_states += self.decoder.bias
+   507	        return hidden_states

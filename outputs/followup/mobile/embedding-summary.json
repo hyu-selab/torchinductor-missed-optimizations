@@ -1,0 +1,13 @@
+{
+  "fixed_input_sets": 6,
+  "heads_per_set": 2,
+  "pairs_per_set": 4,
+  "comparisons": 48,
+  "passing_including_nan": 38,
+  "failing": 10,
+  "all_nan_cases": [
+    "normal_x1e+20"
+  ],
+  "passing_finite_comparisons": 30,
+  "same_mode_A_B_bit_exact": true
+}

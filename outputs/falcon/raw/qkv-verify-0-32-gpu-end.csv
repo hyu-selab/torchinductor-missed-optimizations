@@ -1,0 +1,2 @@
+index, uuid, pstate, clocks.current.sm [MHz], temperature.gpu, memory.used [MiB], utilization.gpu [%]
+0, GPU-index-0, P0, 2407 MHz, 32, 2 MiB, 0 %

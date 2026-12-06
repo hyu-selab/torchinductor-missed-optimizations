@@ -1,0 +1,28 @@
+{
+  "case": "activation",
+  "variant": "A",
+  "intervene": true,
+  "compiled_first_call_s": 3.5549277381505817,
+  "kernels_generated": 3,
+  "torch": "2.15.0+cu132",
+  "commit": "d0f2af8b66b20da4baa50644c0cd3f887a2eae2e",
+  "cuda_device": "NVIDIA RTX PRO 4500 Blackwell",
+  "counter": {
+    "stats": {
+      "calls_captured": 10,
+      "unique_graphs": 1
+    },
+    "aot_autograd": {
+      "total": 1,
+      "ok": 1
+    },
+    "inductor": {
+      "extern_calls": 2,
+      "async_compile_cache_miss": 3,
+      "benchmarking.InductorBenchmarker.benchmark": 6,
+      "benchmarking.InductorBenchmarker.benchmark_gpu": 6
+    },
+    "graph_break": {}
+  },
+  "fx_source": "/artifact/outputs/cases2/blocks.py"
+}

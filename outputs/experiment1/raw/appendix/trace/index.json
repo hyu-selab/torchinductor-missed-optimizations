@@ -1,0 +1,117 @@
+[
+  {
+    "shape_B_T_K_N": [
+      2,
+      197,
+      192,
+      576
+    ],
+    "program": "A",
+    "target_off": false,
+    "generated_kernel_count": 1,
+    "events": {
+      "registration": 2,
+      "entry_apply": 2,
+      "structural_match": 2,
+      "post_grad_pass_2": 1
+    },
+    "runtime_kernel_names": [
+      "void cutlass::Kernel2<cutlass_80_simt_sgemm_64x64_8x5_tn_align1>(cutlass_80_simt_sgemm_64x64_8x5_tn_align1::Params)",
+      "triton_poi_fused__unsafe_view_add_0"
+    ],
+    "runtime_kernel_count": 2,
+    "profile_kernel_total_us": 23.84
+  },
+  {
+    "shape_B_T_K_N": [
+      2,
+      197,
+      192,
+      576
+    ],
+    "program": "B",
+    "target_off": false,
+    "generated_kernel_count": 0,
+    "events": {
+      "registration": 2,
+      "entry_apply": 3,
+      "structural_match": 2,
+      "guard": 1,
+      "target_handler_return": 1,
+      "post_grad_pass_2": 1
+    },
+    "runtime_kernel_names": [
+      "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x64_8x5_tn_align1>(cutlass_80_simt_sgemm_128x64_8x5_tn_align1::Params)"
+    ],
+    "runtime_kernel_count": 1,
+    "profile_kernel_total_us": 19.456
+  },
+  {
+    "shape_B_T_K_N": [
+      2,
+      197,
+      192,
+      576
+    ],
+    "program": "C",
+    "target_off": false,
+    "generated_kernel_count": 0,
+    "events": {
+      "registration": 2,
+      "entry_apply": 2,
+      "post_grad_pass_2": 1
+    },
+    "runtime_kernel_names": [
+      "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x64_8x5_tn_align1>(cutlass_80_simt_sgemm_128x64_8x5_tn_align1::Params)"
+    ],
+    "runtime_kernel_count": 1,
+    "profile_kernel_total_us": 19.265
+  },
+  {
+    "shape_B_T_K_N": [
+      2,
+      197,
+      192,
+      576
+    ],
+    "program": "A",
+    "target_off": true,
+    "generated_kernel_count": 1,
+    "events": {
+      "registration": 2,
+      "entry_apply": 2,
+      "structural_match": 2,
+      "post_grad_pass_2": 1
+    },
+    "runtime_kernel_names": [
+      "void cutlass::Kernel2<cutlass_80_simt_sgemm_64x64_8x5_tn_align1>(cutlass_80_simt_sgemm_64x64_8x5_tn_align1::Params)",
+      "triton_poi_fused__unsafe_view_add_0"
+    ],
+    "runtime_kernel_count": 2,
+    "profile_kernel_total_us": 23.84
+  },
+  {
+    "shape_B_T_K_N": [
+      2,
+      197,
+      192,
+      576
+    ],
+    "program": "B",
+    "target_off": true,
+    "generated_kernel_count": 1,
+    "events": {
+      "registration": 2,
+      "entry_apply": 2,
+      "structural_match": 2,
+      "guard": 1,
+      "post_grad_pass_2": 1
+    },
+    "runtime_kernel_names": [
+      "void cutlass::Kernel2<cutlass_80_simt_sgemm_64x64_8x5_tn_align1>(cutlass_80_simt_sgemm_64x64_8x5_tn_align1::Params)",
+      "triton_poi_fused_add_0"
+    ],
+    "runtime_kernel_count": 2,
+    "profile_kernel_total_us": 23.264
+  }
+]

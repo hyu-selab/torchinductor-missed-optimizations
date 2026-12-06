@@ -1,0 +1,2 @@
+index, uuid, name, utilization.gpu [%], memory.used [MiB], clocks.current.sm [MHz], power.draw [W], temperature.gpu
+2, GPU-index-2, NVIDIA RTX PRO 4500 Blackwell, 2 %, 2 MiB, 2400 MHz, 39.20 W, 36

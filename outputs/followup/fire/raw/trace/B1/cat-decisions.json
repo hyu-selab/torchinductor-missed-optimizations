@@ -1,0 +1,122 @@
+[
+  {
+    "node": "cat",
+    "users": [
+      "aten.relu.default"
+    ],
+    "fields": {
+      "dim": "1",
+      "pointwise_uses": true,
+      "fuse_pointwise_use": true,
+      "horizontal_fuse_cat": true,
+      "has_multi_consumers": false,
+      "fusable_reduction": false
+    },
+    "result": "Pointwise"
+  },
+  {
+    "node": "cat_1",
+    "users": [
+      "prims._low_memory_max_pool_with_offsets.default"
+    ],
+    "fields": {
+      "dim": "1",
+      "pointwise_uses": false,
+      "fuse_pointwise_use": false,
+      "horizontal_fuse_cat": true,
+      "has_multi_consumers": false,
+      "fusable_reduction": false
+    },
+    "result": "Pointwise"
+  },
+  {
+    "node": "cat_2",
+    "users": [
+      "aten.convolution.default"
+    ],
+    "fields": {
+      "dim": "1",
+      "pointwise_uses": false,
+      "fuse_pointwise_use": false,
+      "horizontal_fuse_cat": true,
+      "has_multi_consumers": false,
+      "fusable_reduction": false
+    },
+    "result": "Pointwise"
+  },
+  {
+    "node": "cat_3",
+    "users": [
+      "prims._low_memory_max_pool_with_offsets.default"
+    ],
+    "fields": {
+      "dim": "1",
+      "pointwise_uses": false,
+      "fuse_pointwise_use": false,
+      "horizontal_fuse_cat": true,
+      "has_multi_consumers": false,
+      "fusable_reduction": false
+    },
+    "result": "Pointwise"
+  },
+  {
+    "node": "cat_4",
+    "users": [
+      "aten.convolution.default"
+    ],
+    "fields": {
+      "dim": "1",
+      "pointwise_uses": false,
+      "fuse_pointwise_use": false,
+      "horizontal_fuse_cat": true,
+      "has_multi_consumers": false,
+      "fusable_reduction": false
+    },
+    "result": "Pointwise"
+  },
+  {
+    "node": "cat_5",
+    "users": [
+      "aten.convolution.default"
+    ],
+    "fields": {
+      "dim": "1",
+      "pointwise_uses": false,
+      "fuse_pointwise_use": false,
+      "horizontal_fuse_cat": true,
+      "has_multi_consumers": false,
+      "fusable_reduction": false
+    },
+    "result": "Pointwise"
+  },
+  {
+    "node": "cat_6",
+    "users": [
+      "aten.convolution.default"
+    ],
+    "fields": {
+      "dim": "1",
+      "pointwise_uses": false,
+      "fuse_pointwise_use": false,
+      "horizontal_fuse_cat": true,
+      "has_multi_consumers": false,
+      "fusable_reduction": false
+    },
+    "result": "Pointwise"
+  },
+  {
+    "node": "cat_7",
+    "users": [
+      "aten.convolution.default"
+    ],
+    "fields": {
+      "dim": "1",
+      "pointwise_uses": false,
+      "fuse_pointwise_use": false,
+      "horizontal_fuse_cat": true,
+      "has_multi_consumers": false,
+      "fusable_reduction": false
+    },
+    "result": "Pointwise"
+  }
+]

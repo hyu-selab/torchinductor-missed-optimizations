@@ -1,0 +1,11 @@
+/artifact/work/venv/lib/python3.14/site-packages/torch/_dynamo/pgo.py:605: UserWarning: dynamo_pgo force disabled by torch.compiler.config.force_disable_caches
+  warn_once(
+W1202 03:35:14.395000 4095103 torch/_inductor/debug.py:587] [0/0] model__0_inference_0 debug trace: /artifact/outputs/followup/rope/raw/trace/B6/torchinductor/model__0_inference_0.0
+USDT:2026-12-02 03:35:14 4095103:4095103 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:35:14 4095103:4095103 SyncActivityProfilerHandler.cpp:46] profiler_stop
+W1202 03:35:22.773000 4095103 torch/_inductor/debug.py:587] [1/0] model__1_inference_1 debug trace: /artifact/outputs/followup/rope/raw/trace/B1/torchinductor/model__1_inference_1.1
+USDT:2026-12-02 03:35:23 4095103:4095103 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:35:23 4095103:4095103 SyncActivityProfilerHandler.cpp:46] profiler_stop
+W1202 03:35:30.965000 4095103 torch/_inductor/debug.py:587] [2/0] model__2_inference_2 debug trace: /artifact/outputs/followup/rope/raw/trace/A/torchinductor/model__2_inference_2.2
+USDT:2026-12-02 03:35:31 4095103:4095103 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:35:31 4095103:4095103 SyncActivityProfilerHandler.cpp:46] profiler_stop

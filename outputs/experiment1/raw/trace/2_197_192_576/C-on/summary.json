@@ -1,0 +1,99 @@
+{
+  "shape_B_T_K_N": [
+    2,
+    197,
+    192,
+    576
+  ],
+  "program": "C",
+  "target_off": false,
+  "generated_kernel_count": 0,
+  "compiler_counters": {
+    "stats/calls_captured": 1,
+    "stats/unique_graphs": 1,
+    "aot_autograd/total": 1,
+    "aot_autograd/ok": 1,
+    "inductor/pattern_matcher_count": 2,
+    "inductor/pattern_matcher_nodes": 2,
+    "inductor/benchmarking.InductorBenchmarker.benchmark_gpu": 2,
+    "inductor/pad_mm_bench": 1,
+    "inductor/extern_calls": 1,
+    "aten_mm_info/aten.addmm_394_576_192": 1
+  },
+  "events": {
+    "registration": 2,
+    "entry_apply": 2,
+    "post_grad_pass_2": 1
+  },
+  "other_entry_names": [
+    "pointless_view",
+    "pointless_view"
+  ],
+  "profile": {
+    "output_shape": [
+      2,
+      197,
+      576
+    ],
+    "output_dtype": "torch.float32",
+    "kernel_count": 1,
+    "kernel_total_us": 19.488,
+    "kernels": [
+      {
+        "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x64_8x5_tn_align1>(cutlass_80_simt_sgemm_128x64_8x5_tn_align1::Params)",
+        "duration_us": 19.488,
+        "ts": 5323154283165.125,
+        "args": {
+          "External id": 1030,
+          "queued": 0,
+          "device": 0,
+          "context": 1,
+          "stream": 7,
+          "correlation": 13163,
+          "registers per thread": 130,
+          "shared memory": 30720,
+          "blocks per SM": 1.3658536672592163,
+          "warps per SM": 5.463414669036865,
+          "grid": [
+            28,
+            2,
+            2
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 11,
+          "occupancy": {
+            "activeBlocksPerMultiprocessor": 3,
+            "limitingFactors": "REGS|SMEM",
+            "blockLimitRegs": 3,
+            "blockLimitSharedMem": 3,
+            "blockLimitWarps": 12,
+            "blockLimitBlocks": 24,
+            "blockLimitBarriers": 2147483647,
+            "allocatedRegistersPerBlock": 17408,
+            "allocatedSharedMemPerBlock": 31744
+          },
+          "graph id": 0,
+          "graph node id": 0,
+          "priority": 0,
+          "channel": 0,
+          "channel_type": 1
+        }
+      }
+    ],
+    "trace_categories": {
+      "": 60,
+      "cpu_op": 6,
+      "overhead": 1,
+      "cuda_runtime": 4,
+      "ac2g": 7,
+      "gpu_memset": 1,
+      "kernel": 1,
+      "cuda_driver": 1,
+      "Trace": 1
+    }
+  }
+}

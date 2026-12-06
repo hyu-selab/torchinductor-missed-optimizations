@@ -1,0 +1,78 @@
+compiling B-off
+Traceback (most recent call last):
+  File "/artifact/outputs/falcon/run.py", line 161, in <module>
+    ap=argparse.ArgumentParser();ap.add_argument('scope',choices=['qkv','full']);ap.add_argument('job',choices=['trace','verify','time']);ap.add_argument('--rep',type=int,default=0);ap.add_argument('--seq',type=int,default=32);ap.add_argument('--ckpt',default='work/falcon/checkpoint');ap.add_argument('--out',type=Path,required=True);main(ap.parse_args())
+                                                                                                                                                                                                                                                                                                                                               ~~~~^^^^^^^^^^^^^^^^^
+  File "/artifact/work/venv/lib/python3.14/site-packages/torch/utils/_contextlib.py", line 158, in inference_mode
+    return func(*args, **kwargs)
+  File "/artifact/outputs/falcon/run.py", line 120, in main
+    fn(*inputs);torch.cuda.synchronize()
+    ~~^^^^^^^^^
+  File "/artifact/work/venv/lib/python3.14/site-packages/torch/_dynamo/eval_frame.py", line 1265, in compile_wrapper
+    result = fn(*args, **kwargs)
+  File "/artifact/work/venv/lib/python3.14/site-packages/torch/_dynamo/convert_frame.py", line 2714, in __call__
+    result = self._torchdynamo_orig_backend(
+        frame, cache_entry, self.hooks, frame_state, skip=1
+    )
+  File "/artifact/work/venv/lib/python3.14/site-packages/torch/_dynamo/convert_frame.py", line 783, in __call__
+    result = _compile(
+        frame.f_code,
+    ...<18 lines>...
+        convert_frame_box=self._box,
+    )
+  File "/artifact/work/venv/lib/python3.14/site-packages/torch/_dynamo/convert_frame.py", line 2246, in _compile
+    raise InternalTorchDynamoError(
+        f"{type(e).__qualname__}: {str(e)}"
+    ).with_traceback(e.__traceback__) from None
+  File "/artifact/work/venv/lib/python3.14/site-packages/torch/_dynamo/convert_frame.py", line 2169, in _compile
+    guarded_code, tracer_output = compile_inner(code, one_graph, hooks)
+                                  ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/artifact/work/venv/lib/python3.14/site-packages/torch/_utils_internal.py", line 114, in wrapper_function
+    return function(*args, **kwargs)
+  File "/artifact/work/venv/lib/python3.14/site-packages/torch/_dynamo/convert_frame.py", line 1746, in compile_inner
+    result = _compile_inner(code, one_graph, hooks)
+  File "/artifact/work/venv/lib/python3.14/site-packages/torch/_dynamo/convert_frame.py", line 1806, in _compile_inner
+    dynamo_output = compile_frame(
+        code,
+    ...<11 lines>...
+        package=package,
+    )
+  File "/artifact/work/venv/lib/python3.14/site-packages/torch/_dynamo/convert_frame.py", line 1641, in compile_frame
+    bytecode, tracer_output = transform_code_object(code, transform)
+                              ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/artifact/work/venv/lib/python3.14/site-packages/torch/_dynamo/bytecode_transformation.py", line 1849, in transform_code_object
+    tracer_output = transformations(instructions, code_options)
+  File "/artifact/work/venv/lib/python3.14/site-packages/torch/_dynamo/convert_frame.py", line 1612, in transform
+    tracer_output = trace_frame(
+        code,
+    ...<14 lines>...
+        package=package,
+    )
+  File "/artifact/work/venv/lib/python3.14/site-packages/torch/_dynamo/convert_frame.py", line 374, in _fn
+    return fn(*args, **kwargs)
+  File "/artifact/work/venv/lib/python3.14/site-packages/torch/_dynamo/convert_frame.py", line 930, in trace_frame
+    tracer = InstructionTranslator(
+        instructions,
+    ...<15 lines>...
+        package=package,
+    )
+  File "/artifact/work/venv/lib/python3.14/site-packages/torch/_dynamo/symbolic_convert.py", line 5800, in __init__
+    output=OutputGraph(
+           ~~~~~~~~~~~^
+        code_options,
+        ^^^^^^^^^^^^^
+    ...<10 lines>...
+        package=package,
+        ^^^^^^^^^^^^^^^^
+    ),
+    ^
+  File "/artifact/work/venv/lib/python3.14/site-packages/torch/_dynamo/output_graph.py", line 1004, in __init__
+    self.install_builtins_dict_in_fglobals()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/artifact/work/venv/lib/python3.14/site-packages/torch/_dynamo/output_graph.py", line 1176, in install_builtins_dict_in_fglobals
+    f_builtins = get_builtins_dict(self.global_scope)
+  File "/artifact/work/venv/lib/python3.14/site-packages/torch/_dynamo/output_graph.py", line 606, in get_builtins_dict
+    f_builtins = global_scope["__builtins__"]
+                 ~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+torch._dynamo.exc.InternalTorchDynamoError: KeyError: __builtins__
+

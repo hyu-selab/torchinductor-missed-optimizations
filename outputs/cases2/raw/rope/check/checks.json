@@ -1,0 +1,3482 @@
+[
+  {
+    "input": "seed=0,scale=0.25",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Be",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0.0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=0,scale=0.25",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Ac",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 7.799826562404633e-09,
+    "max_rel_finite": 0.014056224899598393,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 113438,
+    "different_fraction": 0.8654632568359375,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=0,scale=0.25",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Bc",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 8.381903171539307e-09,
+    "max_rel_finite": 0.014056224899598393,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 113669,
+    "different_fraction": 0.8672256469726562,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=0,scale=0.25",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ac-Bc",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 6.51925802230835e-09,
+    "max_rel_finite": 0.0064794816414686825,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 75227,
+    "different_fraction": 0.5739364624023438,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=0,scale=1.0",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Be",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0.0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=0,scale=1.0",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Ac",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 3.725290298461914e-08,
+    "max_rel_finite": 0.075,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 115819,
+    "different_fraction": 0.8836288452148438,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=0,scale=1.0",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Bc",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 4.0978193283081055e-08,
+    "max_rel_finite": 0.225,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 115698,
+    "different_fraction": 0.8827056884765625,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=0,scale=1.0",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ac-Bc",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 3.3527612686157227e-08,
+    "max_rel_finite": 0.16216216216216217,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 84974,
+    "different_fraction": 0.6483001708984375,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=0,scale=8.0",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Be",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0.0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=0,scale=8.0",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Ac",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 1.5497207641601562e-05,
+    "max_rel_finite": 0.03715287650459672,
+    "close_equal_nan": false,
+    "bit_exact": false,
+    "different_bits_elements": 119507,
+    "different_fraction": 0.9117660522460938,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=0,scale=8.0",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Bc",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 1.52587890625e-05,
+    "max_rel_finite": 0.038669320443559856,
+    "close_equal_nan": false,
+    "bit_exact": false,
+    "different_bits_elements": 119315,
+    "different_fraction": 0.9103012084960938,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=0,scale=8.0",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ac-Bc",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 2.384185791015625e-06,
+    "max_rel_finite": 0.0205761316872428,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 80811,
+    "different_fraction": 0.6165390014648438,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=1,scale=0.25",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Be",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0.0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=1,scale=0.25",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Ac",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 8.381903171539307e-09,
+    "max_rel_finite": 0.07142857142857142,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 113582,
+    "different_fraction": 0.8665618896484375,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=1,scale=0.25",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Bc",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 8.847564458847046e-09,
+    "max_rel_finite": 0.42857142857142855,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 113499,
+    "different_fraction": 0.8659286499023438,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=1,scale=0.25",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ac-Bc",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 7.450580596923828e-09,
+    "max_rel_finite": 0.5384615384615384,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 78071,
+    "different_fraction": 0.5956344604492188,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=1,scale=1.0",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Be",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0.0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=1,scale=1.0",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Ac",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 4.470348358154297e-08,
+    "max_rel_finite": 0.03918918918918919,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 115742,
+    "different_fraction": 0.8830413818359375,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=1,scale=1.0",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Bc",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 3.5390257835388184e-08,
+    "max_rel_finite": 0.033783783783783786,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 115883,
+    "different_fraction": 0.8841171264648438,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=1,scale=1.0",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ac-Bc",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 3.166496753692627e-08,
+    "max_rel_finite": 0.007972665148063782,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 88251,
+    "different_fraction": 0.6733016967773438,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=1,scale=8.0",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Be",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0.0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=1,scale=8.0",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Ac",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 2.09808349609375e-05,
+    "max_rel_finite": 0.04397981254506128,
+    "close_equal_nan": false,
+    "bit_exact": false,
+    "different_bits_elements": 119353,
+    "different_fraction": 0.9105911254882812,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=1,scale=8.0",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Bc",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 2.1219253540039062e-05,
+    "max_rel_finite": 0.044700793078586876,
+    "close_equal_nan": false,
+    "bit_exact": false,
+    "different_bits_elements": 119083,
+    "different_fraction": 0.9085311889648438,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=1,scale=8.0",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ac-Bc",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 2.384185791015625e-06,
+    "max_rel_finite": 0.006437077566784679,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 83849,
+    "different_fraction": 0.6397171020507812,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=31,scale=0.25",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Be",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0.0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=31,scale=0.25",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Ac",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 1.0244548320770264e-08,
+    "max_rel_finite": 0.042232277526395176,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 114011,
+    "different_fraction": 0.8698348999023438,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=31,scale=0.25",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Bc",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 8.381903171539307e-09,
+    "max_rel_finite": 0.05429864253393665,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 114210,
+    "different_fraction": 0.8713531494140625,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=31,scale=0.25",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ac-Bc",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 7.450580596923828e-09,
+    "max_rel_finite": 0.09261939218523878,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 77201,
+    "different_fraction": 0.5889968872070312,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=31,scale=1.0",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Be",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0.0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=31,scale=1.0",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Ac",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 3.91155481338501e-08,
+    "max_rel_finite": 0.13829787234042554,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 115904,
+    "different_fraction": 0.88427734375,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=31,scale=1.0",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Bc",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 3.91155481338501e-08,
+    "max_rel_finite": 0.13829787234042554,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 116225,
+    "different_fraction": 0.8867263793945312,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=31,scale=1.0",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ac-Bc",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 2.9802322387695312e-08,
+    "max_rel_finite": 0.008964841014147639,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 87301,
+    "different_fraction": 0.6660537719726562,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=31,scale=8.0",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Be",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0.0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=31,scale=8.0",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Ac",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 1.8596649169921875e-05,
+    "max_rel_finite": 0.06147540983606557,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 119708,
+    "different_fraction": 0.913299560546875,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=31,scale=8.0",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Bc",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 1.8596649169921875e-05,
+    "max_rel_finite": 0.06147540983606557,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 119566,
+    "different_fraction": 0.9122161865234375,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=31,scale=8.0",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ac-Bc",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 2.384185791015625e-06,
+    "max_rel_finite": 0.008399646330680813,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 84296,
+    "different_fraction": 0.64312744140625,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "zero",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Be",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "zero",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Ac",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "zero",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Bc",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "zero",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ac-Bc",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "signed-zero",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Be",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "signed-zero",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Ac",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "signed-zero",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Bc",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "signed-zero",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ac-Bc",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "negative",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Be",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0.0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "negative",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Ac",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 7.152557373046875e-07,
+    "max_rel_finite": 0.005917159763313609,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 108496,
+    "different_fraction": 0.8277587890625,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "negative",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Bc",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 7.152557373046875e-07,
+    "max_rel_finite": 0.005366726296958855,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 108158,
+    "different_fraction": 0.8251800537109375,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "negative",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ac-Bc",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 5.662441253662109e-07,
+    "max_rel_finite": 0.005363528009535161,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 81364,
+    "different_fraction": 0.620758056640625,
+    "finite_pairs": 131072,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "NaN",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Be",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0.0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 65536,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "NaN",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Ac",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 3.725290298461914e-08,
+    "max_rel_finite": 0.075,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 57941,
+    "different_fraction": 0.44205474853515625,
+    "finite_pairs": 65536,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "NaN",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Bc",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 4.0978193283081055e-08,
+    "max_rel_finite": 0.225,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 57866,
+    "different_fraction": 0.4414825439453125,
+    "finite_pairs": 65536,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "NaN",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ac-Bc",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 2.9802322387695312e-08,
+    "max_rel_finite": 0.16216216216216217,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 41831,
+    "different_fraction": 0.31914520263671875,
+    "finite_pairs": 65536,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "+Inf",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Be",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0.0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 65536,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "+Inf",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Ac",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 3.725290298461914e-08,
+    "max_rel_finite": 0.075,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 57941,
+    "different_fraction": 0.44205474853515625,
+    "finite_pairs": 65536,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "+Inf",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Bc",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 4.0978193283081055e-08,
+    "max_rel_finite": 0.225,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 57866,
+    "different_fraction": 0.4414825439453125,
+    "finite_pairs": 65536,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "+Inf",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ac-Bc",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 2.9802322387695312e-08,
+    "max_rel_finite": 0.16216216216216217,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 41831,
+    "different_fraction": 0.31914520263671875,
+    "finite_pairs": 65536,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "-Inf",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Be",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0.0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 65536,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "-Inf",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Ac",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 3.725290298461914e-08,
+    "max_rel_finite": 0.075,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 57941,
+    "different_fraction": 0.44205474853515625,
+    "finite_pairs": 65536,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "-Inf",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ae-Bc",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 4.0978193283081055e-08,
+    "max_rel_finite": 0.225,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 57866,
+    "different_fraction": 0.4414825439453125,
+    "finite_pairs": 65536,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "-Inf",
+    "input_shape": [
+      2,
+      128,
+      512
+    ],
+    "pair": "Ac-Bc",
+    "shape": [
+      2,
+      128,
+      512
+    ],
+    "comparison_shape": [
+      2,
+      128,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 2.9802322387695312e-08,
+    "max_rel_finite": 0.16216216216216217,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 41831,
+    "different_fraction": 0.31914520263671875,
+    "finite_pairs": 65536,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=0,scale=0.25",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Be",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0.0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=0,scale=0.25",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Ac",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 1.1175870895385742e-08,
+    "max_rel_finite": 0.007044508485430675,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 13114,
+    "different_fraction": 0.8262348790322581,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=0,scale=0.25",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Bc",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 1.1175870895385742e-08,
+    "max_rel_finite": 0.007044508485430675,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 13114,
+    "different_fraction": 0.8262348790322581,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=0,scale=0.25",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ac-Bc",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0.0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=0,scale=1.0",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Be",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0.0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=0,scale=1.0",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Ac",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 5.960464477539063e-08,
+    "max_rel_finite": 0.0004708904109589041,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 13530,
+    "different_fraction": 0.8524445564516129,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=0,scale=1.0",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Bc",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 5.960464477539063e-08,
+    "max_rel_finite": 0.0004708904109589041,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 13530,
+    "different_fraction": 0.8524445564516129,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=0,scale=1.0",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ac-Bc",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0.0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=0,scale=8.0",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Be",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0.0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=0,scale=8.0",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Ac",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 1.0311603546142578e-05,
+    "max_rel_finite": 0.009569377990430622,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 13596,
+    "different_fraction": 0.8566028225806451,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=0,scale=8.0",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Bc",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 1.0311603546142578e-05,
+    "max_rel_finite": 0.009569377990430622,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 13596,
+    "different_fraction": 0.8566028225806451,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=0,scale=8.0",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ac-Bc",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0.0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=1,scale=0.25",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Be",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0.0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=1,scale=0.25",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Ac",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 1.1175870895385742e-08,
+    "max_rel_finite": 0.0009759104216960296,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 12934,
+    "different_fraction": 0.8148941532258065,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=1,scale=0.25",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Bc",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 1.1175870895385742e-08,
+    "max_rel_finite": 0.0009759104216960296,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 12934,
+    "different_fraction": 0.8148941532258065,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=1,scale=0.25",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ac-Bc",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0.0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=1,scale=1.0",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Be",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0.0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=1,scale=1.0",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Ac",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 6.705522537231445e-08,
+    "max_rel_finite": 0.0017283950617283952,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 13529,
+    "different_fraction": 0.8523815524193549,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=1,scale=1.0",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Bc",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 6.705522537231445e-08,
+    "max_rel_finite": 0.0017283950617283952,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 13529,
+    "different_fraction": 0.8523815524193549,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=1,scale=1.0",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ac-Bc",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0.0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=1,scale=8.0",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Be",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0.0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=1,scale=8.0",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Ac",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 1.1444091796875e-05,
+    "max_rel_finite": 0.0016779188924515005,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 13225,
+    "different_fraction": 0.8332283266129032,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=1,scale=8.0",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Bc",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 1.1444091796875e-05,
+    "max_rel_finite": 0.0016779188924515005,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 13225,
+    "different_fraction": 0.8332283266129032,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=1,scale=8.0",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ac-Bc",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0.0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=31,scale=0.25",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Be",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0.0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=31,scale=0.25",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Ac",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 1.1175870895385742e-08,
+    "max_rel_finite": 0.0015034364261168386,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 13174,
+    "different_fraction": 0.8300151209677419,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=31,scale=0.25",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Bc",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 1.1175870895385742e-08,
+    "max_rel_finite": 0.0015034364261168386,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 13174,
+    "different_fraction": 0.8300151209677419,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=31,scale=0.25",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ac-Bc",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0.0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=31,scale=1.0",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Be",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0.0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=31,scale=1.0",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Ac",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 5.21540641784668e-08,
+    "max_rel_finite": 0.008985879332477536,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 13493,
+    "different_fraction": 0.8501134072580645,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=31,scale=1.0",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Bc",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 5.21540641784668e-08,
+    "max_rel_finite": 0.008985879332477536,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 13493,
+    "different_fraction": 0.8501134072580645,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=31,scale=1.0",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ac-Bc",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0.0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=31,scale=8.0",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Be",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0.0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=31,scale=8.0",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Ac",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 7.62939453125e-06,
+    "max_rel_finite": 0.02014622258326564,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 12217,
+    "different_fraction": 0.7697202620967742,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=31,scale=8.0",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Bc",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 7.62939453125e-06,
+    "max_rel_finite": 0.02014622258326564,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 12217,
+    "different_fraction": 0.7697202620967742,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "seed=31,scale=8.0",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ac-Bc",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0.0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "zero",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Be",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "zero",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Ac",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "zero",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Bc",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "zero",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ac-Bc",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "signed-zero",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Be",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "signed-zero",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Ac",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "signed-zero",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Bc",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "signed-zero",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ac-Bc",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "negative",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Be",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0.0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "negative",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Ac",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 7.152557373046875e-07,
+    "max_rel_finite": 0.00550185873605948,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 12978,
+    "different_fraction": 0.8176663306451613,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "negative",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Bc",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 7.152557373046875e-07,
+    "max_rel_finite": 0.00550185873605948,
+    "close_equal_nan": true,
+    "bit_exact": false,
+    "different_bits_elements": 12978,
+    "different_fraction": 0.8176663306451613,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "negative",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ac-Bc",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0.0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 15872,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "NaN",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Be",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": null,
+    "max_rel_finite": null,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 0,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "NaN",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Ac",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": null,
+    "max_rel_finite": null,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 0,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "NaN",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Bc",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": null,
+    "max_rel_finite": null,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 0,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "NaN",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ac-Bc",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": null,
+    "max_rel_finite": null,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 0,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "+Inf",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Be",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": null,
+    "max_rel_finite": null,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 0,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "+Inf",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Ac",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": null,
+    "max_rel_finite": null,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 0,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "+Inf",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Bc",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": null,
+    "max_rel_finite": null,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 0,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "+Inf",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ac-Bc",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": null,
+    "max_rel_finite": null,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 0,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "-Inf",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Be",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": null,
+    "max_rel_finite": null,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 0,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "-Inf",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Ac",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": null,
+    "max_rel_finite": null,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 0,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "-Inf",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ae-Bc",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": null,
+    "max_rel_finite": null,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 0,
+    "nonfinite_class_mismatch": 0
+  },
+  {
+    "input": "-Inf",
+    "input_shape": [
+      1,
+      31,
+      512
+    ],
+    "pair": "Ac-Bc",
+    "shape": [
+      1,
+      31,
+      512
+    ],
+    "comparison_shape": [
+      1,
+      31,
+      512
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": null,
+    "max_rel_finite": null,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 0,
+    "nonfinite_class_mismatch": 0
+  }
+]

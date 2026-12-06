@@ -1,0 +1,8 @@
+{
+  "all_named_parameters_and_buffers_identical_objects_and_data_ptrs": true,
+  "named_tensors": 1122,
+  "distinct_tensors": 1120,
+  "distinct_model_objects": 3,
+  "shared_input_objects": true,
+  "module_count": 1197
+}

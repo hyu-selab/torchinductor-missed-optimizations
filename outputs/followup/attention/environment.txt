@@ -1,0 +1,17 @@
+torch 2.15.0
+triton 3.9.0
+transformers 5.25.0
+tokenizers 0.23.3
+huggingface_hub 2.5.0
+Python 3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]
+Kernel Linux-7.0.0-43-generic-x86_64-with-glibc2.43
+Torch git d0f2af8b66b20da4baa50644c0cd3f887a2eae2e
+Torch CUDA 13.2
+cuDNN 92600
+Upstream source pinned sha256 and match to dependency
+['c8713a772b52543779455d9057cdecd4e946e879396ca2f5ba664d305dff0002', 'c8713a772b52543779455d9057cdecd4e946e879396ca2f5ba664d305dff0002']
+Host-scoped GPU2 selection via CUDA_VISIBLE_DEVICES=2
+Checkpoint loader read complete checkpoint state without missing, unexpected, mismatched keys or errors
+Checkpoint model metadata {"_id":"621ffdc136468d709f177cf3","id":"YituTech/conv-bert-small","private":false,"pipeline_tag":"feature-extraction","library_name":"transformers","tags":["transformers","pytorch","tf","convbert","feature-extraction","endpoints_compatible","region:us"],"downloads":425,"likes":2,"modelId":"YituTech/conv-bert-small","author":"YituTech","sha":"9a11330184f20d78feb3fd45edd1e8dad23205e8","lastModified":"2021-02-24T11:26:46.000Z","gated":false,"disabled":false,"config":{"architectures":["ConvBertModel"],"model_type":"convbert"},"transformersInfo":{"auto_model":"AutoModel","pipeline_tag":"feature-extraction","processor":"AutoTokenizer"},"siblings":[{"rfilename":".gitattributes"},{"rfilename":"config.json"},{"rfilename":"pytorch_model.bin"},{"rfilename":"tf_model.h5"},{"rfilename":"vocab.txt"}],"spaces":[],"createdAt":"2022-03-02T23:29:05.000Z","usedStorage":475033516}
+name, uuid, pci.bus_id, memory.total [MiB], driver_version
+NVIDIA RTX PRO 4500 Blackwell, GPU-index-2, 00000000:4E:00.0, 32623 MiB, 595.99.02

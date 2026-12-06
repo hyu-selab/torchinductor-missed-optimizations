@@ -1,0 +1,37 @@
+{
+  "arm": "A_off",
+  "kernel_names_order_identical": true,
+  "wrapper_calls_identical": true,
+  "stock_kernels": [
+    "void cutlass::Kernel2<cutlass_80_simt_sgemm_64x64_8x5_tn_align1>(cutlass_80_simt_sgemm_64x64_8x5_tn_align1::Params)",
+    "triton_poi_fused__unsafe_view_add_0"
+  ],
+  "reference_kernels": [
+    "void cutlass::Kernel2<cutlass_80_simt_sgemm_64x64_8x5_tn_align1>(cutlass_80_simt_sgemm_64x64_8x5_tn_align1::Params)",
+    "triton_poi_fused__unsafe_view_add_0"
+  ],
+  "stock_calls": [
+    "extern_kernels.mm(reinterpret_tensor(arg1_1, (394, 192), (192, 1), 0), reinterpret_tensor(arg0_1, (192, 576), (1, 192), 0), out=buf0)",
+    "triton_poi_fused__unsafe_view_add_0.run(buf1, arg2_1, 226944, stream=raw_stream0)"
+  ],
+  "reference_calls": [
+    "extern_kernels.mm(reinterpret_tensor(arg1_1, (394, 192), (192, 1), 0), reinterpret_tensor(arg0_1, (192, 576), (1, 192), 0), out=buf0)",
+    "triton_poi_fused__unsafe_view_add_0.run(buf1, arg2_1, 226944, stream=raw_stream0)"
+  ],
+  "shape": [
+    2,
+    197,
+    192,
+    576
+  ],
+  "reference": "raw/appendix/trace/2_197_192_576/A-off",
+  "gpu_uuid": "index-1",
+  "config": {
+    "force_disable_caches": false,
+    "fx_graph_cache": false,
+    "fx_graph_remote_cache": false,
+    "autograd_cache": false,
+    "remote_autograd_cache": false,
+    "trace_enabled": false
+  }
+}

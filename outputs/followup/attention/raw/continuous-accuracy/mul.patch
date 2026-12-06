@@ -1,0 +1,11 @@
+--- upstream/ConvBertSelfAttention.forward
++++ revised/ConvBertSelfAttention.forward
+@@ -46,7 +46,7 @@
+         input_shape[0], -1, self.all_head_size, self.conv_kernel_size
+     )
+     conv_out_layer = torch.reshape(conv_out_layer, [-1, self.attention_head_size, self.conv_kernel_size])
+-    conv_out_layer = torch.matmul(conv_out_layer, conv_kernel_layer)
++    conv_out_layer = (conv_out_layer * conv_kernel_layer.transpose(1, 2)).sum(dim=-1, keepdim=True)
+     conv_out_layer = torch.reshape(conv_out_layer, [-1, self.all_head_size])
+ 
+     # Take the dot product between "query" and "key" to get the raw attention scores.

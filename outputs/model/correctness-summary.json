@@ -1,0 +1,58 @@
+{
+  "full-off-check-0-17": {
+    "rows": 32,
+    "passed": 32,
+    "max_abs_finite_pairs": 180.0,
+    "max_bit_fraction": 1.0,
+    "nonfinite_class_mismatch": 0
+  },
+  "full-off-trace-0-64": {
+    "rows": 32,
+    "passed": 32,
+    "max_abs_finite_pairs": 160.0,
+    "max_bit_fraction": 1.0,
+    "nonfinite_class_mismatch": 0
+  },
+  "full-on-check-0-17": {
+    "rows": 32,
+    "passed": 32,
+    "max_abs_finite_pairs": 180.0,
+    "max_bit_fraction": 1.0,
+    "nonfinite_class_mismatch": 0
+  },
+  "full-on-trace-0-64": {
+    "rows": 32,
+    "passed": 32,
+    "max_abs_finite_pairs": 160.0,
+    "max_bit_fraction": 1.0,
+    "nonfinite_class_mismatch": 0
+  },
+  "head-off-check-0-17": {
+    "rows": 16,
+    "passed": 16,
+    "max_abs_finite_pairs": 1.9073486328125e-05,
+    "max_bit_fraction": 0.8506679849057768,
+    "nonfinite_class_mismatch": 0
+  },
+  "head-off-trace-0-64": {
+    "rows": 16,
+    "passed": 16,
+    "max_abs_finite_pairs": 2.09808349609375e-05,
+    "max_bit_fraction": 0.8215848916355416,
+    "nonfinite_class_mismatch": 0
+  },
+  "head-on-check-0-17": {
+    "rows": 16,
+    "passed": 16,
+    "max_abs_finite_pairs": 4.57763671875e-05,
+    "max_bit_fraction": 0.9018509310545527,
+    "nonfinite_class_mismatch": 0
+  },
+  "head-on-trace-0-64": {
+    "rows": 16,
+    "passed": 16,
+    "max_abs_finite_pairs": 5.340576171875e-05,
+    "max_bit_fraction": 0.890008897270821,
+    "nonfinite_class_mismatch": 0
+  }
+}

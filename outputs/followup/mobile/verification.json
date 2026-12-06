@@ -1,0 +1,26 @@
+{
+  "completed_final_processes": 14,
+  "unique_graph_compiles_final": 56,
+  "timed_whole_model_calls": 15120,
+  "block_samples": 2520,
+  "graph_capture_comparisons": {
+    "A_eager": 112,
+    "ordinary_same_arm": 112
+  },
+  "all_ordinary_vs_replay_bit_exact": true,
+  "primary_output_comparisons": 160,
+  "primary_within_tolerance": {
+    "A_eager/all_eager": 40,
+    "A_eager/all_compiled": 40,
+    "A_compiled/all_compiled": 40,
+    "A_eager/A_compiled": 40
+  },
+  "primary_bit_exact": {
+    "A_eager/all_eager": 40,
+    "A_eager/all_compiled": 0,
+    "A_compiled/all_compiled": 40,
+    "A_eager/A_compiled": 0
+  },
+  "frozen_control_ast_identical": 14,
+  "same_input_ids_across_final": true
+}

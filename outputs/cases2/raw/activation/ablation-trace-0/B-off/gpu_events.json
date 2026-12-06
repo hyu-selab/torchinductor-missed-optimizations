@@ -1,0 +1,36 @@
+{
+  "events": [
+    {
+      "name": "triton_poi_fused_convolution_split_0",
+      "us": 1.568000000000211
+    },
+    {
+      "name": "void convolve_common_engine_float_NHWC<float, float, 1024, 5, 5, 3, 3, 3, true, false, false, false, false>(int, int, int, float const*, float const*, int, float*, conv_kernel_common_params, unsigned long long, unsigned long, float, float, bool, float const*, float const*, bool, bool)",
+      "us": 5.88799999999992
+    },
+    {
+      "name": "triton_poi_fused__native_batch_norm_legit_no_training_1",
+      "us": 1.5359999999996035
+    },
+    {
+      "name": "triton_poi_fused_cat_relu_split_2",
+      "us": 1.1840000000001965
+    },
+    {
+      "name": "void convolve_common_engine_float_NHWC<float, float, 128, 5, 5, 3, 3, 3, true, false, false, false, false>(int, int, int, float const*, float const*, int, float*, conv_kernel_common_params, unsigned long long, unsigned long, float, float, bool, float const*, float const*, bool, bool)",
+      "us": 8.672000000000025
+    },
+    {
+      "name": "triton_poi_fused_cat_convolution_relu_split_3",
+      "us": 1.1840000000001965
+    }
+  ],
+  "device_activity_us": 20.032000000000153,
+  "kernel_us_excluding_memory_api": 20.032000000000153,
+  "output_shape": [
+    2,
+    116,
+    28,
+    28
+  ]
+}

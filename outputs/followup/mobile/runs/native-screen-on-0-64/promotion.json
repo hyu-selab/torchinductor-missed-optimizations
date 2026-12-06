@@ -1,0 +1,21 @@
+{
+  "median_event_us": {
+    "A": 2887.7813021341963,
+    "A2": 2927.38660176595,
+    "Aprime": 3025.509198506673,
+    "one": 2982.192039489746,
+    "all": 2849.655946095784
+  },
+  "median_wall_us": {
+    "A": 2893.2721666666666,
+    "A2": 2931.27675,
+    "Aprime": 3029.2955,
+    "one": 2986.241,
+    "all": 2853.7943333333333
+  },
+  "score_pct": 1.3202300330096284,
+  "control_max_pct": 4.769332645470414,
+  "all_four_graphs_observed": true,
+  "all_screen_comparisons_pass": true,
+  "passed": false
+}

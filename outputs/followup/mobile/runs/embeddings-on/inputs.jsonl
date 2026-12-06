@@ -1,0 +1,6 @@
+{"case": "word_lookup", "nan": 0, "posinf": 0, "neginf": 0, "max_abs_finite": 0.46018263697624207}
+{"case": "normal_x1", "nan": 0, "posinf": 0, "neginf": 0, "max_abs_finite": 3.9957070350646973}
+{"case": "normal_x4", "nan": 0, "posinf": 0, "neginf": 0, "max_abs_finite": 15.982828140258789}
+{"case": "normal_x100", "nan": 0, "posinf": 0, "neginf": 0, "max_abs_finite": 399.5707092285156}
+{"case": "normal_x10000", "nan": 0, "posinf": 0, "neginf": 0, "max_abs_finite": 39957.0703125}
+{"case": "normal_x1e+20", "nan": 0, "posinf": 0, "neginf": 0, "max_abs_finite": 3.995707234924951e+20}

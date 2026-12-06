@@ -1,0 +1,51 @@
+{
+  "generated_kernels": 4,
+  "check_Ae": {
+    "shape": [
+      2,
+      116,
+      28,
+      28
+    ],
+    "comparison_shape": [
+      2,
+      116,
+      28,
+      28
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0.0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 181888,
+    "nonfinite_class_mismatch": 0
+  },
+  "check_same_eager": {
+    "shape": [
+      2,
+      116,
+      28,
+      28
+    ],
+    "comparison_shape": [
+      2,
+      116,
+      28,
+      28
+    ],
+    "dtype": "torch.float32",
+    "comparison_dtype": "torch.float32",
+    "max_abs_finite": 0.0,
+    "max_rel_finite": 0.0,
+    "close_equal_nan": true,
+    "bit_exact": true,
+    "different_bits_elements": 0,
+    "different_fraction": 0.0,
+    "finite_pairs": 181888,
+    "nonfinite_class_mismatch": 0
+  }
+}

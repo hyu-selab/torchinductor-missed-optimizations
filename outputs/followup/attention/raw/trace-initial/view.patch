@@ -1,0 +1,29 @@
+--- upstream/ConvBertSelfAttention.forward
++++ revised/ConvBertSelfAttention.forward
+@@ -33,20 +33,12 @@
+     conv_kernel_layer = torch.softmax(conv_kernel_layer, dim=1)
+ 
+     conv_out_layer = self.conv_out_layer(hidden_states)
+-    conv_out_layer = torch.reshape(conv_out_layer, [input_shape[0], -1, self.all_head_size])
+-    conv_out_layer = conv_out_layer.transpose(1, 2).contiguous().unsqueeze(-1)
+-    conv_out_layer = nn.functional.unfold(
+-        conv_out_layer,
+-        kernel_size=[self.conv_kernel_size, 1],
+-        dilation=1,
+-        padding=[(self.conv_kernel_size - 1) // 2, 0],
+-        stride=1,
+-    )
+-    conv_out_layer = conv_out_layer.transpose(1, 2).reshape(
+-        input_shape[0], -1, self.all_head_size, self.conv_kernel_size
+-    )
+-    conv_out_layer = torch.reshape(conv_out_layer, [-1, self.attention_head_size, self.conv_kernel_size])
+-    conv_out_layer = torch.matmul(conv_out_layer, conv_kernel_layer)
++    width = self.conv_kernel_size
++    pad = (width - 1) // 2
++    windows = torch.nn.functional.pad(conv_out_layer, (0, 0, pad, pad)).unfold(1, width, 1)
++    windows = windows.reshape(*input_shape, self.num_attention_heads, self.attention_head_size, width)
++    weights = conv_kernel_layer.reshape(*input_shape, self.num_attention_heads, 1, width)
++    conv_out_layer = (windows * weights).sum(dim=-1)
+     conv_out_layer = torch.reshape(conv_out_layer, [-1, self.all_head_size])
+ 
+     # Take the dot product between "query" and "key" to get the raw attention scores.

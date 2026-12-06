@@ -1,0 +1,75 @@
+{
+  "input": "FP32, inference, no TF32/autocast; fixed shapes compiled fullgraph=True dynamic=False",
+  "A_B": {
+    "activation": [
+      "where",
+      "relu"
+    ],
+    "rope": [
+      "real_pairs",
+      "reference"
+    ]
+  },
+  "primary_shapes": {
+    "activation": [
+      2,
+      116,
+      28,
+      28
+    ],
+    "rope": [
+      2,
+      128,
+      512
+    ]
+  },
+  "other_shapes": {
+    "activation": [
+      1,
+      116,
+      14,
+      14
+    ],
+    "rope": [
+      1,
+      31,
+      512
+    ]
+  },
+  "correctness": {
+    "rtol": 0.0001,
+    "atol": 1e-05,
+    "reason": "Issue reproduction thresholds, fixed before runs. Max relative error = abs(diff)/abs(reference) for non-zero finite reference, infinity for zero vs nonzero. Separate NaN masks and inf signs; signed zero and NaN payload differences appear in int32 bit comparisons.",
+    "finite_seeds": [
+      0,
+      1,
+      31
+    ],
+    "scales": [
+      0.25,
+      1,
+      8
+    ],
+    "specials": [
+      "zero",
+      "signed-zero",
+      "negative",
+      "NaN",
+      "positive infinity",
+      "negative infinity"
+    ]
+  },
+  "timing": {
+    "processes": 5,
+    "blocks_per_process": 18,
+    "balanced": "shuffle A,B,A2 at each block; A2 uses same exact compiled callable and input as A",
+    "primary": "CUDA Events around replay of a captured sequence of 24 static forwards, divided by 24; a single host submission per sample; same FP32 inputs/params across processes",
+    "secondary": "CUDA Events and perf_counter around 24 ordinary eager-dispatch compiled calls, host includes synchronized wait; records dispatch gaps",
+    "aggregation": "paired process-level block-median time ratios; intervals are two-sided Student t over 5 independent processes, 4 df, on log ratio; arithmetic times use t intervals; process timing sample variance. Conditional on host/load."
+  },
+  "profiling": "Separate stock observer process with exact native compiler predicates logged and unmodified return values. Extra diagnostic compiles block only matching positive predicate. torch.profiler sums device kernel durations separately. No profiling/tracing during timing.",
+  "ablation": {
+    "planned_after_stock_probe_before_ablation_data": "Positive and countercheck compiles: force a single BN output (activation) or completed Q and K RoPE intermediates, defined by FX target, shape, and users in installed graph. Both programs use identical predicate. All other heuristics retained. Four cells timed in one process balanced via shuffling, 22 interleaved blocks of 24 captured forwards after compile, compare kernel side effects. Five independent processes per family."
+  },
+  "supplemental_edge_check": "After initial edge suite, inject NaN/+Inf/-Inf at [0,58,0,0] in second/active chunk to isolate activation; the prior [0,0,0,0] position selects passthrough. Same predeclared thresholds."
+}

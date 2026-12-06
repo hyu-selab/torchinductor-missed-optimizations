@@ -1,0 +1,139 @@
+{
+  "primary_processes": 9,
+  "primary_per_process": {
+    "101": {
+      "time": 294,
+      "accuracy": 312,
+      "compile": 6,
+      "shared_tensors": 6,
+      "replay_accuracy": 6,
+      "environment": 1
+    },
+    "102": {
+      "time": 294,
+      "accuracy": 312,
+      "compile": 6,
+      "shared_tensors": 6,
+      "replay_accuracy": 6,
+      "environment": 1
+    },
+    "103": {
+      "time": 294,
+      "accuracy": 312,
+      "compile": 6,
+      "shared_tensors": 6,
+      "replay_accuracy": 6,
+      "environment": 1
+    },
+    "104": {
+      "time": 294,
+      "accuracy": 312,
+      "compile": 6,
+      "shared_tensors": 6,
+      "replay_accuracy": 6,
+      "environment": 1
+    },
+    "105": {
+      "time": 294,
+      "accuracy": 312,
+      "compile": 6,
+      "shared_tensors": 6,
+      "replay_accuracy": 6,
+      "environment": 1
+    },
+    "106": {
+      "time": 294,
+      "accuracy": 312,
+      "compile": 6,
+      "shared_tensors": 6,
+      "replay_accuracy": 6,
+      "environment": 1
+    },
+    "107": {
+      "time": 294,
+      "accuracy": 312,
+      "compile": 6,
+      "shared_tensors": 6,
+      "replay_accuracy": 6,
+      "environment": 1
+    },
+    "108": {
+      "time": 294,
+      "accuracy": 312,
+      "compile": 6,
+      "shared_tensors": 6,
+      "replay_accuracy": 6,
+      "environment": 1
+    },
+    "109": {
+      "time": 294,
+      "accuracy": 312,
+      "compile": 6,
+      "shared_tensors": 6,
+      "replay_accuracy": 6,
+      "environment": 1
+    }
+  },
+  "total": {
+    "time": 2646,
+    "accuracy": 2808,
+    "compile": 54,
+    "shared_tensors": 54,
+    "replay_accuracy": 54,
+    "environment": 9
+  },
+  "finite_positive_timing": true,
+  "object_and_pointer_checks": "244 of 244 for every arm",
+  "fullgraph_compile": "1 graph per arm in all 9 processes",
+  "heldout_primary_recomputed": "per-process.csv bytewise equal, all primary.json fields equal except aggregation timestamp",
+  "selective_boundary_counts": {
+    "('B-off', 'sum_input')": 18,
+    "('B-off', 'retain_sum_boundary')": 54,
+    "('B', 'sum_input')": 18
+  },
+  "cuda_kernel_counts": {
+    "A": 123,
+    "B": 114,
+    "A-off": 123,
+    "B-off": 132
+  },
+  "ablation_nontriton_kernel_name_and_order_equal": true,
+  "local_report_links_checked": 40,
+  "patch_dry_run": "all three patch -p1 --dry-run succeeded",
+  "input_sha256_verified": 7,
+  "archived_trace_dirs": {
+    "A": [
+      "fx_graph_readable.py",
+      "fx_graph_runnable.py",
+      "fx_graph_transformed.py",
+      "ir_post_fusion.txt",
+      "ir_pre_fusion.txt",
+      "output_code.py"
+    ],
+    "B": [
+      "fx_graph_readable.py",
+      "fx_graph_runnable.py",
+      "fx_graph_transformed.py",
+      "ir_post_fusion.txt",
+      "ir_pre_fusion.txt",
+      "output_code.py"
+    ],
+    "A-off": [
+      "fx_graph_readable.py",
+      "fx_graph_runnable.py",
+      "fx_graph_transformed.py",
+      "ir_post_fusion.txt",
+      "ir_pre_fusion.txt",
+      "output_code.py"
+    ],
+    "B-off": [
+      "fx_graph_readable.py",
+      "fx_graph_runnable.py",
+      "fx_graph_transformed.py",
+      "ir_post_fusion.txt",
+      "ir_pre_fusion.txt",
+      "output_code.py"
+    ]
+  },
+  "last_launcher_exit": "127 after Python completed; final log retained with el: command not found; all required 9 x 625 JSONL records present"
+}

@@ -1,0 +1,12 @@
+compile all
+compile A
+compile Aprime
+compile one
+USDT:2026-12-02 03:46:00 4099572:4099572 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:46:00 4099572:4099572 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-02 03:46:00 4099572:4099572 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:46:00 4099572:4099572 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-02 03:46:00 4099572:4099572 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:46:00 4099572:4099572 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-02 03:46:00 4099572:4099572 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:46:00 4099572:4099572 SyncActivityProfilerHandler.cpp:46] profiler_stop

@@ -1,0 +1,12 @@
+{"consumer": "mul_3", "target": "aten.mul.Tensor", "eligible": true, "off": true, "before": "Pointwise", "after": "ComputedBuffer"}
+{"consumer": "mul_12", "target": "aten.mul.Tensor", "eligible": true, "off": true, "before": "Pointwise", "after": "ComputedBuffer"}
+{"consumer": "mul_21", "target": "aten.mul.Tensor", "eligible": true, "off": true, "before": "Pointwise", "after": "ComputedBuffer"}
+{"consumer": "mul_30", "target": "aten.mul.Tensor", "eligible": true, "off": true, "before": "Pointwise", "after": "ComputedBuffer"}
+{"consumer": "mul_39", "target": "aten.mul.Tensor", "eligible": true, "off": true, "before": "Pointwise", "after": "ComputedBuffer"}
+{"consumer": "mul_48", "target": "aten.mul.Tensor", "eligible": true, "off": true, "before": "Pointwise", "after": "ComputedBuffer"}
+{"consumer": "mul_57", "target": "aten.mul.Tensor", "eligible": true, "off": true, "before": "Pointwise", "after": "ComputedBuffer"}
+{"consumer": "mul_66", "target": "aten.mul.Tensor", "eligible": true, "off": true, "before": "Pointwise", "after": "ComputedBuffer"}
+{"consumer": "mul_75", "target": "aten.mul.Tensor", "eligible": true, "off": true, "before": "Pointwise", "after": "ComputedBuffer"}
+{"consumer": "mul_84", "target": "aten.mul.Tensor", "eligible": true, "off": true, "before": "Pointwise", "after": "ComputedBuffer"}
+{"consumer": "mul_93", "target": "aten.mul.Tensor", "eligible": true, "off": true, "before": "Pointwise", "after": "ComputedBuffer"}
+{"consumer": "mul_102", "target": "aten.mul.Tensor", "eligible": true, "off": true, "before": "Pointwise", "after": "ComputedBuffer"}

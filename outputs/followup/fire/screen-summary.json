@@ -1,0 +1,154 @@
+{
+  "ordinary": {
+    "event_us": {
+      "AA": 618.7946597735088,
+      "B1": 632.7093243598938,
+      "C": 638.8399998346965,
+      "B8": 633.4399978319805,
+      "A": 614.3186688423157
+    },
+    "wall_us": {
+      "AA": 620.2041666666667,
+      "B1": 634.0160833333334,
+      "C": 640.2044166666667,
+      "B8": 634.7632083333333,
+      "A": 615.6458749999999
+    }
+  },
+  "replay": {
+    "event_us": {
+      "B8": 437.11864948272705,
+      "B1": 436.0426664352417,
+      "C": 435.4679981867472,
+      "AA": 435.0386659304301,
+      "A": 435.206671555837
+    },
+    "wall_us": {
+      "B8": 438.4798333333333,
+      "B1": 437.30904166666664,
+      "C": 436.68529166666667,
+      "AA": 436.29908333333333,
+      "A": 436.50199999999995
+    }
+  },
+  "profile": {
+    "B8": {
+      "count": 86,
+      "sum_us": 461.852
+    },
+    "B1": {
+      "count": 86,
+      "sum_us": 459.809
+    },
+    "A": {
+      "count": 86,
+      "sum_us": 463.16700000000003
+    }
+  },
+  "accuracy": {
+    "B1": {
+      "Ae-Be": {
+        "pass": 6,
+        "n_inputs": 6,
+        "n_total_logits": 6000,
+        "n_different_bits_values": 0,
+        "abs_max": 0.0,
+        "nonfinite_mismatches": 0
+      },
+      "Ae-Ac": {
+        "pass": 6,
+        "n_inputs": 6,
+        "n_total_logits": 6000,
+        "n_different_bits_values": 5441,
+        "abs_max": 2.09808349609375e-05,
+        "nonfinite_mismatches": 0
+      },
+      "Ae-Bc": {
+        "pass": 6,
+        "n_inputs": 6,
+        "n_total_logits": 6000,
+        "n_different_bits_values": 5441,
+        "abs_max": 2.09808349609375e-05,
+        "nonfinite_mismatches": 0
+      },
+      "Ac-Bc": {
+        "pass": 6,
+        "n_inputs": 6,
+        "n_total_logits": 6000,
+        "n_different_bits_values": 0,
+        "abs_max": 0.0,
+        "nonfinite_mismatches": 0
+      }
+    },
+    "B8": {
+      "Ae-Be": {
+        "pass": 6,
+        "n_inputs": 6,
+        "n_total_logits": 6000,
+        "n_different_bits_values": 0,
+        "abs_max": 0.0,
+        "nonfinite_mismatches": 0
+      },
+      "Ae-Ac": {
+        "pass": 6,
+        "n_inputs": 6,
+        "n_total_logits": 6000,
+        "n_different_bits_values": 5441,
+        "abs_max": 2.09808349609375e-05,
+        "nonfinite_mismatches": 0
+      },
+      "Ae-Bc": {
+        "pass": 6,
+        "n_inputs": 6,
+        "n_total_logits": 6000,
+        "n_different_bits_values": 5441,
+        "abs_max": 2.09808349609375e-05,
+        "nonfinite_mismatches": 0
+      },
+      "Ac-Bc": {
+        "pass": 6,
+        "n_inputs": 6,
+        "n_total_logits": 6000,
+        "n_different_bits_values": 0,
+        "abs_max": 0.0,
+        "nonfinite_mismatches": 0
+      }
+    }
+  },
+  "ir": {
+    "B8": [
+      {
+        "result": "Pointwise",
+        "horizontal_fuse_cat": true,
+        "fuse_pointwise_use": true,
+        "pointwise_uses": true,
+        "count": 8
+      }
+    ],
+    "B1": [
+      {
+        "result": "Pointwise",
+        "horizontal_fuse_cat": true,
+        "fuse_pointwise_use": true,
+        "pointwise_uses": true,
+        "count": 1
+      },
+      {
+        "result": "Pointwise",
+        "horizontal_fuse_cat": true,
+        "fuse_pointwise_use": false,
+        "pointwise_uses": false,
+        "count": 7
+      }
+    ],
+    "A": [
+      {
+        "result": "Pointwise",
+        "horizontal_fuse_cat": true,
+        "fuse_pointwise_use": false,
+        "pointwise_uses": false,
+        "count": 8
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "node": "mul",
+    "op": "aten.mul.Tensor",
+    "users": {
+      "mul_1": "aten.mul.Tensor"
+    },
+    "origin": "rsqrt",
+    "origin_op": "aten.rsqrt.default",
+    "predicate": "should_realize_on_reuse",
+    "users_count": 1568,
+    "stock": false,
+    "reads": 1,
+    "opcount": 4,
+    "graph_reuse": false,
+    "override": false
+  }
+]

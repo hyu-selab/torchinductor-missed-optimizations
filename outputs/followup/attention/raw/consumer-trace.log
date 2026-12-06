@@ -1,0 +1,17 @@
+/artifact/work/venv/lib/python3.14/site-packages/torch/_dynamo/pgo.py:605: UserWarning: dynamo_pgo force disabled by torch.compiler.config.force_disable_caches
+  warn_once(
+W1202 03:48:20.925000 4100294 torch/_inductor/debug.py:587] [0/0] model__0_inference_0 debug trace: /artifact/outputs/followup/attention/raw/consumer-trace/P/torchinductor/model__0_inference_0.0
+USDT:2026-12-02 03:48:21 4100294:4100294 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:48:21 4100294:4100294 SyncActivityProfilerHandler.cpp:46] profiler_stop
+W1202 03:48:31.918000 4100294 torch/_inductor/debug.py:587] [1/0] model__1_inference_1 debug trace: /artifact/outputs/followup/attention/raw/consumer-trace/A/torchinductor/model__1_inference_1.1
+USDT:2026-12-02 03:48:32 4100294:4100294 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:48:32 4100294:4100294 SyncActivityProfilerHandler.cpp:46] profiler_stop
+W1202 03:48:43.304000 4100294 torch/_inductor/debug.py:587] [2/0] model__2_inference_2 debug trace: /artifact/outputs/followup/attention/raw/consumer-trace/mul-all/torchinductor/model__2_inference_2.2
+USDT:2026-12-02 03:48:44 4100294:4100294 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:48:44 4100294:4100294 SyncActivityProfilerHandler.cpp:46] profiler_stop
+W1202 03:48:54.655000 4100294 torch/_inductor/debug.py:587] [3/0] model__3_inference_3 debug trace: /artifact/outputs/followup/attention/raw/consumer-trace/A-off/torchinductor/model__3_inference_3.3
+USDT:2026-12-02 03:48:55 4100294:4100294 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:48:55 4100294:4100294 SyncActivityProfilerHandler.cpp:46] profiler_stop
+W1202 03:49:06.104000 4100294 torch/_inductor/debug.py:587] [4/0] model__4_inference_4 debug trace: /artifact/outputs/followup/attention/raw/consumer-trace/mul-all-off/torchinductor/model__4_inference_4.4
+USDT:2026-12-02 03:49:07 4100294:4100294 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:49:07 4100294:4100294 SyncActivityProfilerHandler.cpp:46] profiler_stop

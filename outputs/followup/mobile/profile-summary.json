@@ -1,0 +1,138 @@
+[
+  {
+    "setting": "on",
+    "arm": "A",
+    "wrapper_hot_calls": {
+      "extern_mm": 243,
+      "extern_addmm": 73,
+      "triton_run": 277,
+      "scaled_dot_product_efficient_attention": 24
+    },
+    "match_attempts": 0,
+    "matched_unique_pairs": 0,
+    "applied": 0,
+    "cuda_activities": 980,
+    "sum_kernel_us": 2421.184999999975,
+    "kernel_count": 907,
+    "groups": {
+      "Triton": {
+        "count": 277,
+        "sum_us": 257.0879999999743
+      },
+      "CUTLASS": {
+        "count": 339,
+        "sum_us": 1801.9509999999946
+      },
+      "other kernels": {
+        "count": 291,
+        "sum_us": 362.1460000000061
+      },
+      "memory activity": {
+        "count": 73,
+        "sum_us": 18.241000000001804
+      }
+    }
+  },
+  {
+    "setting": "on",
+    "arm": "all",
+    "wrapper_hot_calls": {
+      "extern_mm": 267,
+      "extern_addmm": 25,
+      "triton_run": 325,
+      "scaled_dot_product_efficient_attention": 24
+    },
+    "match_attempts": 24,
+    "matched_unique_pairs": 24,
+    "applied": 24,
+    "cuda_activities": 980,
+    "sum_kernel_us": 2347.5880000000225,
+    "kernel_count": 907,
+    "groups": {
+      "Triton": {
+        "count": 325,
+        "sum_us": 345.72800000001644
+      },
+      "CUTLASS": {
+        "count": 315,
+        "sum_us": 1676.1310000000176
+      },
+      "other kernels": {
+        "count": 267,
+        "sum_us": 325.72899999998845
+      },
+      "memory activity": {
+        "count": 73,
+        "sum_us": 18.20799999999599
+      }
+    }
+  },
+  {
+    "setting": "off",
+    "arm": "A",
+    "wrapper_hot_calls": {
+      "extern_mm": 243,
+      "extern_addmm": 73,
+      "triton_run": 277,
+      "scaled_dot_product_efficient_attention": 24
+    },
+    "match_attempts": 0,
+    "matched_unique_pairs": 0,
+    "applied": 0,
+    "cuda_activities": 980,
+    "sum_kernel_us": 2451.287999999995,
+    "kernel_count": 907,
+    "groups": {
+      "Triton": {
+        "count": 277,
+        "sum_us": 269.0580000000027
+      },
+      "CUTLASS": {
+        "count": 339,
+        "sum_us": 1815.2889999999907
+      },
+      "other kernels": {
+        "count": 291,
+        "sum_us": 366.9410000000016
+      },
+      "memory activity": {
+        "count": 73,
+        "sum_us": 18.016000000008717
+      }
+    }
+  },
+  {
+    "setting": "off",
+    "arm": "all",
+    "wrapper_hot_calls": {
+      "extern_mm": 243,
+      "extern_addmm": 73,
+      "triton_run": 277,
+      "scaled_dot_product_efficient_attention": 24
+    },
+    "match_attempts": 48,
+    "matched_unique_pairs": 24,
+    "applied": 0,
+    "cuda_activities": 980,
+    "sum_kernel_us": 2503.428999999981,
+    "kernel_count": 907,
+    "groups": {
+      "Triton": {
+        "count": 277,
+        "sum_us": 312.76799999999184
+      },
+      "CUTLASS": {
+        "count": 339,
+        "sum_us": 1822.7609999999795
+      },
+      "other kernels": {
+        "count": 291,
+        "sum_us": 367.90000000000964
+      },
+      "memory activity": {
+        "count": 73,
+        "sum_us": 17.983000000003813
+      }
+    }
+  }
+]

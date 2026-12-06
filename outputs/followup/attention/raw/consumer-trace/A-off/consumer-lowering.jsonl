@@ -1,0 +1,12 @@
+{"consumer": "bmm", "target": "aten.bmm.default", "eligible": false, "off": true, "before": "Pointwise", "after": "ComputedBuffer"}
+{"consumer": "bmm_3", "target": "aten.bmm.default", "eligible": false, "off": true, "before": "Pointwise", "after": "ComputedBuffer"}
+{"consumer": "bmm_6", "target": "aten.bmm.default", "eligible": false, "off": true, "before": "Pointwise", "after": "ComputedBuffer"}
+{"consumer": "bmm_9", "target": "aten.bmm.default", "eligible": false, "off": true, "before": "Pointwise", "after": "ComputedBuffer"}
+{"consumer": "bmm_12", "target": "aten.bmm.default", "eligible": false, "off": true, "before": "Pointwise", "after": "ComputedBuffer"}
+{"consumer": "bmm_15", "target": "aten.bmm.default", "eligible": false, "off": true, "before": "Pointwise", "after": "ComputedBuffer"}
+{"consumer": "bmm_18", "target": "aten.bmm.default", "eligible": false, "off": true, "before": "Pointwise", "after": "ComputedBuffer"}
+{"consumer": "bmm_21", "target": "aten.bmm.default", "eligible": false, "off": true, "before": "Pointwise", "after": "ComputedBuffer"}
+{"consumer": "bmm_24", "target": "aten.bmm.default", "eligible": false, "off": true, "before": "Pointwise", "after": "ComputedBuffer"}
+{"consumer": "bmm_27", "target": "aten.bmm.default", "eligible": false, "off": true, "before": "Pointwise", "after": "ComputedBuffer"}
+{"consumer": "bmm_30", "target": "aten.bmm.default", "eligible": false, "off": true, "before": "Pointwise", "after": "ComputedBuffer"}
+{"consumer": "bmm_33", "target": "aten.bmm.default", "eligible": false, "off": true, "before": "Pointwise", "after": "ComputedBuffer"}

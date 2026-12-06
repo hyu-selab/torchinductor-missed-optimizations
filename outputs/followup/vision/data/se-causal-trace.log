@@ -1,0 +1,12 @@
+W1202 03:35:47.041000 4095619 torch/_inductor/debug.py:587] [0/0] model__0_inference_0 debug trace: /artifact/outputs/followup/vision/data/se-causal-trace/trace/A/torchinductor/model__0_inference_0.0
+W1202 03:35:54.016000 4095619 torch/_inductor/debug.py:587] [1/0] model__1_inference_1 debug trace: /artifact/outputs/followup/vision/data/se-causal-trace/trace/B-off/torchinductor/model__1_inference_1.1
+W1202 03:35:59.924000 4095619 torch/_inductor/debug.py:587] [2/0] model__2_inference_2 debug trace: /artifact/outputs/followup/vision/data/se-causal-trace/trace/A-off/torchinductor/model__2_inference_2.2
+W1202 03:36:03.773000 4095619 torch/_inductor/debug.py:587] [3/0] model__3_inference_3 debug trace: /artifact/outputs/followup/vision/data/se-causal-trace/trace/B/torchinductor/model__3_inference_3.3
+USDT:2026-12-02 03:36:03 4095619:4095619 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:36:03 4095619:4095619 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-02 03:36:03 4095619:4095619 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:36:03 4095619:4095619 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-02 03:36:03 4095619:4095619 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:36:03 4095619:4095619 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-02 03:36:04 4095619:4095619 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:36:04 4095619:4095619 SyncActivityProfilerHandler.cpp:46] profiler_stop

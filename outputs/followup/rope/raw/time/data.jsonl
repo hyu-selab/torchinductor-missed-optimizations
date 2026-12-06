@@ -1,0 +1,144 @@
+{"event": "compile", "arm": "C", "sec": 4.490048252046108, "unique_graphs": 1}
+{"event": "compile", "arm": "B1", "sec": 2.9562507239170372, "unique_graphs": 1}
+{"event": "compile", "arm": "B6", "sec": 2.416253791190684, "unique_graphs": 1}
+{"event": "compile", "arm": "A", "sec": 0.5863985719624907, "unique_graphs": 1}
+{"event": "accuracy", "arm": "A", "input": "photo", "pair": "Ae-Be", "shape": [2, 1, 32000], "dtype": "torch.float32", "close": true, "abs_max": 0.0, "rel_max": "0.0", "bit_different": 0, "n": 64000, "nonfinite_mismatch": 0, "top1_equal": true}
+{"event": "accuracy", "arm": "A", "input": "photo", "pair": "Ae-Ac", "shape": [2, 1, 32000], "dtype": "torch.float32", "close": true, "abs_max": 9.5367431640625e-06, "rel_max": "0.005383882003252762", "bit_different": 60511, "n": 64000, "nonfinite_mismatch": 0, "top1_equal": true}
+{"event": "accuracy", "arm": "A", "input": "photo", "pair": "Ae-Bc", "shape": [2, 1, 32000], "dtype": "torch.float32", "close": true, "abs_max": 9.5367431640625e-06, "rel_max": "0.005383882003252762", "bit_different": 60511, "n": 64000, "nonfinite_mismatch": 0, "top1_equal": true}
+{"event": "accuracy", "arm": "A", "input": "photo", "pair": "Ac-Bc", "shape": [2, 1, 32000], "dtype": "torch.float32", "close": true, "abs_max": 0.0, "rel_max": "0.0", "bit_different": 0, "n": 64000, "nonfinite_mismatch": 0, "top1_equal": true}
+{"event": "accuracy", "arm": "B1", "input": "photo", "pair": "Ae-Be", "shape": [2, 1, 32000], "dtype": "torch.float32", "close": true, "abs_max": 0.0, "rel_max": "0.0", "bit_different": 0, "n": 64000, "nonfinite_mismatch": 0, "top1_equal": true}
+{"event": "accuracy", "arm": "B1", "input": "photo", "pair": "Ae-Ac", "shape": [2, 1, 32000], "dtype": "torch.float32", "close": true, "abs_max": 9.5367431640625e-06, "rel_max": "0.005383882003252762", "bit_different": 60511, "n": 64000, "nonfinite_mismatch": 0, "top1_equal": true}
+{"event": "accuracy", "arm": "B1", "input": "photo", "pair": "Ae-Bc", "shape": [2, 1, 32000], "dtype": "torch.float32", "close": true, "abs_max": 1.0609626770019531e-05, "rel_max": "0.005159553586450563", "bit_different": 59640, "n": 64000, "nonfinite_mismatch": 0, "top1_equal": true}
+{"event": "accuracy", "arm": "B1", "input": "photo", "pair": "Ac-Bc", "shape": [2, 1, 32000], "dtype": "torch.float32", "close": true, "abs_max": 8.58306884765625e-06, "rel_max": "0.000878086026978875", "bit_different": 51445, "n": 64000, "nonfinite_mismatch": 0, "top1_equal": true}
+{"event": "accuracy", "arm": "B6", "input": "photo", "pair": "Ae-Be", "shape": [2, 1, 32000], "dtype": "torch.float32", "close": true, "abs_max": 0.0, "rel_max": "0.0", "bit_different": 0, "n": 64000, "nonfinite_mismatch": 0, "top1_equal": true}
+{"event": "accuracy", "arm": "B6", "input": "photo", "pair": "Ae-Ac", "shape": [2, 1, 32000], "dtype": "torch.float32", "close": true, "abs_max": 9.5367431640625e-06, "rel_max": "0.005383882003252762", "bit_different": 60511, "n": 64000, "nonfinite_mismatch": 0, "top1_equal": true}
+{"event": "accuracy", "arm": "B6", "input": "photo", "pair": "Ae-Bc", "shape": [2, 1, 32000], "dtype": "torch.float32", "close": true, "abs_max": 1.0967254638671875e-05, "rel_max": "0.002131119959620885", "bit_different": 59637, "n": 64000, "nonfinite_mismatch": 0, "top1_equal": true}
+{"event": "accuracy", "arm": "B6", "input": "photo", "pair": "Ac-Bc", "shape": [2, 1, 32000], "dtype": "torch.float32", "close": true, "abs_max": 1.239776611328125e-05, "rel_max": "0.0032353433368661794", "bit_different": 60354, "n": 64000, "nonfinite_mismatch": 0, "top1_equal": true}
+{"event": "accuracy", "arm": "C", "input": "photo", "pair": "Ae-Be", "shape": [2, 1, 32000], "dtype": "torch.float32", "close": true, "abs_max": 0.0, "rel_max": "0.0", "bit_different": 0, "n": 64000, "nonfinite_mismatch": 0, "top1_equal": true}
+{"event": "accuracy", "arm": "C", "input": "photo", "pair": "Ae-Ac", "shape": [2, 1, 32000], "dtype": "torch.float32", "close": true, "abs_max": 9.5367431640625e-06, "rel_max": "0.005383882003252762", "bit_different": 60511, "n": 64000, "nonfinite_mismatch": 0, "top1_equal": true}
+{"event": "accuracy", "arm": "C", "input": "photo", "pair": "Ae-Bc", "shape": [2, 1, 32000], "dtype": "torch.float32", "close": true, "abs_max": 9.5367431640625e-06, "rel_max": "0.005383882003252762", "bit_different": 60511, "n": 64000, "nonfinite_mismatch": 0, "top1_equal": true}
+{"event": "accuracy", "arm": "C", "input": "photo", "pair": "Ac-Bc", "shape": [2, 1, 32000], "dtype": "torch.float32", "close": true, "abs_max": 0.0, "rel_max": "0.0", "bit_different": 0, "n": 64000, "nonfinite_mismatch": 0, "top1_equal": true}
+{"event": "replay_check", "arm": "C", "shape": [2, 1, 32000], "dtype": "torch.float32", "close": true, "abs_max": 0.0, "rel_max": "0.0", "bit_different": 0, "n": 64000, "nonfinite_mismatch": 0, "top1_equal": true}
+{"event": "replay_check", "arm": "B1", "shape": [2, 1, 32000], "dtype": "torch.float32", "close": true, "abs_max": 0.0, "rel_max": "0.0", "bit_different": 0, "n": 64000, "nonfinite_mismatch": 0, "top1_equal": true}
+{"event": "replay_check", "arm": "B6", "shape": [2, 1, 32000], "dtype": "torch.float32", "close": true, "abs_max": 0.0, "rel_max": "0.0", "bit_different": 0, "n": 64000, "nonfinite_mismatch": 0, "top1_equal": true}
+{"event": "replay_check", "arm": "A", "shape": [2, 1, 32000], "dtype": "torch.float32", "close": true, "abs_max": 0.0, "rel_max": "0.0", "bit_different": 0, "n": 64000, "nonfinite_mismatch": 0, "top1_equal": true}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "AA", "block": 0, "event_us": 865.4159704844157, "wall_us": 868.25675}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "B1", "block": 0, "event_us": 882.6239903767904, "wall_us": 884.0999166666667}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "C", "block": 0, "event_us": 887.0000044504801, "wall_us": 888.384}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "B6", "block": 0, "event_us": 888.2346947987875, "wall_us": 889.6631666666667}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "A", "block": 0, "event_us": 878.6986668904623, "wall_us": 880.1241666666666}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "B6", "block": 1, "event_us": 883.9706579844157, "wall_us": 885.3724166666667}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "AA", "block": 1, "event_us": 867.9947058359782, "wall_us": 869.2934166666666}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "A", "block": 1, "event_us": 874.829371770223, "wall_us": 876.2191666666666}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "C", "block": 1, "event_us": 893.4853076934814, "wall_us": 894.7948333333334}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "B1", "block": 1, "event_us": 899.3120193481445, "wall_us": 900.7255833333334}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "C", "block": 2, "event_us": 1044.5040067036946, "wall_us": 1048.1314166666666}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "B1", "block": 2, "event_us": 907.0586363474528, "wall_us": 908.4745833333334}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "B6", "block": 2, "event_us": 897.8772958119711, "wall_us": 899.2664166666667}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "AA", "block": 2, "event_us": 878.6959648132324, "wall_us": 880.04825}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "A", "block": 2, "event_us": 865.6880060831705, "wall_us": 867.05675}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "B6", "block": 3, "event_us": 893.4240341186523, "wall_us": 894.9005833333333}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "A", "block": 3, "event_us": 871.346632639567, "wall_us": 872.6875}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "C", "block": 3, "event_us": 891.3359642028809, "wall_us": 892.65475}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "B1", "block": 3, "event_us": 891.6853268941244, "wall_us": 893.1023333333334}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "AA", "block": 3, "event_us": 871.5919653574625, "wall_us": 872.9375833333334}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "B6", "block": 4, "event_us": 894.7253227233887, "wall_us": 896.0689166666667}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "A", "block": 4, "event_us": 884.5360279083252, "wall_us": 885.8398333333333}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "C", "block": 4, "event_us": 892.4079736073812, "wall_us": 893.8014166666667}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "B1", "block": 4, "event_us": 892.1333154042562, "wall_us": 893.4730833333333}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "AA", "block": 4, "event_us": 872.5199699401855, "wall_us": 873.9075}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "C", "block": 5, "event_us": 885.9093189239502, "wall_us": 887.2365}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "B6", "block": 5, "event_us": 892.7760124206543, "wall_us": 894.1189166666667}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "AA", "block": 5, "event_us": 871.4213371276855, "wall_us": 872.8}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "A", "block": 5, "event_us": 866.5280342102051, "wall_us": 867.8625833333333}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "B1", "block": 5, "event_us": 888.3039951324463, "wall_us": 889.6415}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "B6", "block": 6, "event_us": 894.5786952972412, "wall_us": 895.9605833333334}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "B1", "block": 6, "event_us": 883.6479981740316, "wall_us": 885.014}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "AA", "block": 6, "event_us": 874.5840390523275, "wall_us": 875.9108333333334}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "C", "block": 6, "event_us": 1083.3040078481038, "wall_us": 1084.63425}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "A", "block": 6, "event_us": 869.861364364624, "wall_us": 871.2408333333333}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "A", "block": 7, "event_us": 871.5360164642334, "wall_us": 872.885}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "B1", "block": 7, "event_us": 893.6853408813477, "wall_us": 895.0039166666667}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "C", "block": 7, "event_us": 888.2799943288168, "wall_us": 889.58225}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "AA", "block": 7, "event_us": 881.4799785614014, "wall_us": 882.8799166666666}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "B6", "block": 7, "event_us": 902.1279811859131, "wall_us": 903.4355}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "B1", "block": 8, "event_us": 892.7413622538248, "wall_us": 894.0881666666667}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "AA", "block": 8, "event_us": 878.7893454233805, "wall_us": 880.11825}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "B6", "block": 8, "event_us": 891.6506767272949, "wall_us": 893.0330833333334}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "A", "block": 8, "event_us": 876.1626879374186, "wall_us": 877.4949166666667}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "C", "block": 8, "event_us": 898.3626365661621, "wall_us": 899.7055}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "A", "block": 9, "event_us": 873.0719884236654, "wall_us": 874.435}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "B6", "block": 9, "event_us": 895.7440058390299, "wall_us": 897.0439166666666}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "AA", "block": 9, "event_us": 872.8720347086588, "wall_us": 874.2041666666667}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "C", "block": 9, "event_us": 886.5919907887777, "wall_us": 887.8948333333333}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "B1", "block": 9, "event_us": 894.1546281178793, "wall_us": 895.50225}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "A", "block": 10, "event_us": 875.5866686503092, "wall_us": 876.9183333333333}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "AA", "block": 10, "event_us": 870.586633682251, "wall_us": 872.6075833333333}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "C", "block": 10, "event_us": 889.0853722890218, "wall_us": 890.3781666666666}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "B1", "block": 10, "event_us": 893.01864306132, "wall_us": 894.39225}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "B6", "block": 10, "event_us": 900.6880124409994, "wall_us": 901.9888333333333}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "C", "block": 11, "event_us": 884.2879931131998, "wall_us": 885.6465833333333}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "B1", "block": 11, "event_us": 888.6533578236898, "wall_us": 889.9331666666667}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "AA", "block": 11, "event_us": 879.2800108591715, "wall_us": 880.6199166666667}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "A", "block": 11, "event_us": 873.8986651102701, "wall_us": 875.2891666666667}
+{"event": "time", "rep": 0, "mode": "ordinary", "arm": "B6", "block": 11, "event_us": 895.0160344441732, "wall_us": 896.3689166666667}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "B6", "block": 0, "event_us": 773.4346389770508, "wall_us": 776.8244166666667}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "B1", "block": 0, "event_us": 774.8080094655355, "wall_us": 776.64275}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "C", "block": 0, "event_us": 773.5893726348877, "wall_us": 775.17275}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "AA", "block": 0, "event_us": 773.7092971801758, "wall_us": 775.0436666666667}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "A", "block": 0, "event_us": 771.5760072072347, "wall_us": 772.9436666666667}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "C", "block": 1, "event_us": 771.7386881510416, "wall_us": 773.1236666666666}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "AA", "block": 1, "event_us": 769.3946361541748, "wall_us": 770.967}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "B1", "block": 1, "event_us": 773.4746932983398, "wall_us": 775.1660833333333}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "A", "block": 1, "event_us": 770.1866626739502, "wall_us": 771.6153333333333}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "B6", "block": 1, "event_us": 769.8240280151367, "wall_us": 771.4119166666667}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "B6", "block": 2, "event_us": 770.248015721639, "wall_us": 771.90375}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "C", "block": 2, "event_us": 772.4880377451578, "wall_us": 773.9235833333333}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "AA", "block": 2, "event_us": 771.6720104217529, "wall_us": 772.8945}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "A", "block": 2, "event_us": 772.2693284352621, "wall_us": 773.5803333333333}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "B1", "block": 2, "event_us": 773.1306552886963, "wall_us": 774.4136666666667}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "A", "block": 3, "event_us": 770.2453136444092, "wall_us": 773.372}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "B1", "block": 3, "event_us": 769.7813510894775, "wall_us": 772.2736666666667}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "AA", "block": 3, "event_us": 767.6373322804769, "wall_us": 768.9553333333333}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "B6", "block": 3, "event_us": 770.3333695729574, "wall_us": 771.927}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "C", "block": 3, "event_us": 772.6879914601644, "wall_us": 774.4260833333333}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "C", "block": 4, "event_us": 771.2480227152506, "wall_us": 772.7503333333333}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "AA", "block": 4, "event_us": 771.4320023854574, "wall_us": 772.737}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "A", "block": 4, "event_us": 769.8187033335367, "wall_us": 771.152}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "B1", "block": 4, "event_us": 772.9946772257487, "wall_us": 774.4161666666666}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "B6", "block": 4, "event_us": 772.0479965209961, "wall_us": 773.622}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "AA", "block": 5, "event_us": 770.8426316579183, "wall_us": 772.4345}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "A", "block": 5, "event_us": 769.1600322723389, "wall_us": 770.5595}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "C", "block": 5, "event_us": 772.3440329233805, "wall_us": 773.8745}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "B1", "block": 5, "event_us": 772.5253105163574, "wall_us": 774.2685833333334}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "B6", "block": 5, "event_us": 773.3999888102213, "wall_us": 774.81025}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "A", "block": 6, "event_us": 771.6826597849528, "wall_us": 772.9953333333333}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "AA", "block": 6, "event_us": 770.3706423441569, "wall_us": 771.7654166666666}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "C", "block": 6, "event_us": 772.9492982228597, "wall_us": 774.21775}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "B1", "block": 6, "event_us": 774.3626435597738, "wall_us": 775.9261666666666}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "B6", "block": 6, "event_us": 771.5546290079752, "wall_us": 773.1353333333333}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "AA", "block": 7, "event_us": 773.080031077067, "wall_us": 774.477}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "B1", "block": 7, "event_us": 771.3147004445394, "wall_us": 772.887}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "C", "block": 7, "event_us": 773.6639976501465, "wall_us": 775.4036666666667}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "B6", "block": 7, "event_us": 773.2746601104736, "wall_us": 774.7003333333333}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "A", "block": 7, "event_us": 773.7627029418945, "wall_us": 774.9886666666666}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "AA", "block": 8, "event_us": 772.6906935373942, "wall_us": 774.0236666666667}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "B1", "block": 8, "event_us": 772.7253437042236, "wall_us": 774.1011666666667}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "B6", "block": 8, "event_us": 770.7013289133707, "wall_us": 772.2728333333333}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "A", "block": 8, "event_us": 771.125316619873, "wall_us": 772.627}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "C", "block": 8, "event_us": 772.6293404897054, "wall_us": 773.8953333333334}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "A", "block": 9, "event_us": 771.6879844665527, "wall_us": 773.2528333333333}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "B6", "block": 9, "event_us": 772.5813388824463, "wall_us": 774.2636666666667}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "AA", "block": 9, "event_us": 771.9173431396484, "wall_us": 773.3169166666667}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "C", "block": 9, "event_us": 772.5493113199869, "wall_us": 773.81025}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "B1", "block": 9, "event_us": 773.1599807739258, "wall_us": 774.55525}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "A", "block": 10, "event_us": 771.2346712748209, "wall_us": 772.5728333333333}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "AA", "block": 10, "event_us": 770.4853216807047, "wall_us": 772.2195}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "B6", "block": 10, "event_us": 770.1919873555502, "wall_us": 771.7345}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "C", "block": 10, "event_us": 772.2960313161215, "wall_us": 773.6353333333333}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "B1", "block": 10, "event_us": 775.498628616333, "wall_us": 777.0210833333333}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "A", "block": 11, "event_us": 772.1546490987142, "wall_us": 773.842}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "AA", "block": 11, "event_us": 770.3946431477865, "wall_us": 771.767}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "C", "block": 11, "event_us": 772.2986539204916, "wall_us": 773.5645}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "B6", "block": 11, "event_us": 772.6186911265055, "wall_us": 773.9245}
+{"event": "time", "rep": 0, "mode": "replay", "arm": "B1", "block": 11, "event_us": 773.0560302734375, "wall_us": 774.4260833333333}

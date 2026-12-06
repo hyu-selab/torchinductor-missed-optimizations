@@ -1,0 +1,5 @@
+timestamp, index, name, uuid, driver_version, memory.total [MiB], memory.used [MiB], temperature.gpu, clocks.current.sm [MHz], power.draw [W], utilization.gpu [%]
+2026/12/02 04:00:12.947, 0, NVIDIA RTX PRO 4500 Blackwell, GPU-index-0, 595.99.02, 32623 MiB, 2 MiB, 33, 180 MHz, 9.75 W, 0 %
+2026/12/02 04:00:12.960, 1, NVIDIA RTX PRO 4500 Blackwell, GPU-index-1, 595.99.02, 32623 MiB, 2 MiB, 30, 180 MHz, 13.70 W, 0 %
+2026/12/02 04:00:12.986, 2, NVIDIA RTX PRO 4500 Blackwell, GPU-index-2, 595.99.02, 32623 MiB, 2 MiB, 29, 180 MHz, 18.13 W, 0 %
+2026/12/02 04:00:13.011, 3, NVIDIA RTX PRO 4500 Blackwell, GPU-index-3, 595.99.02, 32623 MiB, 2 MiB, 30, 180 MHz, 3.44 W, 0 %

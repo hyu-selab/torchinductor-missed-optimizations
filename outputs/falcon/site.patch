@@ -1,0 +1,16 @@
+--- a/first_block_query_key_value/FalconLinear.forward
++++ b/first_block_query_key_value/FalconLinear.forward
+@@ -57,10 +57,10 @@
+ # In order not to degrade the quality of our HF-port, we keep these characteristics in the final model.
+ class FalconLinear(nn.Linear):
+     def forward(self, input: torch.Tensor) -> torch.Tensor:
+-        hidden_states = input @ self.weight.T
+         if self.bias is None:
+-            return hidden_states
+-        return hidden_states + self.bias
++            return input @ self.weight.T
++        flat = input.reshape(-1, self.weight.shape[1])
++        return ((flat @ self.weight.T) + self.bias).reshape(*input.shape[:-1], self.weight.shape[0])
+ 
+ 
+ # Copied from transformers.models.llama.modeling_llama.rotate_half

@@ -1,0 +1,94 @@
+[
+  {
+    "event": "registration",
+    "pattern": "CallFunction([add, ...], KeywordArg('inp'), CallFunction([mm, ...], Arg(), Arg()))",
+    "guard": "is_valid_addmm_fusion",
+    "handler": "addmm",
+    "keys": [
+      "('call_function', <OpOverloadPacket(op='aten.add')>)",
+      "('call_function', <OpOverload(op='aten.add', overload='Tensor')>)",
+      "('call_function', <OpOverload(op='aten.add', overload='Scalar')>)",
+      "('call_function', <OpOverload(op='aten.add', overload='out')>)",
+      "('call_function', <OpOverload(op='aten.add', overload='Scalar_out')>)",
+      "('call_function', <OpOverload(op='aten.add', overload='t')>)",
+      "('call_function', <OpOverload(op='aten.add', overload='str')>)",
+      "('call_function', <OpOverload(op='aten.add', overload='int')>)",
+      "('call_function', <OpOverload(op='aten.add', overload='complex')>)",
+      "('call_function', <OpOverload(op='aten.add', overload='float')>)",
+      "('call_function', <OpOverload(op='aten.add', overload='int_complex')>)",
+      "('call_function', <OpOverload(op='aten.add', overload='complex_int')>)",
+      "('call_function', <OpOverload(op='aten.add', overload='float_complex')>)",
+      "('call_function', <OpOverload(op='aten.add', overload='complex_float')>)",
+      "('call_function', <OpOverload(op='aten.add', overload='int_float')>)",
+      "('call_function', <OpOverload(op='aten.add', overload='float_int')>)",
+      "('call_function', <OpOverload(op='aten.add', overload='default')>)"
+    ]
+  },
+  {
+    "event": "registration",
+    "pattern": "CallFunction([add, ...], CallFunction([mm, ...], Arg(), Arg()), KeywordArg('inp'))",
+    "guard": "is_valid_addmm_fusion",
+    "handler": "addmm",
+    "keys": [
+      "('call_function', <OpOverloadPacket(op='aten.add')>)",
+      "('call_function', <OpOverload(op='aten.add', overload='Tensor')>)",
+      "('call_function', <OpOverload(op='aten.add', overload='Scalar')>)",
+      "('call_function', <OpOverload(op='aten.add', overload='out')>)",
+      "('call_function', <OpOverload(op='aten.add', overload='Scalar_out')>)",
+      "('call_function', <OpOverload(op='aten.add', overload='t')>)",
+      "('call_function', <OpOverload(op='aten.add', overload='str')>)",
+      "('call_function', <OpOverload(op='aten.add', overload='int')>)",
+      "('call_function', <OpOverload(op='aten.add', overload='complex')>)",
+      "('call_function', <OpOverload(op='aten.add', overload='float')>)",
+      "('call_function', <OpOverload(op='aten.add', overload='int_complex')>)",
+      "('call_function', <OpOverload(op='aten.add', overload='complex_int')>)",
+      "('call_function', <OpOverload(op='aten.add', overload='float_complex')>)",
+      "('call_function', <OpOverload(op='aten.add', overload='complex_float')>)",
+      "('call_function', <OpOverload(op='aten.add', overload='int_float')>)",
+      "('call_function', <OpOverload(op='aten.add', overload='float_int')>)",
+      "('call_function', <OpOverload(op='aten.add', overload='default')>)"
+    ]
+  },
+  {
+    "event": "entry_apply",
+    "kind": "GraphPatternEntry",
+    "name": "pointless_view",
+    "pattern": "CallFunction(aten.view.default, KeywordArg('arg'), KeywordArg('size'))",
+    "node": "%view_1 : [num_users=1] = call_function[target=torch.ops.aten.view.default](args = (%mm, [1, 128, 384]), kwargs = {})"
+  },
+  {
+    "event": "entry_apply",
+    "kind": "GraphPatternEntry",
+    "name": "pointless_view",
+    "pattern": "CallFunction(aten.view.default, KeywordArg('arg'), KeywordArg('size'))",
+    "node": "%view : [num_users=1] = call_function[target=torch.ops.aten.view.default](args = (%arg1_1, [128, 128]), kwargs = {})"
+  },
+  {
+    "event": "structural_match",
+    "pattern": "CallFunction([add, ...], KeywordArg('inp'), CallFunction([mm, ...], Arg(), Arg()))",
+    "node": "%add : [num_users=1] = call_function[target=torch.ops.aten.add.Tensor](args = (%view_1, %arg2_1), kwargs = {})",
+    "inputs": [
+      "%view_1 : [num_users=1] = call_function[target=torch.ops.aten.reshape.default](args = (%mm, [1, 128, 384]), kwargs = {})",
+      "%arg2_1 : [num_users=1] = placeholder[target=arg2_1]"
+    ],
+    "matched": false,
+    "detail": "function_mismatch: node=arg2_1, pattern=CallFunction([mm, ...], Arg(), Arg())"
+  },
+  {
+    "event": "structural_match",
+    "pattern": "CallFunction([add, ...], CallFunction([mm, ...], Arg(), Arg()), KeywordArg('inp'))",
+    "node": "%add : [num_users=1] = call_function[target=torch.ops.aten.add.Tensor](args = (%view_1, %arg2_1), kwargs = {})",
+    "inputs": [
+      "%view_1 : [num_users=1] = call_function[target=torch.ops.aten.reshape.default](args = (%mm, [1, 128, 384]), kwargs = {})",
+      "%arg2_1 : [num_users=1] = placeholder[target=arg2_1]"
+    ],
+    "matched": false,
+    "detail": "function_mismatch: node=view_1, pattern=CallFunction([mm, ...], Arg(), Arg())"
+  },
+  {
+    "event": "post_grad_pass_2",
+    "before": "graph():\n    %arg0_1 : [num_users=1] = placeholder[target=arg0_1]\n    %arg1_1 : [num_users=1] = placeholder[target=arg1_1]\n    %arg2_1 : [num_users=1] = placeholder[target=arg2_1]\n    %view : [num_users=1] = call_function[target=torch.ops.aten.reshape.default](args = (%arg1_1, [128, 128]), kwargs = {})\n    %permute : [num_users=1] = call_function[target=torch.ops.aten.permute.default](args = (%arg0_1, [1, 0]), kwargs = {})\n    %mm : [num_users=1] = call_function[target=torch.ops.aten.mm.default](args = (%view, %permute), kwargs = {})\n    %view_1 : [num_users=1] = call_function[target=torch.ops.aten.reshape.default](args = (%mm, [1, 128, 384]), kwargs = {})\n    %add : [num_users=1] = call_function[target=torch.ops.aten.add.Tensor](args = (%view_1, %arg2_1), kwargs = {})\n    return (add,)",
+    "after": "graph():\n    %arg0_1 : [num_users=1] = placeholder[target=arg0_1]\n    %arg1_1 : [num_users=1] = placeholder[target=arg1_1]\n    %arg2_1 : [num_users=1] = placeholder[target=arg2_1]\n    %view : [num_users=1] = call_function[target=torch.ops.aten.reshape.default](args = (%arg1_1, [128, 128]), kwargs = {})\n    %permute : [num_users=1] = call_function[target=torch.ops.aten.permute.default](args = (%arg0_1, [1, 0]), kwargs = {})\n    %mm : [num_users=1] = call_function[target=torch.ops.aten.mm.default](args = (%view, %permute), kwargs = {})\n    %view_1 : [num_users=1] = call_function[target=torch.ops.aten.reshape.default](args = (%mm, [1, 128, 384]), kwargs = {})\n    %add : [num_users=1] = call_function[target=torch.ops.aten.add.Tensor](args = (%view_1, %arg2_1), kwargs = {})\n    return (add,)",
+    "count": 0
+  }
+]

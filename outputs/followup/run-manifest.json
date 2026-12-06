@@ -1,0 +1,41 @@
+{
+  "budget": {
+    "user_limit_minutes": 60,
+    "start_basis": "mtime of original follow-up request attachment; conservative elapsed wall time",
+    "start_utc": "2026-12-02T03:25:45.495117+00:00",
+    "start_kst": "12:25:45 KST",
+    "last_gpu_output_utc": "2026-12-02T03:59:56.278549+00:00",
+    "last_gpu_output_kst": "12:59:56 KST",
+    "last_gpu_output": "mobile/runs/qk-final-on-7-64/time.jsonl",
+    "gpu_elapsed_minutes": 34.17972386666667,
+    "analysis_elapsed_minutes": 34.460048283333336,
+    "package_preparation_utc": "2026-12-02T04:00:13.098014+00:00",
+    "package_preparation_kst": "13:00:13 KST"
+  },
+  "unit": "Full steady-state forward, time per batch; preprocessing/transfer/compilation excluded",
+  "device_assignments": {
+    "GPU0": [
+      "MobileBERT original manual replay, selective freezing rule on and off"
+    ],
+    "GPU1": [
+      "ShuffleNetV2 1.0",
+      "MobileNetV3-small B=1",
+      "MobileNetV3 continuous amplitude check"
+    ],
+    "GPU2": [
+      "ConvBERT-small",
+      "ConvBERT consumer and producer controls",
+      "ConvBERT embedding stress"
+    ],
+    "GPU3": [
+      "SqueezeNet1.1",
+      "TinyStories15M",
+      "MobileNetV3-small B=4",
+      "MobileBERT automatic graph screening",
+      "MobileBERT inputs_embeds stress"
+    ]
+  },
+  "experimental_unit": "Independent fresh process (MobileBERT manual interaction pairs one on and one off process per replication index).",
+  "timing_statistics": "Arithmetic mean of per-process per-arm block medians; effects are geometric mean of paired ratios, t intervals on log ratios. Positive percent means time saved. Interaction in microseconds, t interval across process replicates.",
+  "prior_artifacts": "All files in the historical outputs/SHA256SUMS.txt verified. Preserved predecessor material included at its original relative paths in the ZIP."
+}

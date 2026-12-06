@@ -1,0 +1,23 @@
+{
+ "named_parameter_buffer_objects": 285,
+ "shared_identical_objects": true,
+ "upstream_file_sha256": "c8713a772b52543779455d9057cdecd4e946e879396ca2f5ba664d305dff0002",
+ "modification_sites": {
+  "A": [
+   "A",
+   0
+  ],
+  "mul-all": [
+   "mul",
+   12
+  ],
+  "A-off": [
+   "A",
+   0
+  ],
+  "mul-all-off": [
+   "mul",
+   12
+  ]
+ }
+}

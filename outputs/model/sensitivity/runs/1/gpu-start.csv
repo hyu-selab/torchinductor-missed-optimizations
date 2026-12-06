@@ -1,0 +1,2 @@
+index, uuid, utilization.gpu [%], clocks.current.sm [MHz], memory.used [MiB]
+2, GPU-index-2, 3 %, 2400 MHz, 2 MiB

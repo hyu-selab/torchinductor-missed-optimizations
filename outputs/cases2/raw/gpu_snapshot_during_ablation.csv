@@ -1,0 +1,2 @@
+timestamp, index, uuid, name, pci.bus_id, driver_version, memory.total [MiB], memory.free [MiB], utilization.gpu [%], pstate, clocks.current.sm [MHz], clocks.current.memory [MHz], temperature.gpu, power.draw [W]
+2026/12/02 03:00:04.605, 3, GPU-index-3, NVIDIA RTX PRO 4500 Blackwell, 00000000:4F:00.0, 595.99.02, 32623 MiB, 31518 MiB, 83 %, P1, 2557 MHz, 13365 MHz, 43, 61.03 W

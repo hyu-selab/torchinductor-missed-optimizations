@@ -1,0 +1,6 @@
+{"label": "B", "first_s": 5.626600719988346, "unique_delta": 1, "kernels": 76, "config": {"max_autotune": "False", "triton.cudagraphs": "False", "fx_graph_cache": "False"}}
+{"label": "P", "first_s": 3.3530635370407254, "unique_delta": 1, "kernels": 67, "config": {"max_autotune": "False", "triton.cudagraphs": "False", "fx_graph_cache": "False"}}
+{"label": "B-off", "first_s": 3.604681824101135, "unique_delta": 1, "kernels": 94, "config": {"max_autotune": "False", "triton.cudagraphs": "False", "fx_graph_cache": "False"}}
+{"label": "S", "first_s": 3.314092970220372, "unique_delta": 1, "kernels": 68, "config": {"max_autotune": "False", "triton.cudagraphs": "False", "fx_graph_cache": "False"}}
+{"label": "A", "first_s": 3.2333307480439544, "unique_delta": 1, "kernels": 67, "config": {"max_autotune": "False", "triton.cudagraphs": "False", "fx_graph_cache": "False"}}
+{"label": "A-off", "first_s": 3.2983900147955865, "unique_delta": 1, "kernels": 67, "config": {"max_autotune": "False", "triton.cudagraphs": "False", "fx_graph_cache": "False"}}

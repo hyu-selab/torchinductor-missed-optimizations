@@ -1,0 +1,11 @@
+case,mode,processes,A_us,B_us,reduction_pct,lower95,upper95
+MobileBERT-QK,ordinary,7,5968.72,6290.64,-5.39,-6.01,-4.79
+MobileBERT-QK,replay,7,2598.92,2463.99,5.19,5.01,5.37
+MobileNetV3-small,ordinary,9,1064.87,949.06,10.87,10.08,11.66
+MobileNetV3-small,replay,9,393.37,281.42,28.46,28.42,28.50
+MobileNetV3-small-b4,ordinary,7,1054.46,943.55,10.52,9.50,11.53
+MobileNetV3-small-b4,replay,7,455.90,331.47,27.29,27.24,27.35
+ConvBERT-small,ordinary,7,2975.41,2978.36,-0.11,-0.66,0.45
+ConvBERT-small,replay,7,1332.82,1289.61,3.24,3.20,3.28
+Falcon-RW-1B-QKV,ordinary,5,85.66,127.01,-48.27,-49.57,-46.98
+Falcon-RW-1B-full,ordinary,5,11383.32,11494.38,-0.98,-1.29,-0.66

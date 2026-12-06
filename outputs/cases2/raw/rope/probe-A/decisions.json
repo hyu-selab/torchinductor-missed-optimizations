@@ -1,0 +1,596 @@
+[
+  {
+    "node": "mul",
+    "op": "aten.mul.Tensor",
+    "users": {
+      "permute": "aten.permute.default"
+    },
+    "origin": "expand_1",
+    "origin_op": "aten.expand.default",
+    "predicate": "should_realize_on_reuse",
+    "users_count": 32,
+    "stock": false,
+    "reads": 0,
+    "opcount": 2,
+    "graph_reuse": false,
+    "override": false
+  },
+  {
+    "node": "expand_2",
+    "op": "aten.expand.default",
+    "users": {
+      "clone": "aten.clone.default"
+    },
+    "origin": "mul",
+    "origin_op": "aten.mul.Tensor",
+    "predicate": "should_realize_on_reuse",
+    "users_count": 2,
+    "stock": false,
+    "reads": 1,
+    "opcount": 4,
+    "graph_reuse": false,
+    "override": false
+  },
+  {
+    "node": "view_3",
+    "op": "aten.reshape.default",
+    "users": {
+      "cos": "aten.cos.default",
+      "sin": "aten.sin.default"
+    },
+    "origin": "clone",
+    "origin_op": "aten.clone.default",
+    "predicate": "should_realize_on_reuse",
+    "users_count": 2,
+    "stock": false,
+    "reads": 1,
+    "opcount": 4,
+    "graph_reuse": true,
+    "override": false
+  },
+  {
+    "node": "view_3",
+    "op": "aten.reshape.default",
+    "users": {
+      "cos": "aten.cos.default",
+      "sin": "aten.sin.default"
+    },
+    "origin": "clone",
+    "origin_op": "aten.clone.default",
+    "predicate": "should_realize_on_reuse",
+    "users_count": 2,
+    "stock": false,
+    "reads": 1,
+    "opcount": 4,
+    "graph_reuse": true,
+    "override": false
+  },
+  {
+    "node": "unsqueeze_5",
+    "op": "aten.unsqueeze.default",
+    "users": {
+      "split_1": "aten.split.Tensor",
+      "split_4": "aten.split.Tensor"
+    },
+    "origin": "cos",
+    "origin_op": "aten.cos.default",
+    "predicate": "should_realize_on_reuse",
+    "users_count": 2,
+    "stock": false,
+    "reads": 1,
+    "opcount": 5,
+    "graph_reuse": true,
+    "override": false
+  },
+  {
+    "node": "unsqueeze_5",
+    "op": "aten.unsqueeze.default",
+    "users": {
+      "split_1": "aten.split.Tensor",
+      "split_4": "aten.split.Tensor"
+    },
+    "origin": "cos",
+    "origin_op": "aten.cos.default",
+    "predicate": "should_realize_on_reuse",
+    "users_count": 2,
+    "stock": false,
+    "reads": 1,
+    "opcount": 5,
+    "graph_reuse": true,
+    "override": false
+  },
+  {
+    "node": "getitem_2",
+    "op": "<built-in function getitem>",
+    "users": {
+      "mul_3": "aten.mul.Tensor",
+      "mul_5": "aten.mul.Tensor"
+    },
+    "origin": "cos",
+    "origin_op": "aten.cos.default",
+    "predicate": "should_realize_on_reuse",
+    "users_count": 2,
+    "stock": false,
+    "reads": 1,
+    "opcount": 5,
+    "graph_reuse": true,
+    "override": false
+  },
+  {
+    "node": "getitem_2",
+    "op": "<built-in function getitem>",
+    "users": {
+      "mul_3": "aten.mul.Tensor",
+      "mul_5": "aten.mul.Tensor"
+    },
+    "origin": "cos",
+    "origin_op": "aten.cos.default",
+    "predicate": "should_realize_on_reuse",
+    "users_count": 2,
+    "stock": false,
+    "reads": 1,
+    "opcount": 5,
+    "graph_reuse": true,
+    "override": false
+  },
+  {
+    "node": "unsqueeze_6",
+    "op": "aten.unsqueeze.default",
+    "users": {
+      "split_2": "aten.split.Tensor",
+      "split_5": "aten.split.Tensor"
+    },
+    "origin": "sin",
+    "origin_op": "aten.sin.default",
+    "predicate": "should_realize_on_reuse",
+    "users_count": 2,
+    "stock": false,
+    "reads": 1,
+    "opcount": 5,
+    "graph_reuse": true,
+    "override": false
+  },
+  {
+    "node": "unsqueeze_6",
+    "op": "aten.unsqueeze.default",
+    "users": {
+      "split_2": "aten.split.Tensor",
+      "split_5": "aten.split.Tensor"
+    },
+    "origin": "sin",
+    "origin_op": "aten.sin.default",
+    "predicate": "should_realize_on_reuse",
+    "users_count": 2,
+    "stock": false,
+    "reads": 1,
+    "opcount": 5,
+    "graph_reuse": true,
+    "override": false
+  },
+  {
+    "node": "getitem_4",
+    "op": "<built-in function getitem>",
+    "users": {
+      "mul_4": "aten.mul.Tensor",
+      "mul_6": "aten.mul.Tensor"
+    },
+    "origin": "sin",
+    "origin_op": "aten.sin.default",
+    "predicate": "should_realize_on_reuse",
+    "users_count": 2,
+    "stock": false,
+    "reads": 1,
+    "opcount": 5,
+    "graph_reuse": true,
+    "override": false
+  },
+  {
+    "node": "getitem_4",
+    "op": "<built-in function getitem>",
+    "users": {
+      "mul_4": "aten.mul.Tensor",
+      "mul_6": "aten.mul.Tensor"
+    },
+    "origin": "sin",
+    "origin_op": "aten.sin.default",
+    "predicate": "should_realize_on_reuse",
+    "users_count": 2,
+    "stock": false,
+    "reads": 1,
+    "opcount": 5,
+    "graph_reuse": true,
+    "override": false
+  },
+  {
+    "node": "getitem_8",
+    "op": "<built-in function getitem>",
+    "users": {
+      "mul_7": "aten.mul.Tensor",
+      "mul_9": "aten.mul.Tensor"
+    },
+    "origin": "cos",
+    "origin_op": "aten.cos.default",
+    "predicate": "should_realize_on_reuse",
+    "users_count": 2,
+    "stock": false,
+    "reads": 1,
+    "opcount": 5,
+    "graph_reuse": true,
+    "override": false
+  },
+  {
+    "node": "getitem_8",
+    "op": "<built-in function getitem>",
+    "users": {
+      "mul_7": "aten.mul.Tensor",
+      "mul_9": "aten.mul.Tensor"
+    },
+    "origin": "cos",
+    "origin_op": "aten.cos.default",
+    "predicate": "should_realize_on_reuse",
+    "users_count": 2,
+    "stock": false,
+    "reads": 1,
+    "opcount": 5,
+    "graph_reuse": true,
+    "override": false
+  },
+  {
+    "node": "getitem_10",
+    "op": "<built-in function getitem>",
+    "users": {
+      "mul_8": "aten.mul.Tensor",
+      "mul_10": "aten.mul.Tensor"
+    },
+    "origin": "sin",
+    "origin_op": "aten.sin.default",
+    "predicate": "should_realize_on_reuse",
+    "users_count": 2,
+    "stock": false,
+    "reads": 1,
+    "opcount": 5,
+    "graph_reuse": true,
+    "override": false
+  },
+  {
+    "node": "getitem_10",
+    "op": "<built-in function getitem>",
+    "users": {
+      "mul_8": "aten.mul.Tensor",
+      "mul_10": "aten.mul.Tensor"
+    },
+    "origin": "sin",
+    "origin_op": "aten.sin.default",
+    "predicate": "should_realize_on_reuse",
+    "users_count": 2,
+    "stock": false,
+    "reads": 1,
+    "opcount": 5,
+    "graph_reuse": true,
+    "override": false
+  },
+  {
+    "node": "mul_3",
+    "op": "aten.mul.Tensor",
+    "users": {
+      "sub": "aten.sub.Tensor"
+    },
+    "origin": "cos",
+    "origin_op": "aten.cos.default",
+    "predicate": "should_realize_on_reuse",
+    "users_count": 16,
+    "stock": false,
+    "reads": 1,
+    "opcount": 5,
+    "graph_reuse": false,
+    "override": false
+  },
+  {
+    "node": "mul_4",
+    "op": "aten.mul.Tensor",
+    "users": {
+      "sub": "aten.sub.Tensor"
+    },
+    "origin": "sin",
+    "origin_op": "aten.sin.default",
+    "predicate": "should_realize_on_reuse",
+    "users_count": 16,
+    "stock": false,
+    "reads": 1,
+    "opcount": 5,
+    "graph_reuse": false,
+    "override": false
+  },
+  {
+    "node": "mul_5",
+    "op": "aten.mul.Tensor",
+    "users": {
+      "add": "aten.add.Tensor"
+    },
+    "origin": "cos",
+    "origin_op": "aten.cos.default",
+    "predicate": "should_realize_on_reuse",
+    "users_count": 16,
+    "stock": false,
+    "reads": 1,
+    "opcount": 5,
+    "graph_reuse": false,
+    "override": false
+  },
+  {
+    "node": "mul_6",
+    "op": "aten.mul.Tensor",
+    "users": {
+      "add": "aten.add.Tensor"
+    },
+    "origin": "sin",
+    "origin_op": "aten.sin.default",
+    "predicate": "should_realize_on_reuse",
+    "users_count": 16,
+    "stock": false,
+    "reads": 1,
+    "opcount": 5,
+    "graph_reuse": false,
+    "override": false
+  },
+  {
+    "node": "cat",
+    "op": "aten.cat.default",
+    "users": {
+      "expand_5": "aten.expand.default"
+    },
+    "origin": null,
+    "origin_op": "None",
+    "predicate": "has_large_inner_fn",
+    "threshold": 30,
+    "opcount": 31,
+    "stock": true,
+    "override": false
+  },
+  {
+    "node": "cat",
+    "op": "aten.cat.default",
+    "users": {
+      "expand_5": "aten.expand.default"
+    },
+    "origin": null,
+    "origin_op": "None",
+    "predicate": "has_exceeded_max_reads",
+    "stock": true
+  },
+  {
+    "node": "cat",
+    "op": "aten.cat.default",
+    "users": {
+      "expand_5": "aten.expand.default"
+    },
+    "origin": null,
+    "origin_op": "None",
+    "predicate": "realize_hint",
+    "before": "Pointwise",
+    "after": "ComputedBuffer"
+  },
+  {
+    "node": "mul_7",
+    "op": "aten.mul.Tensor",
+    "users": {
+      "sub_1": "aten.sub.Tensor"
+    },
+    "origin": "cos",
+    "origin_op": "aten.cos.default",
+    "predicate": "should_realize_on_reuse",
+    "users_count": 8,
+    "stock": false,
+    "reads": 1,
+    "opcount": 5,
+    "graph_reuse": false,
+    "override": false
+  },
+  {
+    "node": "mul_8",
+    "op": "aten.mul.Tensor",
+    "users": {
+      "sub_1": "aten.sub.Tensor"
+    },
+    "origin": "sin",
+    "origin_op": "aten.sin.default",
+    "predicate": "should_realize_on_reuse",
+    "users_count": 8,
+    "stock": false,
+    "reads": 1,
+    "opcount": 5,
+    "graph_reuse": false,
+    "override": false
+  },
+  {
+    "node": "mul_9",
+    "op": "aten.mul.Tensor",
+    "users": {
+      "add_1": "aten.add.Tensor"
+    },
+    "origin": "cos",
+    "origin_op": "aten.cos.default",
+    "predicate": "should_realize_on_reuse",
+    "users_count": 8,
+    "stock": false,
+    "reads": 1,
+    "opcount": 5,
+    "graph_reuse": false,
+    "override": false
+  },
+  {
+    "node": "mul_10",
+    "op": "aten.mul.Tensor",
+    "users": {
+      "add_1": "aten.add.Tensor"
+    },
+    "origin": "sin",
+    "origin_op": "aten.sin.default",
+    "predicate": "should_realize_on_reuse",
+    "users_count": 8,
+    "stock": false,
+    "reads": 1,
+    "opcount": 5,
+    "graph_reuse": false,
+    "override": false
+  },
+  {
+    "node": "cat_1",
+    "op": "aten.cat.default",
+    "users": {
+      "unsqueeze_7": "aten.unsqueeze.default"
+    },
+    "origin": null,
+    "origin_op": "None",
+    "predicate": "has_large_inner_fn",
+    "threshold": 30,
+    "opcount": 31,
+    "stock": true,
+    "override": false
+  },
+  {
+    "node": "cat_1",
+    "op": "aten.cat.default",
+    "users": {
+      "unsqueeze_7": "aten.unsqueeze.default"
+    },
+    "origin": null,
+    "origin_op": "None",
+    "predicate": "has_exceeded_max_reads",
+    "stock": true
+  },
+  {
+    "node": "cat_1",
+    "op": "aten.cat.default",
+    "users": {
+      "unsqueeze_7": "aten.unsqueeze.default"
+    },
+    "origin": null,
+    "origin_op": "None",
+    "predicate": "realize_hint",
+    "before": "Pointwise",
+    "after": "ComputedBuffer"
+  },
+  {
+    "node": "mul_tensor",
+    "op": "aten.mul.Tensor",
+    "users": {
+      "amax_default_1": "aten.amax.default",
+      "sub_tensor_1": "aten.sub.Tensor",
+      "abs_default": "aten.abs.default",
+      "eq_tensor": "aten.eq.Tensor"
+    },
+    "origin": null,
+    "origin_op": "None",
+    "predicate": "should_realize_on_reuse",
+    "users_count": 4,
+    "stock": false,
+    "reads": 1,
+    "opcount": 3,
+    "graph_reuse": true,
+    "override": false
+  },
+  {
+    "node": "mul_tensor",
+    "op": "aten.mul.Tensor",
+    "users": {
+      "amax_default_1": "aten.amax.default",
+      "sub_tensor_1": "aten.sub.Tensor",
+      "abs_default": "aten.abs.default",
+      "eq_tensor": "aten.eq.Tensor"
+    },
+    "origin": null,
+    "origin_op": "None",
+    "predicate": "should_realize_on_reuse",
+    "users_count": 4,
+    "stock": false,
+    "reads": 1,
+    "opcount": 3,
+    "graph_reuse": true,
+    "override": false
+  },
+  {
+    "node": "mul_tensor_1",
+    "op": "aten.mul.Tensor",
+    "users": {
+      "amax_default": "aten.amax.default",
+      "sub_tensor": "aten.sub.Tensor"
+    },
+    "origin": null,
+    "origin_op": "None",
+    "predicate": "should_realize_on_reuse",
+    "users_count": 2,
+    "stock": false,
+    "reads": 1,
+    "opcount": 3,
+    "graph_reuse": true,
+    "override": false
+  },
+  {
+    "node": "mul_tensor_1",
+    "op": "aten.mul.Tensor",
+    "users": {
+      "amax_default": "aten.amax.default",
+      "sub_tensor": "aten.sub.Tensor"
+    },
+    "origin": null,
+    "origin_op": "None",
+    "predicate": "should_realize_on_reuse",
+    "users_count": 2,
+    "stock": false,
+    "reads": 1,
+    "opcount": 3,
+    "graph_reuse": true,
+    "override": false
+  },
+  {
+    "node": "where_self",
+    "op": "aten.where.self",
+    "users": {
+      "exp": "aten.exp.default"
+    },
+    "origin": "logical_not_default_1",
+    "origin_op": "aten.logical_not.default",
+    "predicate": "should_realize_on_reuse",
+    "users_count": 128,
+    "stock": false,
+    "reads": 1,
+    "opcount": 2,
+    "graph_reuse": false,
+    "override": false
+  },
+  {
+    "node": "exp",
+    "op": "aten.exp.default",
+    "users": {
+      "sum_1": "aten.sum.dim_IntList",
+      "div": "aten.div.Tensor"
+    },
+    "origin": null,
+    "origin_op": "None",
+    "predicate": "should_realize_on_reuse",
+    "users_count": 2,
+    "stock": false,
+    "reads": 4,
+    "opcount": 14,
+    "graph_reuse": true,
+    "override": false
+  },
+  {
+    "node": "exp",
+    "op": "aten.exp.default",
+    "users": {
+      "sum_1": "aten.sum.dim_IntList",
+      "div": "aten.div.Tensor"
+    },
+    "origin": null,
+    "origin_op": "None",
+    "predicate": "should_realize_on_reuse",
+    "users_count": 2,
+    "stock": false,
+    "reads": 4,
+    "opcount": 14,
+    "graph_reuse": true,
+    "override": false
+  }
+]

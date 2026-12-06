@@ -1,0 +1,210 @@
+[
+  {
+    "cohort": "production-point",
+    "processes": 7,
+    "physical_forwards_per_record": 6,
+    "measured_records": 2744,
+    "details": [
+      {
+        "rep": 1,
+        "records": 392,
+        "warm_captures": 6,
+        "compiled_graphs": {
+          "mul-all-off": 1,
+          "A-off": 1,
+          "P": 1,
+          "mul-1": 1,
+          "mul-all": 1,
+          "A": 1
+        },
+        "input_digest": "cff923e447175ed63b2afac8622b1f4e6e965f9dc7b92293a69ee4ea71d6dd2b",
+        "source_digest": "c8713a772b52543779455d9057cdecd4e946e879396ca2f5ba664d305dff0002",
+        "device": "_CudaDeviceProperties(name='NVIDIA RTX PRO 4500 Blackwell', major=12, minor=0, total_memory=32126MB, multi_processor_count=82, uuid=index-2, pci_bus_id=78, pci_device_id=0, pci_domain_id=0, L2_cache_size=64MB)"
+      },
+      {
+        "rep": 2,
+        "records": 392,
+        "warm_captures": 6,
+        "compiled_graphs": {
+          "mul-all-off": 1,
+          "A-off": 1,
+          "P": 1,
+          "mul-1": 1,
+          "mul-all": 1,
+          "A": 1
+        },
+        "input_digest": "cff923e447175ed63b2afac8622b1f4e6e965f9dc7b92293a69ee4ea71d6dd2b",
+        "source_digest": "c8713a772b52543779455d9057cdecd4e946e879396ca2f5ba664d305dff0002",
+        "device": "_CudaDeviceProperties(name='NVIDIA RTX PRO 4500 Blackwell', major=12, minor=0, total_memory=32126MB, multi_processor_count=82, uuid=index-2, pci_bus_id=78, pci_device_id=0, pci_domain_id=0, L2_cache_size=64MB)"
+      },
+      {
+        "rep": 3,
+        "records": 392,
+        "warm_captures": 6,
+        "compiled_graphs": {
+          "mul-all-off": 1,
+          "A-off": 1,
+          "P": 1,
+          "mul-1": 1,
+          "mul-all": 1,
+          "A": 1
+        },
+        "input_digest": "cff923e447175ed63b2afac8622b1f4e6e965f9dc7b92293a69ee4ea71d6dd2b",
+        "source_digest": "c8713a772b52543779455d9057cdecd4e946e879396ca2f5ba664d305dff0002",
+        "device": "_CudaDeviceProperties(name='NVIDIA RTX PRO 4500 Blackwell', major=12, minor=0, total_memory=32126MB, multi_processor_count=82, uuid=index-2, pci_bus_id=78, pci_device_id=0, pci_domain_id=0, L2_cache_size=64MB)"
+      },
+      {
+        "rep": 4,
+        "records": 392,
+        "warm_captures": 6,
+        "compiled_graphs": {
+          "mul-all-off": 1,
+          "A-off": 1,
+          "P": 1,
+          "mul-1": 1,
+          "mul-all": 1,
+          "A": 1
+        },
+        "input_digest": "cff923e447175ed63b2afac8622b1f4e6e965f9dc7b92293a69ee4ea71d6dd2b",
+        "source_digest": "c8713a772b52543779455d9057cdecd4e946e879396ca2f5ba664d305dff0002",
+        "device": "_CudaDeviceProperties(name='NVIDIA RTX PRO 4500 Blackwell', major=12, minor=0, total_memory=32126MB, multi_processor_count=82, uuid=index-2, pci_bus_id=78, pci_device_id=0, pci_domain_id=0, L2_cache_size=64MB)"
+      },
+      {
+        "rep": 5,
+        "records": 392,
+        "warm_captures": 6,
+        "compiled_graphs": {
+          "mul-all-off": 1,
+          "A-off": 1,
+          "P": 1,
+          "mul-1": 1,
+          "mul-all": 1,
+          "A": 1
+        },
+        "input_digest": "cff923e447175ed63b2afac8622b1f4e6e965f9dc7b92293a69ee4ea71d6dd2b",
+        "source_digest": "c8713a772b52543779455d9057cdecd4e946e879396ca2f5ba664d305dff0002",
+        "device": "_CudaDeviceProperties(name='NVIDIA RTX PRO 4500 Blackwell', major=12, minor=0, total_memory=32126MB, multi_processor_count=82, uuid=index-2, pci_bus_id=78, pci_device_id=0, pci_domain_id=0, L2_cache_size=64MB)"
+      },
+      {
+        "rep": 6,
+        "records": 392,
+        "warm_captures": 6,
+        "compiled_graphs": {
+          "mul-all-off": 1,
+          "A-off": 1,
+          "P": 1,
+          "mul-1": 1,
+          "mul-all": 1,
+          "A": 1
+        },
+        "input_digest": "cff923e447175ed63b2afac8622b1f4e6e965f9dc7b92293a69ee4ea71d6dd2b",
+        "source_digest": "c8713a772b52543779455d9057cdecd4e946e879396ca2f5ba664d305dff0002",
+        "device": "_CudaDeviceProperties(name='NVIDIA RTX PRO 4500 Blackwell', major=12, minor=0, total_memory=32126MB, multi_processor_count=82, uuid=index-2, pci_bus_id=78, pci_device_id=0, pci_domain_id=0, L2_cache_size=64MB)"
+      },
+      {
+        "rep": 7,
+        "records": 392,
+        "warm_captures": 6,
+        "compiled_graphs": {
+          "mul-all-off": 1,
+          "A-off": 1,
+          "P": 1,
+          "mul-1": 1,
+          "mul-all": 1,
+          "A": 1
+        },
+        "input_digest": "cff923e447175ed63b2afac8622b1f4e6e965f9dc7b92293a69ee4ea71d6dd2b",
+        "source_digest": "c8713a772b52543779455d9057cdecd4e946e879396ca2f5ba664d305dff0002",
+        "device": "_CudaDeviceProperties(name='NVIDIA RTX PRO 4500 Blackwell', major=12, minor=0, total_memory=32126MB, multi_processor_count=82, uuid=index-2, pci_bus_id=78, pci_device_id=0, pci_domain_id=0, L2_cache_size=64MB)"
+      }
+    ]
+  },
+  {
+    "cohort": "consumption-point",
+    "processes": 5,
+    "physical_forwards_per_record": 6,
+    "measured_records": 1960,
+    "details": [
+      {
+        "rep": 8,
+        "records": 392,
+        "warm_captures": 6,
+        "compiled_graphs": {
+          "mul-all-off": 1,
+          "A-off": 1,
+          "P": 1,
+          "mul-1": 1,
+          "mul-all": 1,
+          "A": 1
+        },
+        "input_digest": "cff923e447175ed63b2afac8622b1f4e6e965f9dc7b92293a69ee4ea71d6dd2b",
+        "source_digest": "c8713a772b52543779455d9057cdecd4e946e879396ca2f5ba664d305dff0002",
+        "device": "_CudaDeviceProperties(name='NVIDIA RTX PRO 4500 Blackwell', major=12, minor=0, total_memory=32126MB, multi_processor_count=82, uuid=index-2, pci_bus_id=78, pci_device_id=0, pci_domain_id=0, L2_cache_size=64MB)"
+      },
+      {
+        "rep": 9,
+        "records": 392,
+        "warm_captures": 6,
+        "compiled_graphs": {
+          "mul-all-off": 1,
+          "A-off": 1,
+          "P": 1,
+          "mul-1": 1,
+          "mul-all": 1,
+          "A": 1
+        },
+        "input_digest": "cff923e447175ed63b2afac8622b1f4e6e965f9dc7b92293a69ee4ea71d6dd2b",
+        "source_digest": "c8713a772b52543779455d9057cdecd4e946e879396ca2f5ba664d305dff0002",
+        "device": "_CudaDeviceProperties(name='NVIDIA RTX PRO 4500 Blackwell', major=12, minor=0, total_memory=32126MB, multi_processor_count=82, uuid=index-2, pci_bus_id=78, pci_device_id=0, pci_domain_id=0, L2_cache_size=64MB)"
+      },
+      {
+        "rep": 10,
+        "records": 392,
+        "warm_captures": 6,
+        "compiled_graphs": {
+          "mul-all-off": 1,
+          "A-off": 1,
+          "P": 1,
+          "mul-1": 1,
+          "mul-all": 1,
+          "A": 1
+        },
+        "input_digest": "cff923e447175ed63b2afac8622b1f4e6e965f9dc7b92293a69ee4ea71d6dd2b",
+        "source_digest": "c8713a772b52543779455d9057cdecd4e946e879396ca2f5ba664d305dff0002",
+        "device": "_CudaDeviceProperties(name='NVIDIA RTX PRO 4500 Blackwell', major=12, minor=0, total_memory=32126MB, multi_processor_count=82, uuid=index-2, pci_bus_id=78, pci_device_id=0, pci_domain_id=0, L2_cache_size=64MB)"
+      },
+      {
+        "rep": 11,
+        "records": 392,
+        "warm_captures": 6,
+        "compiled_graphs": {
+          "mul-all-off": 1,
+          "A-off": 1,
+          "P": 1,
+          "mul-1": 1,
+          "mul-all": 1,
+          "A": 1
+        },
+        "input_digest": "cff923e447175ed63b2afac8622b1f4e6e965f9dc7b92293a69ee4ea71d6dd2b",
+        "source_digest": "c8713a772b52543779455d9057cdecd4e946e879396ca2f5ba664d305dff0002",
+        "device": "_CudaDeviceProperties(name='NVIDIA RTX PRO 4500 Blackwell', major=12, minor=0, total_memory=32126MB, multi_processor_count=82, uuid=index-2, pci_bus_id=78, pci_device_id=0, pci_domain_id=0, L2_cache_size=64MB)"
+      },
+      {
+        "rep": 12,
+        "records": 392,
+        "warm_captures": 6,
+        "compiled_graphs": {
+          "mul-all-off": 1,
+          "A-off": 1,
+          "P": 1,
+          "mul-1": 1,
+          "mul-all": 1,
+          "A": 1
+        },
+        "input_digest": "cff923e447175ed63b2afac8622b1f4e6e965f9dc7b92293a69ee4ea71d6dd2b",
+        "source_digest": "c8713a772b52543779455d9057cdecd4e946e879396ca2f5ba664d305dff0002",
+        "device": "_CudaDeviceProperties(name='NVIDIA RTX PRO 4500 Blackwell', major=12, minor=0, total_memory=32126MB, multi_processor_count=82, uuid=index-2, pci_bus_id=78, pci_device_id=0, pci_domain_id=0, L2_cache_size=64MB)"
+      }
+    ]
+  }
+]

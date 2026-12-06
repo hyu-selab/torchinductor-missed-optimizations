@@ -1,0 +1,162 @@
+{
+  "ordinary": {
+    "event_us": {
+      "AA": 872.6960023244221,
+      "B1": 892.4373388290405,
+      "C": 890.2106682459514,
+      "B6": 894.6520090103149,
+      "A": 873.4853267669678
+    },
+    "wall_us": {
+      "AA": 874.0558333333333,
+      "B1": 893.780625,
+      "C": 891.5164583333333,
+      "B6": 896.01475,
+      "A": 874.8620833333333
+    }
+  },
+  "replay": {
+    "event_us": {
+      "B6": 771.8013127644856,
+      "B1": 773.0933427810669,
+      "C": 772.5186745325724,
+      "AA": 771.1373170216879,
+      "A": 771.4053392410278
+    },
+    "wall_us": {
+      "B6": 773.3786666666666,
+      "B1": 774.421125,
+      "C": 773.8849166666666,
+      "AA": 772.58575,
+      "A": 772.9694999999999
+    }
+  },
+  "profile": {
+    "B6": {
+      "count": 118,
+      "sum_us": 751.651
+    },
+    "B1": {
+      "count": 118,
+      "sum_us": 750.236
+    },
+    "A": {
+      "count": 118,
+      "sum_us": 752.835
+    }
+  },
+  "accuracy": {
+    "B1": {
+      "Ae-Be": {
+        "pass": 6,
+        "n_inputs": 6,
+        "n_total_logits": 384000,
+        "n_different_bits_values": 0,
+        "abs_max": 0.0,
+        "nonfinite_mismatches": 0
+      },
+      "Ae-Ac": {
+        "pass": 6,
+        "n_inputs": 6,
+        "n_total_logits": 384000,
+        "n_different_bits_values": 363092,
+        "abs_max": 1.71661376953125e-05,
+        "nonfinite_mismatches": 0
+      },
+      "Ae-Bc": {
+        "pass": 6,
+        "n_inputs": 6,
+        "n_total_logits": 384000,
+        "n_different_bits_values": 359305,
+        "abs_max": 1.1920928955078125e-05,
+        "nonfinite_mismatches": 0
+      },
+      "Ac-Bc": {
+        "pass": 6,
+        "n_inputs": 6,
+        "n_total_logits": 384000,
+        "n_different_bits_values": 355679,
+        "abs_max": 1.6987323760986328e-05,
+        "nonfinite_mismatches": 0
+      }
+    },
+    "B6": {
+      "Ae-Be": {
+        "pass": 6,
+        "n_inputs": 6,
+        "n_total_logits": 384000,
+        "n_different_bits_values": 0,
+        "abs_max": 0.0,
+        "nonfinite_mismatches": 0
+      },
+      "Ae-Ac": {
+        "pass": 6,
+        "n_inputs": 6,
+        "n_total_logits": 384000,
+        "n_different_bits_values": 363092,
+        "abs_max": 1.71661376953125e-05,
+        "nonfinite_mismatches": 0
+      },
+      "Ae-Bc": {
+        "pass": 6,
+        "n_inputs": 6,
+        "n_total_logits": 384000,
+        "n_different_bits_values": 362750,
+        "abs_max": 1.1920928955078125e-05,
+        "nonfinite_mismatches": 0
+      },
+      "Ac-Bc": {
+        "pass": 6,
+        "n_inputs": 6,
+        "n_total_logits": 384000,
+        "n_different_bits_values": 363040,
+        "abs_max": 1.621246337890625e-05,
+        "nonfinite_mismatches": 0
+      }
+    }
+  },
+  "ir": {
+    "B6": [
+      {
+        "op": "aten.cat.default",
+        "method": "has_large_inner_fn",
+        "return": false,
+        "count": 36
+      },
+      {
+        "op": "aten.cat.default",
+        "method": "has_exceeded_max_reads",
+        "return": false,
+        "count": 24
+      }
+    ],
+    "B1": [
+      {
+        "op": "aten.cat.default",
+        "method": "has_large_inner_fn",
+        "return": false,
+        "count": 36
+      },
+      {
+        "op": "aten.cat.default",
+        "method": "has_exceeded_max_reads",
+        "return": false,
+        "count": 24
+      }
+    ],
+    "A": [
+      {
+        "op": "aten.cat.default",
+        "method": "has_large_inner_fn",
+        "return": false,
+        "count": 36
+      },
+      {
+        "op": "aten.cat.default",
+        "method": "has_exceeded_max_reads",
+        "return": false,
+        "count": 24
+      }
+    ]
+  }
+}

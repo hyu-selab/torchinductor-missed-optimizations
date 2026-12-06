@@ -1,0 +1,352 @@
+[
+  {
+    "shape_B_T_K_N": [
+      2,
+      197,
+      192,
+      576
+    ],
+    "program": "A",
+    "target_off": false,
+    "generated_kernel_count": 1,
+    "events": {
+      "registration": 2,
+      "entry_apply": 2,
+      "structural_match": 2,
+      "post_grad_pass_2": 1
+    },
+    "runtime_kernel_names": [
+      "void cutlass::Kernel2<cutlass_80_simt_sgemm_64x64_8x5_tn_align1>(cutlass_80_simt_sgemm_64x64_8x5_tn_align1::Params)",
+      "triton_poi_fused__unsafe_view_add_0"
+    ],
+    "runtime_kernel_count": 2,
+    "profile_kernel_total_us": 23.52
+  },
+  {
+    "shape_B_T_K_N": [
+      2,
+      197,
+      192,
+      576
+    ],
+    "program": "B",
+    "target_off": false,
+    "generated_kernel_count": 0,
+    "events": {
+      "registration": 2,
+      "entry_apply": 3,
+      "structural_match": 2,
+      "guard": 1,
+      "target_handler_return": 1,
+      "post_grad_pass_2": 1
+    },
+    "runtime_kernel_names": [
+      "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x64_8x5_tn_align1>(cutlass_80_simt_sgemm_128x64_8x5_tn_align1::Params)"
+    ],
+    "runtime_kernel_count": 1,
+    "profile_kernel_total_us": 17.665
+  },
+  {
+    "shape_B_T_K_N": [
+      2,
+      197,
+      192,
+      576
+    ],
+    "program": "C",
+    "target_off": false,
+    "generated_kernel_count": 0,
+    "events": {
+      "registration": 2,
+      "entry_apply": 2,
+      "post_grad_pass_2": 1
+    },
+    "runtime_kernel_names": [
+      "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x64_8x5_tn_align1>(cutlass_80_simt_sgemm_128x64_8x5_tn_align1::Params)"
+    ],
+    "runtime_kernel_count": 1,
+    "profile_kernel_total_us": 19.488
+  },
+  {
+    "shape_B_T_K_N": [
+      2,
+      197,
+      192,
+      576
+    ],
+    "program": "A",
+    "target_off": true,
+    "generated_kernel_count": 1,
+    "events": {
+      "registration": 2,
+      "entry_apply": 2,
+      "structural_match": 2,
+      "post_grad_pass_2": 1
+    },
+    "runtime_kernel_names": [
+      "void cutlass::Kernel2<cutlass_80_simt_sgemm_64x64_8x5_tn_align1>(cutlass_80_simt_sgemm_64x64_8x5_tn_align1::Params)",
+      "triton_poi_fused__unsafe_view_add_0"
+    ],
+    "runtime_kernel_count": 2,
+    "profile_kernel_total_us": 23.808
+  },
+  {
+    "shape_B_T_K_N": [
+      2,
+      197,
+      192,
+      576
+    ],
+    "program": "B",
+    "target_off": true,
+    "generated_kernel_count": 1,
+    "events": {
+      "registration": 2,
+      "entry_apply": 2,
+      "structural_match": 2,
+      "guard": 1,
+      "post_grad_pass_2": 1
+    },
+    "runtime_kernel_names": [
+      "void cutlass::Kernel2<cutlass_80_simt_sgemm_64x64_8x5_tn_align1>(cutlass_80_simt_sgemm_64x64_8x5_tn_align1::Params)",
+      "triton_poi_fused_add_0"
+    ],
+    "runtime_kernel_count": 2,
+    "profile_kernel_total_us": 23.776
+  },
+  {
+    "shape_B_T_K_N": [
+      1,
+      128,
+      128,
+      384
+    ],
+    "program": "A",
+    "target_off": false,
+    "generated_kernel_count": 1,
+    "events": {
+      "registration": 2,
+      "entry_apply": 2,
+      "structural_match": 2,
+      "post_grad_pass_2": 1
+    },
+    "runtime_kernel_names": [
+      "void cutlass::Kernel2<cutlass_80_simt_sgemm_64x64_8x5_tn_align1>(cutlass_80_simt_sgemm_64x64_8x5_tn_align1::Params)",
+      "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+      "triton_poi_fused__unsafe_view_add_0"
+    ],
+    "runtime_kernel_count": 3,
+    "profile_kernel_total_us": 7.295999999999999
+  },
+  {
+    "shape_B_T_K_N": [
+      1,
+      128,
+      128,
+      384
+    ],
+    "program": "B",
+    "target_off": false,
+    "generated_kernel_count": 0,
+    "events": {
+      "registration": 2,
+      "entry_apply": 3,
+      "structural_match": 2,
+      "guard": 1,
+      "target_handler_return": 1,
+      "post_grad_pass_2": 1
+    },
+    "runtime_kernel_names": [
+      "void cutlass::Kernel2<cutlass_80_simt_sgemm_64x64_8x5_tn_align1>(cutlass_80_simt_sgemm_64x64_8x5_tn_align1::Params)",
+      "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, true, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)"
+    ],
+    "runtime_kernel_count": 2,
+    "profile_kernel_total_us": 6.848
+  },
+  {
+    "shape_B_T_K_N": [
+      1,
+      128,
+      128,
+      384
+    ],
+    "program": "C",
+    "target_off": false,
+    "generated_kernel_count": 0,
+    "events": {
+      "registration": 2,
+      "entry_apply": 2,
+      "post_grad_pass_2": 1
+    },
+    "runtime_kernel_names": [
+      "void cutlass::Kernel2<cutlass_80_simt_sgemm_64x64_8x5_tn_align1>(cutlass_80_simt_sgemm_64x64_8x5_tn_align1::Params)",
+      "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, true, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)"
+    ],
+    "runtime_kernel_count": 2,
+    "profile_kernel_total_us": 6.816
+  },
+  {
+    "shape_B_T_K_N": [
+      1,
+      128,
+      128,
+      384
+    ],
+    "program": "A",
+    "target_off": true,
+    "generated_kernel_count": 1,
+    "events": {
+      "registration": 2,
+      "entry_apply": 2,
+      "structural_match": 2,
+      "post_grad_pass_2": 1
+    },
+    "runtime_kernel_names": [
+      "void cutlass::Kernel2<cutlass_80_simt_sgemm_64x64_8x5_tn_align1>(cutlass_80_simt_sgemm_64x64_8x5_tn_align1::Params)",
+      "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+      "triton_poi_fused__unsafe_view_add_0"
+    ],
+    "runtime_kernel_count": 3,
+    "profile_kernel_total_us": 7.584
+  },
+  {
+    "shape_B_T_K_N": [
+      1,
+      128,
+      128,
+      384
+    ],
+    "program": "B",
+    "target_off": true,
+    "generated_kernel_count": 1,
+    "events": {
+      "registration": 2,
+      "entry_apply": 2,
+      "structural_match": 2,
+      "guard": 1,
+      "post_grad_pass_2": 1
+    },
+    "runtime_kernel_names": [
+      "void cutlass::Kernel2<cutlass_80_simt_sgemm_64x64_8x5_tn_align1>(cutlass_80_simt_sgemm_64x64_8x5_tn_align1::Params)",
+      "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+      "triton_poi_fused_add_0"
+    ],
+    "runtime_kernel_count": 3,
+    "profile_kernel_total_us": 7.52
+  },
+  {
+    "shape_B_T_K_N": [
+      4,
+      256,
+      256,
+      768
+    ],
+    "program": "A",
+    "target_off": false,
+    "generated_kernel_count": 1,
+    "events": {
+      "registration": 2,
+      "entry_apply": 2,
+      "structural_match": 2,
+      "post_grad_pass_2": 1
+    },
+    "runtime_kernel_names": [
+      "void magma_sgemmEx_kernel<float, float, float, true, false, 6, 4, 6, 3, 4>(int, int, int, BatchedTensor, int, BatchedTensor, int, BatchedTensor, int, BatchedTensor, int, int, int, float const*, float const*, float, float, int, cublasLtEpilogue_t, int, void const*, long)",
+      "triton_poi_fused__unsafe_view_add_0"
+    ],
+    "runtime_kernel_count": 2,
+    "profile_kernel_total_us": 27.456
+  },
+  {
+    "shape_B_T_K_N": [
+      4,
+      256,
+      256,
+      768
+    ],
+    "program": "B",
+    "target_off": false,
+    "generated_kernel_count": 0,
+    "events": {
+      "registration": 2,
+      "entry_apply": 3,
+      "structural_match": 2,
+      "guard": 1,
+      "target_handler_return": 1,
+      "post_grad_pass_2": 1
+    },
+    "runtime_kernel_names": [
+      "void magma_sgemmEx_kernel<float, float, float, true, false, 6, 4, 6, 3, 4>(int, int, int, BatchedTensor, int, BatchedTensor, int, BatchedTensor, int, BatchedTensor, int, int, int, float const*, float const*, float, float, int, cublasLtEpilogue_t, int, void const*, long)"
+    ],
+    "runtime_kernel_count": 1,
+    "profile_kernel_total_us": 26.464
+  },
+  {
+    "shape_B_T_K_N": [
+      4,
+      256,
+      256,
+      768
+    ],
+    "program": "C",
+    "target_off": false,
+    "generated_kernel_count": 0,
+    "events": {
+      "registration": 2,
+      "entry_apply": 2,
+      "post_grad_pass_2": 1
+    },
+    "runtime_kernel_names": [
+      "void magma_sgemmEx_kernel<float, float, float, true, false, 6, 4, 6, 3, 4>(int, int, int, BatchedTensor, int, BatchedTensor, int, BatchedTensor, int, BatchedTensor, int, int, int, float const*, float const*, float, float, int, cublasLtEpilogue_t, int, void const*, long)"
+    ],
+    "runtime_kernel_count": 1,
+    "profile_kernel_total_us": 26.144
+  },
+  {
+    "shape_B_T_K_N": [
+      4,
+      256,
+      256,
+      768
+    ],
+    "program": "A",
+    "target_off": true,
+    "generated_kernel_count": 1,
+    "events": {
+      "registration": 2,
+      "entry_apply": 2,
+      "structural_match": 2,
+      "post_grad_pass_2": 1
+    },
+    "runtime_kernel_names": [
+      "void magma_sgemmEx_kernel<float, float, float, true, false, 6, 4, 6, 3, 4>(int, int, int, BatchedTensor, int, BatchedTensor, int, BatchedTensor, int, BatchedTensor, int, int, int, float const*, float const*, float, float, int, cublasLtEpilogue_t, int, void const*, long)",
+      "triton_poi_fused__unsafe_view_add_0"
+    ],
+    "runtime_kernel_count": 2,
+    "profile_kernel_total_us": 26.72
+  },
+  {
+    "shape_B_T_K_N": [
+      4,
+      256,
+      256,
+      768
+    ],
+    "program": "B",
+    "target_off": true,
+    "generated_kernel_count": 1,
+    "events": {
+      "registration": 2,
+      "entry_apply": 2,
+      "structural_match": 2,
+      "guard": 1,
+      "post_grad_pass_2": 1
+    },
+    "runtime_kernel_names": [
+      "void magma_sgemmEx_kernel<float, float, float, true, false, 6, 4, 6, 3, 4>(int, int, int, BatchedTensor, int, BatchedTensor, int, BatchedTensor, int, BatchedTensor, int, int, int, float const*, float const*, float, float, int, cublasLtEpilogue_t, int, void const*, long)",
+      "triton_poi_fused_add_0"
+    ],
+    "runtime_kernel_count": 2,
+    "profile_kernel_total_us": 27.264
+  }
+]

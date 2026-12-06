@@ -1,0 +1,19 @@
+--- a/torchvision/ops/misc.py
++++ b/torchvision/ops/misc.py
+@@ -255,11 +255,13 @@
+         scale = self.activation(scale)
+         scale = self.fc2(scale)
+         return self.scale_activation(scale)
+ 
+-    def forward(self, input: Tensor) -> Tensor:
+-        scale = self._scale(input)
+-        return scale * input
++    def forward(self, x: Tensor) -> Tensor:
++        v = self.avgpool(x).flatten(1)
++        h = self.activation(torch.nn.functional.linear(v,self.fc1.weight.flatten(1),self.fc1.bias))
++        y = torch.nn.functional.linear(h,self.fc2.weight.flatten(1),self.fc2.bias)
++        return self.scale_activation(y).reshape_as(v[:, :, None, None]) * x
+ 
+ 
+ class MLP(torch.nn.Sequential):
+     """This block implements the multi-layer perceptron (MLP) module.

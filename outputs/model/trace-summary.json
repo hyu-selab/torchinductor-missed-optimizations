@@ -1,0 +1,304 @@
+{
+  "full-off": {
+    "A": {
+      "events": {
+        "registration": 2,
+        "entry_apply": 1213,
+        "structural_match": 684,
+        "post_grad_pass_2": 1
+      },
+      "successful_guards": 0,
+      "applied": [
+        {
+          "kind": "GraphPatternEntry",
+          "handler": "pointless_view",
+          "pattern": "CallFunction(aten.view.default, KeywordArg('arg'), KeywordArg('size'))",
+          "count": 823
+        },
+        {
+          "kind": "GraphPatternEntry",
+          "handler": "pointless_view_pair",
+          "pattern": "CallFunction(aten.view.default, CallFunction(aten.view.default, KeywordArg('arg'), KeywordArg('size1')), KeywordArg('size2'))",
+          "count": 97
+        },
+        {
+          "kind": "GraphPatternEntry",
+          "handler": "fix_iota_device",
+          "pattern": "CallFunction(prims.iota.default, KeywordArg('length'), start=KeywordArg('start'), step=KeywordArg('step'), dtype=KeywordArg('dtype'), device=KeywordArg('device'), requires_grad=KeywordArg('requires_grad'))",
+          "count": 3
+        },
+        {
+          "kind": "GraphPatternEntry",
+          "handler": "unfuse_bias_add_to_pointwise",
+          "pattern": "CallFunction([addmm, ...], KeywordArg('inp'), Arg(), Arg(), beta=KeywordArg('beta'), alpha=KeywordArg('alpha'))",
+          "count": 290
+        }
+      ],
+      "runtime_kernels": 1027,
+      "device_memory_events": 49,
+      "generated_triton_definitions": 11,
+      "sampled_kernel_sum_us": 2883.814999999998
+    },
+    "B": {
+      "events": {
+        "registration": 2,
+        "entry_apply": 1211,
+        "structural_match": 684,
+        "guard": 1,
+        "post_grad_pass_2": 1
+      },
+      "successful_guards": 0,
+      "applied": [
+        {
+          "kind": "GraphPatternEntry",
+          "handler": "pointless_view",
+          "pattern": "CallFunction(aten.view.default, KeywordArg('arg'), KeywordArg('size'))",
+          "count": 822
+        },
+        {
+          "kind": "GraphPatternEntry",
+          "handler": "pointless_view_pair",
+          "pattern": "CallFunction(aten.view.default, CallFunction(aten.view.default, KeywordArg('arg'), KeywordArg('size1')), KeywordArg('size2'))",
+          "count": 96
+        },
+        {
+          "kind": "GraphPatternEntry",
+          "handler": "fix_iota_device",
+          "pattern": "CallFunction(prims.iota.default, KeywordArg('length'), start=KeywordArg('start'), step=KeywordArg('step'), dtype=KeywordArg('dtype'), device=KeywordArg('device'), requires_grad=KeywordArg('requires_grad'))",
+          "count": 3
+        },
+        {
+          "kind": "GraphPatternEntry",
+          "handler": "unfuse_bias_add_to_pointwise",
+          "pattern": "CallFunction([addmm, ...], KeywordArg('inp'), Arg(), Arg(), beta=KeywordArg('beta'), alpha=KeywordArg('alpha'))",
+          "count": 290
+        }
+      ],
+      "runtime_kernels": 1027,
+      "device_memory_events": 49,
+      "generated_triton_definitions": 11,
+      "sampled_kernel_sum_us": 2861.414999999999
+    }
+  },
+  "full-on": {
+    "A": {
+      "events": {
+        "registration": 2,
+        "entry_apply": 1213,
+        "structural_match": 684,
+        "post_grad_pass_2": 1
+      },
+      "successful_guards": 0,
+      "applied": [
+        {
+          "kind": "GraphPatternEntry",
+          "handler": "pointless_view",
+          "pattern": "CallFunction(aten.view.default, KeywordArg('arg'), KeywordArg('size'))",
+          "count": 823
+        },
+        {
+          "kind": "GraphPatternEntry",
+          "handler": "pointless_view_pair",
+          "pattern": "CallFunction(aten.view.default, CallFunction(aten.view.default, KeywordArg('arg'), KeywordArg('size1')), KeywordArg('size2'))",
+          "count": 97
+        },
+        {
+          "kind": "GraphPatternEntry",
+          "handler": "fix_iota_device",
+          "pattern": "CallFunction(prims.iota.default, KeywordArg('length'), start=KeywordArg('start'), step=KeywordArg('step'), dtype=KeywordArg('dtype'), device=KeywordArg('device'), requires_grad=KeywordArg('requires_grad'))",
+          "count": 3
+        },
+        {
+          "kind": "GraphPatternEntry",
+          "handler": "unfuse_bias_add_to_pointwise",
+          "pattern": "CallFunction([addmm, ...], KeywordArg('inp'), Arg(), Arg(), beta=KeywordArg('beta'), alpha=KeywordArg('alpha'))",
+          "count": 290
+        }
+      ],
+      "runtime_kernels": 1027,
+      "device_memory_events": 49,
+      "generated_triton_definitions": 11,
+      "sampled_kernel_sum_us": 2870.220000000012
+    },
+    "B": {
+      "events": {
+        "registration": 2,
+        "entry_apply": 1212,
+        "structural_match": 684,
+        "guard": 1,
+        "target_handler_return": 1,
+        "post_grad_pass_2": 1
+      },
+      "successful_guards": 1,
+      "applied": [
+        {
+          "kind": "GraphPatternEntry",
+          "handler": "pointless_view",
+          "pattern": "CallFunction(aten.view.default, KeywordArg('arg'), KeywordArg('size'))",
+          "count": 822
+        },
+        {
+          "kind": "GraphPatternEntry",
+          "handler": "pointless_view_pair",
+          "pattern": "CallFunction(aten.view.default, CallFunction(aten.view.default, KeywordArg('arg'), KeywordArg('size1')), KeywordArg('size2'))",
+          "count": 96
+        },
+        {
+          "kind": "GraphPatternEntry",
+          "handler": "fix_iota_device",
+          "pattern": "CallFunction(prims.iota.default, KeywordArg('length'), start=KeywordArg('start'), step=KeywordArg('step'), dtype=KeywordArg('dtype'), device=KeywordArg('device'), requires_grad=KeywordArg('requires_grad'))",
+          "count": 3
+        },
+        {
+          "kind": "GraphPatternEntry",
+          "handler": "observe_target.<locals>.trace_handler.<locals>.run",
+          "pattern": "CallFunction([add, ...], CallFunction([mm, ...], Arg(), Arg()), KeywordArg('inp'))",
+          "count": 1
+        },
+        {
+          "kind": "GraphPatternEntry",
+          "handler": "unfuse_bias_add_to_pointwise",
+          "pattern": "CallFunction([addmm, ...], KeywordArg('inp'), Arg(), Arg(), beta=KeywordArg('beta'), alpha=KeywordArg('alpha'))",
+          "count": 290
+        }
+      ],
+      "runtime_kernels": 1026,
+      "device_memory_events": 48,
+      "generated_triton_definitions": 10,
+      "sampled_kernel_sum_us": 2867.635999999953
+    }
+  },
+  "head-off": {
+    "A": {
+      "events": {
+        "registration": 2,
+        "entry_apply": 7,
+        "structural_match": 6,
+        "post_grad_pass_2": 1
+      },
+      "successful_guards": 0,
+      "applied": [
+        {
+          "kind": "GraphPatternEntry",
+          "handler": "pointless_view",
+          "pattern": "CallFunction(aten.view.default, KeywordArg('arg'), KeywordArg('size'))",
+          "count": 5
+        },
+        {
+          "kind": "GraphPatternEntry",
+          "handler": "pointless_view_pair",
+          "pattern": "CallFunction(aten.view.default, CallFunction(aten.view.default, KeywordArg('arg'), KeywordArg('size1')), KeywordArg('size2'))",
+          "count": 1
+        },
+        {
+          "kind": "GraphPatternEntry",
+          "handler": "unfuse_bias_add_to_pointwise",
+          "pattern": "CallFunction([addmm, ...], KeywordArg('inp'), Arg(), Arg(), beta=KeywordArg('beta'), alpha=KeywordArg('alpha'))",
+          "count": 1
+        }
+      ],
+      "runtime_kernels": 6,
+      "device_memory_events": 1,
+      "generated_triton_definitions": 3,
+      "sampled_kernel_sum_us": 300.83799999999974
+    },
+    "B": {
+      "events": {
+        "registration": 2,
+        "entry_apply": 5,
+        "structural_match": 6,
+        "guard": 1,
+        "post_grad_pass_2": 1
+      },
+      "successful_guards": 0,
+      "applied": [
+        {
+          "kind": "GraphPatternEntry",
+          "handler": "pointless_view",
+          "pattern": "CallFunction(aten.view.default, KeywordArg('arg'), KeywordArg('size'))",
+          "count": 4
+        },
+        {
+          "kind": "GraphPatternEntry",
+          "handler": "unfuse_bias_add_to_pointwise",
+          "pattern": "CallFunction([addmm, ...], KeywordArg('inp'), Arg(), Arg(), beta=KeywordArg('beta'), alpha=KeywordArg('alpha'))",
+          "count": 1
+        }
+      ],
+      "runtime_kernels": 6,
+      "device_memory_events": 1,
+      "generated_triton_definitions": 3,
+      "sampled_kernel_sum_us": 297.8609999999999
+    }
+  },
+  "head-on": {
+    "A": {
+      "events": {
+        "registration": 2,
+        "entry_apply": 7,
+        "structural_match": 6,
+        "post_grad_pass_2": 1
+      },
+      "successful_guards": 0,
+      "applied": [
+        {
+          "kind": "GraphPatternEntry",
+          "handler": "pointless_view",
+          "pattern": "CallFunction(aten.view.default, KeywordArg('arg'), KeywordArg('size'))",
+          "count": 5
+        },
+        {
+          "kind": "GraphPatternEntry",
+          "handler": "pointless_view_pair",
+          "pattern": "CallFunction(aten.view.default, CallFunction(aten.view.default, KeywordArg('arg'), KeywordArg('size1')), KeywordArg('size2'))",
+          "count": 1
+        },
+        {
+          "kind": "GraphPatternEntry",
+          "handler": "unfuse_bias_add_to_pointwise",
+          "pattern": "CallFunction([addmm, ...], KeywordArg('inp'), Arg(), Arg(), beta=KeywordArg('beta'), alpha=KeywordArg('alpha'))",
+          "count": 1
+        }
+      ],
+      "runtime_kernels": 6,
+      "device_memory_events": 1,
+      "generated_triton_definitions": 3,
+      "sampled_kernel_sum_us": 303.33199999999897
+    },
+    "B": {
+      "events": {
+        "registration": 2,
+        "entry_apply": 6,
+        "structural_match": 6,
+        "guard": 1,
+        "target_handler_return": 1,
+        "post_grad_pass_2": 1
+      },
+      "successful_guards": 1,
+      "applied": [
+        {
+          "kind": "GraphPatternEntry",
+          "handler": "pointless_view",
+          "pattern": "CallFunction(aten.view.default, KeywordArg('arg'), KeywordArg('size'))",
+          "count": 4
+        },
+        {
+          "kind": "GraphPatternEntry",
+          "handler": "observe_target.<locals>.trace_handler.<locals>.run",
+          "pattern": "CallFunction([add, ...], CallFunction([mm, ...], Arg(), Arg()), KeywordArg('inp'))",
+          "count": 1
+        },
+        {
+          "kind": "GraphPatternEntry",
+          "handler": "unfuse_bias_add_to_pointwise",
+          "pattern": "CallFunction([addmm, ...], KeywordArg('inp'), Arg(), Arg(), beta=KeywordArg('beta'), alpha=KeywordArg('alpha'))",
+          "count": 1
+        }
+      ],
+      "runtime_kernels": 5,
+      "device_memory_events": 0,
+      "generated_triton_definitions": 2,
+      "sampled_kernel_sum_us": 291.9430000000002
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "on-A": {
+    "mm": 243,
+    "addmm": 73,
+    "triton": 277,
+    "sdpa": 24
+  },
+  "on-Aprime": {
+    "mm": 243,
+    "addmm": 73,
+    "triton": 277,
+    "sdpa": 24
+  },
+  "on-one": {
+    "mm": 244,
+    "addmm": 71,
+    "triton": 279,
+    "sdpa": 24
+  },
+  "on-all": {
+    "mm": 267,
+    "addmm": 25,
+    "triton": 325,
+    "sdpa": 24
+  },
+  "off-A": {
+    "mm": 243,
+    "addmm": 73,
+    "triton": 277,
+    "sdpa": 24
+  },
+  "off-Aprime": {
+    "mm": 243,
+    "addmm": 73,
+    "triton": 277,
+    "sdpa": 24
+  },
+  "off-one": {
+    "mm": 243,
+    "addmm": 73,
+    "triton": 277,
+    "sdpa": 24
+  },
+  "off-all": {
+    "mm": 243,
+    "addmm": 73,
+    "triton": 277,
+    "sdpa": 24
+  }
+}

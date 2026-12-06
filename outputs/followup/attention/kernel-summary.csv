@@ -1,0 +1,13 @@
+trace,arm,launches,sum_us,dynamic_external_gemvx,packed_window_kernel,window_in_contraction,sum_reading_packed_window,cupti_kernel_name_contains_im2col_and_sum
+trace-initial,A,399,1323.144,12,12,0,0,0
+trace-initial,mul-all,399,1280.233,0,0,12,0,12
+trace-initial,view-all,375,1311.713,0,0,12,0,0
+target-trace,A,399,1327.1090000000002,12,12,0,0,0
+target-trace,A-off,399,1318.625,12,12,0,0,0
+target-trace,mul-all,399,1272.842,0,0,12,0,12
+target-trace,mul-all-off,399,1314.505,0,12,0,12,0
+consumer-trace,A,399,1332.067,12,12,0,0,0
+consumer-trace,A-off,399,1326.661,12,12,0,0,0
+consumer-trace,P,399,1323.7250000000001,12,12,0,0,0
+consumer-trace,mul-all,399,1272.555,0,0,12,0,12
+consumer-trace,mul-all-off,399,1309.282,0,12,0,12,12

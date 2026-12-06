@@ -1,0 +1,809 @@
+{
+  "sources": [
+    {
+      "name": "timm",
+      "url": "https://raw.githubusercontent.com/huggingface/pytorch-image-models/78c3724f4545c0067d0b4d2f7df6337196be01ce/timm/models/vision_transformer.py",
+      "sha256": "fbbfd91ae654ec3d32ccea05002177efee21281c6db73493c4ea79acc3d7b212"
+    },
+    {
+      "name": "timm-attn",
+      "url": "https://raw.githubusercontent.com/huggingface/pytorch-image-models/78c3724f4545c0067d0b4d2f7df6337196be01ce/timm/layers/attention.py",
+      "sha256": "5fcb14cb16e7382a4845d7aa97328253745827a6f1399e60632ad527fd8c1e07"
+    },
+    {
+      "name": "shufflenet",
+      "url": "https://raw.githubusercontent.com/pytorch/vision/d801a34632023859a0a274803d6abaf0a45d77a5/torchvision/models/shufflenetv2.py",
+      "sha256": "2c87bf229ea30b36d86d0e335b8cd8c16bb124df2a4c9a1b1fc48fb0c2efc9d4"
+    },
+    {
+      "name": "falcon",
+      "url": "https://raw.githubusercontent.com/huggingface/transformers/100a003cfc8854ef2d743c259304ae05d4b97b1e/src/transformers/models/falcon/modeling_falcon.py",
+      "sha256": "382b6e2a50ea4f4149585cd69a31ce9223fb0c923ac4fe0da912acc02522521d"
+    },
+    {
+      "name": "llama",
+      "url": "https://raw.githubusercontent.com/huggingface/transformers/100a003cfc8854ef2d743c259304ae05d4b97b1e/src/transformers/models/llama/modeling_llama.py",
+      "sha256": "372c7cbc56a0d265b43ab5acf96b0e3bc4cdd01010ef64106558206e51258432"
+    },
+    {
+      "name": "falcon-config",
+      "url": "https://raw.githubusercontent.com/huggingface/transformers/100a003cfc8854ef2d743c259304ae05d4b97b1e/src/transformers/models/falcon/configuration_falcon.py",
+      "sha256": "ae3d49cdb2049142ff08c2ed5a2eaa87c8e94cd004554143430620d878f900ea"
+    }
+  ],
+  "checkpoints": [
+    {
+      "model": "tiiuae/falcon-rw-1b",
+      "commit": "e4b9872bb803165eb22f0a867d4e6a64d34fce19",
+      "weights_listed": [
+        "pytorch_model.bin"
+      ],
+      "url": "https://huggingface.co/tiiuae/falcon-rw-1b/resolve/e4b9872bb803165eb22f0a867d4e6a64d34fce19/config.json",
+      "sha256": "290abb8e65179fdde051605b65ab2256f090c6da5d558bc5c72eddb533ee438f",
+      "config": {
+        "alibi": true,
+        "apply_residual_connection_post_layernorm": false,
+        "architectures": [
+          "FalconForCausalLM"
+        ],
+        "attention_dropout": 0.0,
+        "auto_map": {
+          "AutoConfig": "configuration_falcon.FalconConfig",
+          "AutoModel": "modeling_falcon.FalconModel",
+          "AutoModelForSequenceClassification": "modeling_falcon.FalconForSequenceClassification",
+          "AutoModelForTokenClassification": "modeling_falcon.FalconForTokenClassification",
+          "AutoModelForQuestionAnswering": "modeling_falcon.FalconForQuestionAnswering",
+          "AutoModelForCausalLM": "modeling_falcon.FalconForCausalLM"
+        },
+        "bias": true,
+        "bos_token_id": 1,
+        "eos_token_id": 2,
+        "hidden_dropout": 0.0,
+        "hidden_size": 2048,
+        "initializer_range": 0.02,
+        "layer_norm_epsilon": 1e-05,
+        "model_type": "falcon",
+        "multi_query": false,
+        "new_decoder_architecture": false,
+        "num_attention_heads": 32,
+        "num_hidden_layers": 24,
+        "parallel_attn": false,
+        "torch_dtype": "bfloat16",
+        "transformers_version": "4.27.4",
+        "use_cache": true,
+        "vocab_size": 50304
+      },
+      "extra_sources": {
+        "README.md": {
+          "url": "https://huggingface.co/tiiuae/falcon-rw-1b/resolve/e4b9872bb803165eb22f0a867d4e6a64d34fce19/README.md",
+          "sha256": "a82d599ab4c07663931273f23463ebb6030426a911b95230a42201e0b4954b63"
+        },
+        "modeling_falcon.py": {
+          "url": "https://huggingface.co/tiiuae/falcon-rw-1b/resolve/e4b9872bb803165eb22f0a867d4e6a64d34fce19/modeling_falcon.py",
+          "sha256": "60b4afbfb7e0bb8d6f1dc35eff03a4d688f8fa256056dc1c1c1afcb58dd6380c"
+        }
+      },
+      "weight_archive_header": {
+        "url": "https://huggingface.co/tiiuae/falcon-rw-1b/resolve/e4b9872bb803165eb22f0a867d4e6a64d34fce19/pytorch_model.bin",
+        "method": "HTTP Range and Python pickletools.genops on data.pkl (no deserialization)",
+        "status": 206,
+        "content_range": "bytes 0-524287/2623348889",
+        "bytes_read": 524288,
+        "sha256_prefix": "e6e1253e7a91ec1319725f8573a925b006f697d93489982e7c183a717f05f4f4",
+        "member": "pytorch_model/data.pkl",
+        "layer0_bias_key_strings": [
+          "transformer.h.0.input_layernorm.bias",
+          "transformer.h.0.self_attention.query_key_value.bias",
+          "transformer.h.0.self_attention.dense.bias",
+          "transformer.h.0.post_attention_layernorm.bias",
+          "transformer.h.0.mlp.dense_h_to_4h.bias",
+          "transformer.h.0.mlp.dense_4h_to_h.bias"
+        ]
+      }
+    },
+    {
+      "model": "tiiuae/falcon-rw-7b",
+      "commit": "7cc3a731c0e3a7d3ece6500f3a018aa9432156ea",
+      "weights_listed": [
+        "model.safetensors.index.json",
+        "pytorch_model.bin.index.json"
+      ],
+      "url": "https://huggingface.co/tiiuae/falcon-rw-7b/resolve/7cc3a731c0e3a7d3ece6500f3a018aa9432156ea/config.json",
+      "sha256": "a0c7fc7aed9d2dd598d1369edc05bd8f68d8dcca82e3c73cd4422fd88613f456",
+      "config": {
+        "alibi": true,
+        "apply_residual_connection_post_layernorm": false,
+        "architectures": [
+          "FalconForCausalLM"
+        ],
+        "auto_map": {
+          "AutoConfig": "configuration_falcon.FalconConfig",
+          "AutoModel": "modeling_falcon.FalconModel",
+          "AutoModelForSequenceClassification": "modeling_falcon.FalconForSequenceClassification",
+          "AutoModelForTokenClassification": "modeling_falcon.FalconForTokenClassification",
+          "AutoModelForQuestionAnswering": "modeling_falcon.FalconForQuestionAnswering",
+          "AutoModelForCausalLM": "modeling_falcon.FalconForCausalLM"
+        },
+        "attention_dropout": 0.0,
+        "bias": true,
+        "bos_token_id": 1,
+        "eos_token_id": 2,
+        "hidden_dropout": 0.0,
+        "hidden_size": 4096,
+        "initializer_range": 0.02,
+        "layer_norm_epsilon": 1e-05,
+        "model_type": "falcon",
+        "multi_query": false,
+        "new_decoder_architecture": false,
+        "num_attention_heads": 64,
+        "num_hidden_layers": 36,
+        "parallel_attn": false,
+        "torch_dtype": "bfloat16",
+        "transformers_version": "4.27.4",
+        "use_cache": true,
+        "vocab_size": 65024
+      },
+      "extra_sources": {
+        "README.md": {
+          "url": "https://huggingface.co/tiiuae/falcon-rw-7b/resolve/7cc3a731c0e3a7d3ece6500f3a018aa9432156ea/README.md",
+          "sha256": "cb6c326ef650ee85f984853c0c9e595bb781627ed1267d2fb5d56c4434410793"
+        },
+        "modeling_falcon.py": {
+          "url": "https://huggingface.co/tiiuae/falcon-rw-7b/resolve/7cc3a731c0e3a7d3ece6500f3a018aa9432156ea/modeling_falcon.py",
+          "sha256": "60b4afbfb7e0bb8d6f1dc35eff03a4d688f8fa256056dc1c1c1afcb58dd6380c"
+        },
+        "model.safetensors.index.json": {
+          "url": "https://huggingface.co/tiiuae/falcon-rw-7b/resolve/7cc3a731c0e3a7d3ece6500f3a018aa9432156ea/model.safetensors.index.json",
+          "sha256": "7476cc5a29276ca73f0f6858e580b41da3cc260d817920ab2c6abdf6b061e1e9"
+        }
+      },
+      "weight_index_block_0_bias_keys": {
+        "transformer.h.0.input_layernorm.bias": "model-00001-of-00002.safetensors",
+        "transformer.h.0.mlp.dense_4h_to_h.bias": "model-00001-of-00002.safetensors",
+        "transformer.h.0.mlp.dense_h_to_4h.bias": "model-00001-of-00002.safetensors",
+        "transformer.h.0.post_attention_layernorm.bias": "model-00001-of-00002.safetensors",
+        "transformer.h.0.self_attention.dense.bias": "model-00001-of-00002.safetensors",
+        "transformer.h.0.self_attention.query_key_value.bias": "model-00001-of-00002.safetensors"
+      }
+    },
+    {
+      "model": "tiiuae/falcon-7b",
+      "commit": "ec89142b67d748a1865ea4451372db8313ada0d8",
+      "weights_listed": [
+        "model.safetensors.index.json",
+        "pytorch_model.bin.index.json"
+      ],
+      "url": "https://huggingface.co/tiiuae/falcon-7b/resolve/ec89142b67d748a1865ea4451372db8313ada0d8/config.json",
+      "sha256": "ef0b96fb53bf7627eb115138bdfd36edb5661891816546f41ed91fb80f19ab31",
+      "config": {
+        "alibi": false,
+        "apply_residual_connection_post_layernorm": false,
+        "architectures": [
+          "FalconForCausalLM"
+        ],
+        "attention_dropout": 0.0,
+        "auto_map": {
+          "AutoConfig": "configuration_falcon.FalconConfig",
+          "AutoModel": "modeling_falcon.FalconModel",
+          "AutoModelForSequenceClassification": "modeling_falcon.FalconForSequenceClassification",
+          "AutoModelForTokenClassification": "modeling_falcon.FalconForTokenClassification",
+          "AutoModelForQuestionAnswering": "modeling_falcon.FalconForQuestionAnswering",
+          "AutoModelForCausalLM": "modeling_falcon.FalconForCausalLM"
+        },
+        "bias": false,
+        "bos_token_id": 11,
+        "eos_token_id": 11,
+        "hidden_dropout": 0.0,
+        "hidden_size": 4544,
+        "initializer_range": 0.02,
+        "layer_norm_epsilon": 1e-05,
+        "model_type": "falcon",
+        "multi_query": true,
+        "new_decoder_architecture": false,
+        "num_attention_heads": 71,
+        "num_hidden_layers": 32,
+        "parallel_attn": true,
+        "torch_dtype": "bfloat16",
+        "transformers_version": "4.27.4",
+        "use_cache": true,
+        "vocab_size": 65024
+      }
+    },
+    {
+      "model": "tiiuae/falcon-7b-instruct",
+      "commit": "8782b5c5d8c9290412416618f36a133653e85285",
+      "weights_listed": [
+        "model.safetensors.index.json",
+        "pytorch_model.bin.index.json"
+      ],
+      "url": "https://huggingface.co/tiiuae/falcon-7b-instruct/resolve/8782b5c5d8c9290412416618f36a133653e85285/config.json",
+      "sha256": "ef0b96fb53bf7627eb115138bdfd36edb5661891816546f41ed91fb80f19ab31",
+      "config": {
+        "alibi": false,
+        "apply_residual_connection_post_layernorm": false,
+        "architectures": [
+          "FalconForCausalLM"
+        ],
+        "attention_dropout": 0.0,
+        "auto_map": {
+          "AutoConfig": "configuration_falcon.FalconConfig",
+          "AutoModel": "modeling_falcon.FalconModel",
+          "AutoModelForSequenceClassification": "modeling_falcon.FalconForSequenceClassification",
+          "AutoModelForTokenClassification": "modeling_falcon.FalconForTokenClassification",
+          "AutoModelForQuestionAnswering": "modeling_falcon.FalconForQuestionAnswering",
+          "AutoModelForCausalLM": "modeling_falcon.FalconForCausalLM"
+        },
+        "bias": false,
+        "bos_token_id": 11,
+        "eos_token_id": 11,
+        "hidden_dropout": 0.0,
+        "hidden_size": 4544,
+        "initializer_range": 0.02,
+        "layer_norm_epsilon": 1e-05,
+        "model_type": "falcon",
+        "multi_query": true,
+        "new_decoder_architecture": false,
+        "num_attention_heads": 71,
+        "num_hidden_layers": 32,
+        "parallel_attn": true,
+        "torch_dtype": "bfloat16",
+        "transformers_version": "4.27.4",
+        "use_cache": true,
+        "vocab_size": 65024
+      }
+    },
+    {
+      "model": "tiiuae/falcon-40b",
+      "commit": "05ab2ee8d6b593bdbab17d728de5c028a7a94d83",
+      "weights_listed": [
+        "model.safetensors.index.json",
+        "pytorch_model.bin.index.json"
+      ],
+      "url": "https://huggingface.co/tiiuae/falcon-40b/resolve/05ab2ee8d6b593bdbab17d728de5c028a7a94d83/config.json",
+      "sha256": "0976177b24951f9b0294cf9c79e5fa907530d6e7da4e1def3b187b0714f0f03b",
+      "config": {
+        "alibi": false,
+        "apply_residual_connection_post_layernorm": false,
+        "architectures": [
+          "FalconForCausalLM"
+        ],
+        "attention_dropout": 0.0,
+        "auto_map": {
+          "AutoConfig": "configuration_falcon.FalconConfig",
+          "AutoModel": "modeling_falcon.FalconModel",
+          "AutoModelForSequenceClassification": "modeling_falcon.FalconForSequenceClassification",
+          "AutoModelForTokenClassification": "modeling_falcon.FalconForTokenClassification",
+          "AutoModelForQuestionAnswering": "modeling_falcon.FalconForQuestionAnswering",
+          "AutoModelForCausalLM": "modeling_falcon.FalconForCausalLM"
+        },
+        "bias": false,
+        "bos_token_id": 11,
+        "eos_token_id": 11,
+        "hidden_dropout": 0.0,
+        "hidden_size": 8192,
+        "initializer_range": 0.02,
+        "layer_norm_epsilon": 1e-05,
+        "model_type": "falcon",
+        "new_decoder_architecture": true,
+        "num_attention_heads": 128,
+        "num_hidden_layers": 60,
+        "num_kv_heads": 8,
+        "parallel_attn": true,
+        "torch_dtype": "bfloat16",
+        "transformers_version": "4.27.4",
+        "use_cache": true,
+        "vocab_size": 65024
+      }
+    },
+    {
+      "model": "tiiuae/falcon-40b-instruct",
+      "commit": "ecb78d97ac356d098e79f0db222c9ce7c5d9ee5f",
+      "weights_listed": [
+        "pytorch_model.bin.index.json"
+      ],
+      "url": "https://huggingface.co/tiiuae/falcon-40b-instruct/resolve/ecb78d97ac356d098e79f0db222c9ce7c5d9ee5f/config.json",
+      "sha256": "bc328d9104d715e93fb673c5e8604716a2dc6cc0eaabb067043e08b1db13a3e8",
+      "config": {
+        "alibi": false,
+        "apply_residual_connection_post_layernorm": false,
+        "architectures": [
+          "FalconForCausalLM"
+        ],
+        "attention_dropout": 0.0,
+        "auto_map": {
+          "AutoConfig": "configuration_falcon.FalconConfig",
+          "AutoModel": "modeling_falcon.FalconModel",
+          "AutoModelForSequenceClassification": "modeling_falcon.FalconForSequenceClassification",
+          "AutoModelForTokenClassification": "modeling_falcon.FalconForTokenClassification",
+          "AutoModelForQuestionAnswering": "modeling_falcon.FalconForQuestionAnswering",
+          "AutoModelForCausalLM": "modeling_falcon.FalconForCausalLM"
+        },
+        "bias": false,
+        "bos_token_id": 11,
+        "eos_token_id": 11,
+        "hidden_dropout": 0.0,
+        "hidden_size": 8192,
+        "initializer_range": 0.02,
+        "layer_norm_epsilon": 1e-05,
+        "model_type": "falcon",
+        "new_decoder_architecture": true,
+        "num_attention_heads": 128,
+        "num_hidden_layers": 60,
+        "num_kv_heads": 8,
+        "parallel_attn": true,
+        "torch_dtype": "bfloat16",
+        "transformers_version": "4.26.0",
+        "use_cache": true,
+        "vocab_size": 65024
+      }
+    },
+    {
+      "model": "tiiuae/falcon-180B",
+      "commit": "d2ea5531862d4fe907280234990e6380d2befd97",
+      "weights_listed": [
+        "model.safetensors.index.json"
+      ],
+      "url": "https://huggingface.co/tiiuae/falcon-180B/resolve/d2ea5531862d4fe907280234990e6380d2befd97/config.json",
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "model": "tiiuae/falcon-180B-chat",
+      "commit": "6882299beda36df40e683c4478edfcc94f2cde5f",
+      "weights_listed": [
+        "model.safetensors.index.json"
+      ],
+      "url": "https://huggingface.co/tiiuae/falcon-180B-chat/resolve/6882299beda36df40e683c4478edfcc94f2cde5f/config.json",
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "model": "tiiuae/falcon-11B",
+      "commit": "a4ab868d7e8d53844009657bf7e755933ccccf8f",
+      "weights_listed": [
+        "model.safetensors.index.json"
+      ],
+      "url": "https://huggingface.co/tiiuae/falcon-11B/resolve/a4ab868d7e8d53844009657bf7e755933ccccf8f/config.json",
+      "sha256": "32e1f275bb62c677923df9dd6785590838696b64cd5aa76580178fa2a5907074",
+      "config": {
+        "_name_or_path": "tiiuae/falcon-11B",
+        "activation": "gelu",
+        "alibi": false,
+        "architectures": [
+          "FalconForCausalLM"
+        ],
+        "attention_dropout": 0.0,
+        "auto_map": {
+          "AutoConfig": "tiiuae/falcon-11B--configuration_falcon.FalconConfig",
+          "AutoModel": "tiiuae/falcon-11B--modeling_falcon.FalconModel",
+          "AutoModelForCausalLM": "tiiuae/falcon-11B--modeling_falcon.FalconForCausalLM",
+          "AutoModelForQuestionAnswering": "tiiuae/falcon-11B--modeling_falcon.FalconForQuestionAnswering",
+          "AutoModelForSequenceClassification": "tiiuae/falcon-11B--modeling_falcon.FalconForSequenceClassification",
+          "AutoModelForTokenClassification": "tiiuae/falcon-11B--modeling_falcon.FalconForTokenClassification"
+        },
+        "bias": false,
+        "bos_token_id": 11,
+        "eos_token_id": 11,
+        "ff_factor": 4,
+        "ffn_hidden_size": 16384,
+        "hidden_dropout": 0.0,
+        "hidden_size": 4096,
+        "initializer_range": 0.02,
+        "layer_norm_epsilon": 1e-05,
+        "max_position_embeddings": 8192,
+        "model_type": "falcon",
+        "multi_query": true,
+        "new_decoder_architecture": true,
+        "num_attention_heads": 32,
+        "num_hidden_layers": 60,
+        "num_kv_heads": 8,
+        "num_ln_in_parallel_attn": 1,
+        "parallel_attn": true,
+        "rope_scaling": null,
+        "rope_theta": 500042.0,
+        "tie_word_embeddings": false,
+        "torch_dtype": "bfloat16",
+        "transformers_version": "4.39.2",
+        "use_cache": true,
+        "vocab_size": 65024
+      }
+    },
+    {
+      "model": "ssmits/Falcon2-5.5B-Polish",
+      "commit": "884eade2f7bc0a15950c8f832578627d52bdd973",
+      "weights_listed": [
+        "model.safetensors.index.json"
+      ],
+      "url": "https://huggingface.co/ssmits/Falcon2-5.5B-Polish/resolve/884eade2f7bc0a15950c8f832578627d52bdd973/config.json",
+      "sha256": "2e9d98e76623e1c7de018505a7f9b63afaf04426f19ad14020311a2b87f6d66c",
+      "config": {
+        "_name_or_path": "tiiuae/falcon-11B",
+        "activation": "gelu",
+        "alibi": false,
+        "architectures": [
+          "FalconForCausalLM"
+        ],
+        "attention_dropout": 0.0,
+        "auto_map": {
+          "AutoConfig": "tiiuae/falcon-11B--configuration_falcon.FalconConfig",
+          "AutoModel": "tiiuae/falcon-11B--modeling_falcon.FalconModel",
+          "AutoModelForCausalLM": "tiiuae/falcon-11B--modeling_falcon.FalconForCausalLM",
+          "AutoModelForQuestionAnswering": "tiiuae/falcon-11B--modeling_falcon.FalconForQuestionAnswering",
+          "AutoModelForSequenceClassification": "tiiuae/falcon-11B--modeling_falcon.FalconForSequenceClassification",
+          "AutoModelForTokenClassification": "tiiuae/falcon-11B--modeling_falcon.FalconForTokenClassification"
+        },
+        "bias": false,
+        "bos_token_id": 11,
+        "eos_token_id": 11,
+        "ff_factor": 4,
+        "ffn_hidden_size": 16384,
+        "hidden_dropout": 0.0,
+        "hidden_size": 4096,
+        "initializer_range": 0.02,
+        "layer_norm_epsilon": 1e-05,
+        "max_position_embeddings": 8192,
+        "model_type": "falcon",
+        "multi_query": true,
+        "new_decoder_architecture": true,
+        "num_attention_heads": 32,
+        "num_hidden_layers": 28,
+        "num_kv_heads": 8,
+        "num_ln_in_parallel_attn": 1,
+        "parallel_attn": true,
+        "rope_scaling": null,
+        "rope_theta": 500042.0,
+        "tie_word_embeddings": false,
+        "torch_dtype": "bfloat16",
+        "transformers_version": "4.40.2",
+        "use_cache": true,
+        "vocab_size": 65024
+      }
+    },
+    {
+      "model": "axolotl-ai-co/tiny-falcon-42m",
+      "commit": "f78716174851b10619478cd4eb9c468f1207ceff",
+      "weights_listed": [
+        "model.safetensors"
+      ],
+      "url": "https://huggingface.co/axolotl-ai-co/tiny-falcon-42m/resolve/f78716174851b10619478cd4eb9c468f1207ceff/config.json",
+      "sha256": "6d492b8cd3b82b1f6d6822fc24cf449d0260c315155dc88dc13dd0937bc986f5",
+      "config": {
+        "activation": "gelu",
+        "alibi": false,
+        "architectures": [
+          "FalconForCausalLM"
+        ],
+        "attention_dropout": 0.0,
+        "bias": false,
+        "bos_token_id": 11,
+        "dtype": "bfloat16",
+        "eos_token_id": 11,
+        "ffn_hidden_size": 2048,
+        "hidden_act": "gelu",
+        "hidden_dropout": 0.0,
+        "hidden_size": 512,
+        "initializer_range": 0.02,
+        "layer_norm_epsilon": 1e-05,
+        "max_position_embeddings": 2048,
+        "model_type": "falcon",
+        "multi_query": false,
+        "new_decoder_architecture": true,
+        "num_attention_heads": 8,
+        "num_hidden_layers": 6,
+        "num_kv_heads": 2,
+        "num_ln_in_parallel_attn": 2,
+        "pad_token_id": null,
+        "parallel_attn": true,
+        "rope_parameters": {
+          "rope_theta": 10000.0,
+          "rope_type": "default"
+        },
+        "tie_word_embeddings": false,
+        "transformers_version": "5.5.0",
+        "use_cache": false,
+        "vocab_size": 50257
+      }
+    },
+    {
+      "model": "optimum-intel-internal-testing/really-tiny-falcon-testing",
+      "commit": "b747f12372d22d048f43c4dc31a9162e1e9cff0a",
+      "weights_listed": [
+        "pytorch_model.bin"
+      ],
+      "url": "https://huggingface.co/optimum-intel-internal-testing/really-tiny-falcon-testing/resolve/b747f12372d22d048f43c4dc31a9162e1e9cff0a/config.json",
+      "sha256": "886c10c6a769f5fe4cca581134417e03d0035b6d5266abeffc92d0033738d5f0",
+      "config": {
+        "_name_or_path": "tiiuae/falcon-7b",
+        "alibi": false,
+        "apply_residual_connection_post_layernorm": false,
+        "architectures": [
+          "FalconForCausalLM"
+        ],
+        "attention_dropout": 0.0,
+        "auto_map": {
+          "AutoConfig": "tiiuae/falcon-7b--configuration_falcon.FalconConfig",
+          "AutoModel": "tiiuae/falcon-7b--modeling_falcon.FalconModel",
+          "AutoModelForCausalLM": "tiiuae/falcon-7b--modeling_falcon.FalconForCausalLM",
+          "AutoModelForQuestionAnswering": "tiiuae/falcon-7b--modeling_falcon.FalconForQuestionAnswering",
+          "AutoModelForSequenceClassification": "tiiuae/falcon-7b--modeling_falcon.FalconForSequenceClassification",
+          "AutoModelForTokenClassification": "tiiuae/falcon-7b--modeling_falcon.FalconForTokenClassification"
+        },
+        "bias": false,
+        "bos_token_id": 11,
+        "eos_token_id": 11,
+        "hidden_dropout": 0.0,
+        "hidden_size": 32,
+        "initializer_range": 0.02,
+        "layer_norm_epsilon": 1e-05,
+        "max_position_embeddings": 2048,
+        "model_type": "falcon",
+        "multi_query": true,
+        "new_decoder_architecture": false,
+        "nm_kv_hears": 2,
+        "num_attention_heads": 2,
+        "num_hidden_layers": 2,
+        "num_kv_heads": 71,
+        "parallel_attn": true,
+        "rope_scaling": null,
+        "rope_theta": 10000.0,
+        "torch_dtype": "float32",
+        "transformers_version": "4.34.0.dev0",
+        "use_cache": true,
+        "vocab_size": 65024
+      }
+    },
+    {
+      "model": "hf-tiny-v2/tiny-random-FalconForCausalLM",
+      "commit": "00610fcfd3f0ab6789aad73c03fd7c2401ef691d",
+      "weights_listed": [
+        "model.safetensors"
+      ],
+      "url": "https://huggingface.co/hf-tiny-v2/tiny-random-FalconForCausalLM/resolve/00610fcfd3f0ab6789aad73c03fd7c2401ef691d/config.json",
+      "sha256": "95ebbd3c87a69810ac2caa7bfe6b33ec1d132a35cd63a2854767fc435bb2c1f0",
+      "config": {
+        "activation": "gelu",
+        "alibi": false,
+        "architectures": [
+          "FalconForCausalLM"
+        ],
+        "attention_dropout": 0.0,
+        "bias": false,
+        "bos_token_id": 1,
+        "dtype": "float32",
+        "eos_token_id": 11,
+        "ffn_hidden_size": 128,
+        "hidden_dropout": 0.0,
+        "hidden_size": 32,
+        "initializer_range": 0.02,
+        "is_decoder": true,
+        "layer_norm_epsilon": 1e-05,
+        "max_position_embeddings": 512,
+        "model_type": "falcon",
+        "multi_query": true,
+        "new_decoder_architecture": true,
+        "num_attention_heads": 2,
+        "num_hidden_layers": 2,
+        "num_kv_heads": 2,
+        "num_ln_in_parallel_attn": 2,
+        "pad_token_id": 0,
+        "parallel_attn": true,
+        "rope_parameters": {
+          "rope_theta": 10000.0,
+          "rope_type": "default"
+        },
+        "tie_word_embeddings": false,
+        "transformers_version": "5.16.0.dev0",
+        "use_cache": true,
+        "vocab_size": 65024
+      }
+    },
+    {
+      "model": "fxmarty/tiny-testing-falcon-alibi",
+      "commit": "7137d2953d38e80b87edb42a6dba6c6373e13e10",
+      "weights_listed": [
+        "pytorch_model.bin"
+      ],
+      "url": "https://huggingface.co/fxmarty/tiny-testing-falcon-alibi/resolve/7137d2953d38e80b87edb42a6dba6c6373e13e10/config.json",
+      "sha256": "b104622242f6fb6c555b203733730c5b0e7b66571e9230001c877414462e44dc",
+      "config": {
+        "_name_or_path": "tiiuae/falcon-7b",
+        "alibi": true,
+        "apply_residual_connection_post_layernorm": false,
+        "architectures": [
+          "FalconForCausalLM"
+        ],
+        "attention_dropout": 0.0,
+        "auto_map": {
+          "AutoConfig": "tiiuae/falcon-7b--configuration_falcon.FalconConfig",
+          "AutoModel": "tiiuae/falcon-7b--modeling_falcon.FalconModel",
+          "AutoModelForCausalLM": "tiiuae/falcon-7b--modeling_falcon.FalconForCausalLM",
+          "AutoModelForQuestionAnswering": "tiiuae/falcon-7b--modeling_falcon.FalconForQuestionAnswering",
+          "AutoModelForSequenceClassification": "tiiuae/falcon-7b--modeling_falcon.FalconForSequenceClassification",
+          "AutoModelForTokenClassification": "tiiuae/falcon-7b--modeling_falcon.FalconForTokenClassification"
+        },
+        "bias": true,
+        "bos_token_id": 11,
+        "eos_token_id": 11,
+        "hidden_dropout": 0.0,
+        "hidden_size": 32,
+        "initializer_range": 0.02,
+        "layer_norm_epsilon": 1e-05,
+        "max_position_embeddings": 2048,
+        "model_type": "falcon",
+        "multi_query": true,
+        "new_decoder_architecture": false,
+        "nm_kv_hears": 2,
+        "num_attention_heads": 2,
+        "num_hidden_layers": 2,
+        "num_kv_heads": 71,
+        "parallel_attn": true,
+        "rope_scaling": null,
+        "rope_theta": 10000.0,
+        "torch_dtype": "float32",
+        "transformers_version": "4.34.0.dev0",
+        "use_cache": true,
+        "vocab_size": 65024
+      }
+    },
+    {
+      "model": "Intel/tiny-random-falcon",
+      "commit": "8a98c7a05352da90727c95de3c705b909b0bd6ce",
+      "weights_listed": [
+        "model.safetensors"
+      ],
+      "url": "https://huggingface.co/Intel/tiny-random-falcon/resolve/8a98c7a05352da90727c95de3c705b909b0bd6ce/config.json",
+      "sha256": "4a48838fef39519345269699565aed77babf70269ca387938d10315eaffc0417",
+      "config": {
+        "_name_or_path": "Jiqing/tiny_random_falcon",
+        "activation": "gelu",
+        "alibi": false,
+        "apply_residual_connection_post_layernorm": false,
+        "architectures": [
+          "FalconForCausalLM"
+        ],
+        "attention_dropout": 0.0,
+        "bias": false,
+        "bos_token_id": 11,
+        "eos_token_id": 11,
+        "ffn_hidden_size": 256,
+        "hidden_dropout": 0.0,
+        "hidden_size": 128,
+        "initializer_range": 0.02,
+        "layer_norm_epsilon": 1e-05,
+        "max_position_embeddings": 2048,
+        "model_type": "falcon",
+        "multi_query": true,
+        "new_decoder_architecture": false,
+        "num_attention_heads": 2,
+        "num_hidden_layers": 2,
+        "num_kv_heads": 2,
+        "num_ln_in_parallel_attn": null,
+        "parallel_attn": true,
+        "rope_scaling": null,
+        "rope_theta": 10000.0,
+        "torch_dtype": "float32",
+        "transformers_version": "4.45.2",
+        "use_cache": true,
+        "vocab_size": 65024
+      }
+    },
+    {
+      "model": "yujiepan/falcon-tiny-random",
+      "commit": "92f3f7a5fbfe57cc5b7de3570712005c9ed6dcc5",
+      "weights_listed": [
+        "model.safetensors",
+        "pytorch_model.bin"
+      ],
+      "url": "https://huggingface.co/yujiepan/falcon-tiny-random/resolve/92f3f7a5fbfe57cc5b7de3570712005c9ed6dcc5/config.json",
+      "sha256": "9323057a03d8184ceb1edb8e9a5ace1a4146e0df6535a8c0ebdba81477638d7b",
+      "config": {
+        "_name_or_path": "tiiuae/falcon-7b-instruct",
+        "alibi": false,
+        "apply_residual_connection_post_layernorm": false,
+        "architectures": [
+          "FalconForCausalLM"
+        ],
+        "attention_dropout": 0.0,
+        "auto_map": {
+          "AutoConfig": "tiiuae/falcon-7b-instruct--configuration_falcon.FalconConfig",
+          "AutoModel": "tiiuae/falcon-7b-instruct--modeling_falcon.FalconModel",
+          "AutoModelForCausalLM": "tiiuae/falcon-7b-instruct--modeling_falcon.FalconForCausalLM",
+          "AutoModelForQuestionAnswering": "tiiuae/falcon-7b-instruct--modeling_falcon.FalconForQuestionAnswering",
+          "AutoModelForSequenceClassification": "tiiuae/falcon-7b-instruct--modeling_falcon.FalconForSequenceClassification",
+          "AutoModelForTokenClassification": "tiiuae/falcon-7b-instruct--modeling_falcon.FalconForTokenClassification"
+        },
+        "bias": false,
+        "bos_token_id": 11,
+        "eos_token_id": 11,
+        "hidden_dropout": 0.0,
+        "hidden_size": 8,
+        "initializer_range": 0.02,
+        "layer_norm_epsilon": 1e-05,
+        "model_type": "falcon",
+        "multi_query": true,
+        "new_decoder_architecture": false,
+        "num_attention_heads": 2,
+        "num_hidden_layers": 2,
+        "num_kv_heads": 71,
+        "parallel_attn": true,
+        "torch_dtype": "float16",
+        "transformers_version": "4.38.1",
+        "use_cache": true,
+        "vocab_size": 65024
+      }
+    },
+    {
+      "model": "Rocketknight1/tiny-random-falcon-7b",
+      "commit": "d2373e782e96426cad7a96f97071122c7759889b",
+      "weights_listed": [
+        "pytorch_model.bin"
+      ],
+      "url": "https://huggingface.co/Rocketknight1/tiny-random-falcon-7b/resolve/d2373e782e96426cad7a96f97071122c7759889b/config.json",
+      "sha256": "6f66a628f84cfb2d6224e490e604dd7c775d80ee47f1bf396ab8af00bdc4a934",
+      "config": {
+        "_name_or_path": "falcon_convert/repos/falcon-7b",
+        "alibi": false,
+        "apply_residual_connection_post_layernorm": false,
+        "architectures": [
+          "FalconForCausalLM"
+        ],
+        "attention_dropout": 0.0,
+        "bias": false,
+        "bos_token_id": 11,
+        "eos_token_id": 11,
+        "hidden_dropout": 0.0,
+        "hidden_size": 1136,
+        "initializer_range": 0.02,
+        "layer_norm_epsilon": 1e-05,
+        "model_type": "falcon",
+        "multi_query": true,
+        "new_decoder_architecture": false,
+        "num_attention_heads": 71,
+        "num_hidden_layers": 2,
+        "num_kv_heads": 71,
+        "parallel_attn": true,
+        "torch_dtype": "bfloat16",
+        "transformers_version": "4.31.0.dev0",
+        "use_cache": true,
+        "vocab_size": 65024
+      }
+    },
+    {
+      "model": "optimum-intel-internal-testing/tiny-random-falcon-40b",
+      "commit": "77958ea0d3ea684a0894bdd50f1acb0ada7a65a8",
+      "weights_listed": [
+        "model.safetensors"
+      ],
+      "url": "https://huggingface.co/optimum-intel-internal-testing/tiny-random-falcon-40b/resolve/77958ea0d3ea684a0894bdd50f1acb0ada7a65a8/config.json",
+      "sha256": "fd748f9aa628a67b171674665eaba8e83212bdf955562105bfd8050d5c499147",
+      "config": {
+        "_name_or_path": "/public-model/tiny-random-falcon-40b",
+        "alibi": false,
+        "apply_residual_connection_post_layernorm": false,
+        "architectures": [
+          "FalconForCausalLM"
+        ],
+        "attention_dropout": 0.0,
+        "bias": false,
+        "bos_token_id": 11,
+        "eos_token_id": 11,
+        "hidden_dropout": 0.0,
+        "hidden_size": 128,
+        "initializer_range": 0.02,
+        "layer_norm_epsilon": 1e-05,
+        "max_position_embeddings": 2048,
+        "model_type": "falcon",
+        "multi_query": true,
+        "new_decoder_architecture": true,
+        "num_attention_heads": 16,
+        "num_hidden_layers": 2,
+        "num_kv_heads": 8,
+        "parallel_attn": true,
+        "rope_scaling": null,
+        "rope_theta": 10000.0,
+        "torch_dtype": "float32",
+        "transformers_version": "4.39.3",
+        "use_cache": true,
+        "vocab_size": 65024
+      }
+    }
+  ]
+}

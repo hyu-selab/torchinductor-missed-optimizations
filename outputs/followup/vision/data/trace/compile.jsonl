@@ -1,0 +1,2 @@
+{"label": "B", "first_s": 10.830399478087202, "unique_delta": 1, "kernels": 72, "config": {"max_autotune": "False", "triton.cudagraphs": "False", "fx_graph_cache": "False"}}
+{"label": "A", "first_s": 8.369783146772534, "unique_delta": 1, "kernels": 72, "config": {"max_autotune": "False", "triton.cudagraphs": "False", "fx_graph_cache": "False"}}

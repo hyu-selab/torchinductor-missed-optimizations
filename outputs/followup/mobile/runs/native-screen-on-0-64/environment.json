@@ -1,0 +1,19 @@
+{
+  "arms": [
+    "A",
+    "all",
+    "Aprime",
+    "one"
+  ],
+  "order": [
+    "all",
+    "A",
+    "Aprime",
+    "one"
+  ],
+  "cudagraphs": true,
+  "freezing": true,
+  "storage": 1122,
+  "seq": 64,
+  "seed": 0
+}

@@ -1,0 +1,53 @@
+--- a/src/transformers/models/mobilebert/modeling_mobilebert.py
++++ b/src/transformers/models/mobilebert/modeling_mobilebert.py
+@@ -186,38 +186,7 @@
+ 
+         self.is_causal = False
+ 
+-    def forward(
+-        self,
+-        query_tensor: torch.Tensor,
+-        key_tensor: torch.Tensor,
+-        value_tensor: torch.Tensor,
+-        attention_mask: torch.Tensor | None = None,
+-        **kwargs: Unpack[TransformersKwargs],
+-    ) -> tuple[torch.Tensor]:
+-        input_shape = query_tensor.shape[:-1]
+-        hidden_shape = (*input_shape, -1, self.attention_head_size)
+-
+-        # get all proj
+-        query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)
+-        key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)
+-        value_layer = self.value(value_tensor).view(*hidden_shape).transpose(1, 2)
+-
+-        attention_interface: Callable = ALL_ATTENTION_FUNCTIONS.get_interface(
+-            self.config._attn_implementation, eager_attention_forward
+-        )
+-
+-        attn_output, attn_weights = attention_interface(
+-            self,
+-            query_layer,
+-            key_layer,
+-            value_layer,
+-            attention_mask,
+-            dropout=0.0 if not self.training else self.dropout.p,
+-            scaling=self.scaling,
+-            **kwargs,
+-        )
+-        attn_output = attn_output.reshape(*input_shape, -1).contiguous()
+-        return attn_output, attn_weights
++    def forward(self,query_tensor,key_tensor,value_tensor,attention_mask=None,**kwargs):
+        input_shape=query_tensor.shape[:-1]
+        hs=(*input_shape,-1,self.attention_head_size)
+        qf=query_tensor.reshape(-1,query_tensor.shape[-1])
+        kf=key_tensor.reshape(-1,key_tensor.shape[-1])
+        query_layer=((qf @ self.query.weight.T)+self.query.bias).view(*hs).transpose(1,2)
+        key_layer=((kf @ self.key.weight.T)+self.key.bias).view(*hs).transpose(1,2)
+        value_layer=self.value(value_tensor).view(*hs).transpose(1,2)
+        interface=ALL_ATTENTION_FUNCTIONS.get_interface(self.config._attn_implementation,eager_attention_forward)
+        output,weights=interface(self,query_layer,key_layer,value_layer,attention_mask,
+                                 dropout=0.0 if not self.training else self.dropout.p,scaling=self.scaling,**kwargs)
+        return output.reshape(*input_shape,-1).contiguous(),weights
+ 
+ 
+ class MobileBertSelfOutput(nn.Module):

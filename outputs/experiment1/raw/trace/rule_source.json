@@ -1,0 +1,37 @@
+{
+  "torch": "2.15.0+cu132",
+  "git_commit": "d0f2af8b66b20da4baa50644c0cd3f887a2eae2e",
+  "compiled_cuda": "13.2",
+  "device": "_CudaDeviceProperties(name='NVIDIA RTX PRO 4500 Blackwell', major=12, minor=0, total_memory=32126MB, multi_processor_count=82, uuid=index-1, pci_bus_id=73, pci_device_id=0, pci_domain_id=0, L2_cache_size=64MB)",
+  "visible_devices": "1",
+  "source_file": "/artifact/work/venv/lib/python3.14/site-packages/torch/_inductor/fx_passes/post_grad.py",
+  "source_sha256": "47eaeffd6503e7e322327cf4eaec13cca25a39cb03bf16f1a49fa0ee77ee6590",
+  "source": {
+    "addmm": {
+      "line": 2242,
+      "code": "@register_graph_pattern(\n    CallFunction(\n        aten.add,\n        CallFunction(aten.mm, Arg(), Arg()),\n        KeywordArg(\"inp\"),\n    ),\n    # pyrefly: ignore [bad-argument-type]\n    pass_dict=pass_patterns[2],\n    extra_check=is_valid_addmm_fusion,\n)\n@register_graph_pattern(\n    CallFunction(\n        aten.add,\n        KeywordArg(\"inp\"),\n        CallFunction(aten.mm, Arg(), Arg()),\n    ),\n    # pyrefly: ignore [bad-argument-type]\n    pass_dict=pass_patterns[2],\n    extra_check=is_valid_addmm_fusion,\n)\ndef addmm(match, mat1, mat2, *, inp):\n    def repl(inp, mat1, mat2):\n        return aten.addmm(inp, mat1, mat2)\n\n    match.replace_by_example(repl, [inp, mat1, mat2])\n"
+    },
+    "is_valid_addmm_fusion": {
+      "line": 2212,
+      "code": "def is_valid_addmm_fusion(match):\n    if any(\n        node.target is aten.mm.default and node.meta.get(_PRESERVE_FLEX_GEMM_GEMM_OP)\n        for node in match.nodes\n    ):\n        return False\n\n    mat1, mat2 = match.args\n    inp = match.kwargs[\"inp\"]\n\n    if not (\n        isinstance(inp, torch.fx.Node) and isinstance(inp.meta[\"val\"], torch.Tensor)\n    ):\n        return False  # Input is a number\n\n    in_shape = inp.meta[\"val\"].shape\n    mm_shape = mat1.meta[\"val\"].shape[0], mat2.meta[\"val\"].shape[1]\n    matched = is_expandable_to(in_shape, mm_shape)\n    if not matched:\n        return False  # Shape mismatch\n\n    inp_dtype = inp.meta[\"val\"].dtype\n\n    # aten cublas integration assumes equal dtypes\n    if inp_dtype != mat1.meta[\"val\"].dtype or inp_dtype != mat2.meta[\"val\"].dtype:\n        return False\n\n    return not should_prefer_unfused_addmm(match)\n"
+    },
+    "should_prefer_unfused_addmm": {
+      "line": 2082,
+      "code": "def should_prefer_unfused_addmm(match):\n    inp = match.kwargs[\"inp\"]\n    if not is_gpu(inp.meta[\"val\"].device.type):\n        return False\n    if match.output_node().meta.get(_PRESERVE_FLEX_GEMM_GEMM_OP):\n        return False\n    mat1, mat2 = match.args\n    inp_val = inp.meta[\"val\"]\n    mat1_val = mat1.meta[\"val\"]\n    mat2_val = mat2.meta[\"val\"]\n    if inp_val.dtype != mat1_val.dtype or inp_val.dtype != mat2_val.dtype:\n        return False\n    if inp_val.device != mat1_val.device or inp_val.device != mat2_val.device:\n        return False\n    beta = match.kwargs.get(\"beta\", 1)\n    if inp_val.device.type != \"cuda\" and beta == 0:\n        mm_shape = mat1_val.shape[0], mat2_val.shape[1]\n        if not is_expandable_to(inp_val.shape, mm_shape):\n            return False\n\n    output = match.output_node()\n    if not _is_bias_like_addmm_input(inp, output):\n        return False\n    return all(is_pointwise_use(use) for use in output.users)\n"
+    },
+    "_is_bias_like_addmm_input": {
+      "line": 2056,
+      "code": "def _is_bias_like_addmm_input(inp: torch.fx.Node, output: torch.fx.Node) -> bool:\n    if inp.op in (\"placeholder\", \"get_attr\"):\n        return True\n\n    inp_val = inp.meta.get(\"val\")\n    output_val = output.meta.get(\"val\")\n    if not (isinstance(inp_val, torch.Tensor) and isinstance(output_val, torch.Tensor)):\n        return False\n\n    if len(inp_val.shape) != len(output_val.shape):\n        return True\n\n    same_shape = statically_known_true(sym_eq(inp_val.shape, output_val.shape))\n    if not same_shape:\n        for inp_dim, output_dim in zip(inp_val.shape, output_val.shape):\n            if statically_known_true(sym_eq(inp_dim, 1)) and not statically_known_true(\n                sym_eq(output_dim, 1)\n            ):\n                return True\n        return False\n\n    return inp_val.layout == torch.strided and any(\n        statically_known_true(sym_eq(stride, 0)) for stride in inp_val.stride()\n    )\n"
+    }
+  },
+  "settings": {
+    "max_autotune": false,
+    "max_autotune_gemm": false,
+    "max_autotune_pointwise": false,
+    "triton.cudagraphs": false,
+    "triton.autotune_pointwise": true,
+    "force_disable_caches": true,
+    "compile_threads": 1,
+    "trace.enabled": true
+  }
+}

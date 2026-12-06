@@ -1,0 +1,422 @@
+[
+  {
+    "rep": 201,
+    "pid": 4097209,
+    "timing_blocks": 294,
+    "four_way_rows": 312,
+    "distinct_inputs": 13,
+    "each_position_per_arm_per_mode": 3,
+    "new_fullgraphs": 6,
+    "bitwise_capture_matches": 6,
+    "shared_tensor_checks": [
+      {
+        "label": "A",
+        "total": 244,
+        "same_object": 244,
+        "same_address": 244,
+        "first_example": "features.0.0.weight",
+        "first_address": 139398366625792
+      },
+      {
+        "label": "S",
+        "total": 244,
+        "same_object": 244,
+        "same_address": 244,
+        "first_example": "features.0.0.weight",
+        "first_address": 139398366625792
+      },
+      {
+        "label": "B",
+        "total": 244,
+        "same_object": 244,
+        "same_address": 244,
+        "first_example": "features.0.0.weight",
+        "first_address": 139398366625792
+      },
+      {
+        "label": "P",
+        "total": 244,
+        "same_object": 244,
+        "same_address": 244,
+        "first_example": "features.0.0.weight",
+        "first_address": 139398366625792
+      },
+      {
+        "label": "A-off",
+        "total": 244,
+        "same_object": 244,
+        "same_address": 244,
+        "first_example": "features.0.0.weight",
+        "first_address": 139398366625792
+      },
+      {
+        "label": "B-off",
+        "total": 244,
+        "same_object": 244,
+        "same_address": 244,
+        "first_example": "features.0.0.weight",
+        "first_address": 139398366625792
+      }
+    ]
+  },
+  {
+    "rep": 202,
+    "pid": 4098005,
+    "timing_blocks": 294,
+    "four_way_rows": 312,
+    "distinct_inputs": 13,
+    "each_position_per_arm_per_mode": 3,
+    "new_fullgraphs": 6,
+    "bitwise_capture_matches": 6,
+    "shared_tensor_checks": [
+      {
+        "label": "A",
+        "total": 244,
+        "same_object": 244,
+        "same_address": 244,
+        "first_example": "features.0.0.weight",
+        "first_address": 128766544183296
+      },
+      {
+        "label": "S",
+        "total": 244,
+        "same_object": 244,
+        "same_address": 244,
+        "first_example": "features.0.0.weight",
+        "first_address": 128766544183296
+      },
+      {
+        "label": "B",
+        "total": 244,
+        "same_object": 244,
+        "same_address": 244,
+        "first_example": "features.0.0.weight",
+        "first_address": 128766544183296
+      },
+      {
+        "label": "P",
+        "total": 244,
+        "same_object": 244,
+        "same_address": 244,
+        "first_example": "features.0.0.weight",
+        "first_address": 128766544183296
+      },
+      {
+        "label": "A-off",
+        "total": 244,
+        "same_object": 244,
+        "same_address": 244,
+        "first_example": "features.0.0.weight",
+        "first_address": 128766544183296
+      },
+      {
+        "label": "B-off",
+        "total": 244,
+        "same_object": 244,
+        "same_address": 244,
+        "first_example": "features.0.0.weight",
+        "first_address": 128766544183296
+      }
+    ]
+  },
+  {
+    "rep": 203,
+    "pid": 4098241,
+    "timing_blocks": 294,
+    "four_way_rows": 312,
+    "distinct_inputs": 13,
+    "each_position_per_arm_per_mode": 3,
+    "new_fullgraphs": 6,
+    "bitwise_capture_matches": 6,
+    "shared_tensor_checks": [
+      {
+        "label": "A",
+        "total": 244,
+        "same_object": 244,
+        "same_address": 244,
+        "first_example": "features.0.0.weight",
+        "first_address": 123289823346688
+      },
+      {
+        "label": "S",
+        "total": 244,
+        "same_object": 244,
+        "same_address": 244,
+        "first_example": "features.0.0.weight",
+        "first_address": 123289823346688
+      },
+      {
+        "label": "B",
+        "total": 244,
+        "same_object": 244,
+        "same_address": 244,
+        "first_example": "features.0.0.weight",
+        "first_address": 123289823346688
+      },
+      {
+        "label": "P",
+        "total": 244,
+        "same_object": 244,
+        "same_address": 244,
+        "first_example": "features.0.0.weight",
+        "first_address": 123289823346688
+      },
+      {
+        "label": "A-off",
+        "total": 244,
+        "same_object": 244,
+        "same_address": 244,
+        "first_example": "features.0.0.weight",
+        "first_address": 123289823346688
+      },
+      {
+        "label": "B-off",
+        "total": 244,
+        "same_object": 244,
+        "same_address": 244,
+        "first_example": "features.0.0.weight",
+        "first_address": 123289823346688
+      }
+    ]
+  },
+  {
+    "rep": 204,
+    "pid": 4098498,
+    "timing_blocks": 294,
+    "four_way_rows": 312,
+    "distinct_inputs": 13,
+    "each_position_per_arm_per_mode": 3,
+    "new_fullgraphs": 6,
+    "bitwise_capture_matches": 6,
+    "shared_tensor_checks": [
+      {
+        "label": "A",
+        "total": 244,
+        "same_object": 244,
+        "same_address": 244,
+        "first_example": "features.0.0.weight",
+        "first_address": 134309803458560
+      },
+      {
+        "label": "S",
+        "total": 244,
+        "same_object": 244,
+        "same_address": 244,
+        "first_example": "features.0.0.weight",
+        "first_address": 134309803458560
+      },
+      {
+        "label": "B",
+        "total": 244,
+        "same_object": 244,
+        "same_address": 244,
+        "first_example": "features.0.0.weight",
+        "first_address": 134309803458560
+      },
+      {
+        "label": "P",
+        "total": 244,
+        "same_object": 244,
+        "same_address": 244,
+        "first_example": "features.0.0.weight",
+        "first_address": 134309803458560
+      },
+      {
+        "label": "A-off",
+        "total": 244,
+        "same_object": 244,
+        "same_address": 244,
+        "first_example": "features.0.0.weight",
+        "first_address": 134309803458560
+      },
+      {
+        "label": "B-off",
+        "total": 244,
+        "same_object": 244,
+        "same_address": 244,
+        "first_example": "features.0.0.weight",
+        "first_address": 134309803458560
+      }
+    ]
+  },
+  {
+    "rep": 205,
+    "pid": 4098698,
+    "timing_blocks": 294,
+    "four_way_rows": 312,
+    "distinct_inputs": 13,
+    "each_position_per_arm_per_mode": 3,
+    "new_fullgraphs": 6,
+    "bitwise_capture_matches": 6,
+    "shared_tensor_checks": [
+      {
+        "label": "A",
+        "total": 244,
+        "same_object": 244,
+        "same_address": 244,
+        "first_example": "features.0.0.weight",
+        "first_address": 125697085407232
+      },
+      {
+        "label": "S",
+        "total": 244,
+        "same_object": 244,
+        "same_address": 244,
+        "first_example": "features.0.0.weight",
+        "first_address": 125697085407232
+      },
+      {
+        "label": "B",
+        "total": 244,
+        "same_object": 244,
+        "same_address": 244,
+        "first_example": "features.0.0.weight",
+        "first_address": 125697085407232
+      },
+      {
+        "label": "P",
+        "total": 244,
+        "same_object": 244,
+        "same_address": 244,
+        "first_example": "features.0.0.weight",
+        "first_address": 125697085407232
+      },
+      {
+        "label": "A-off",
+        "total": 244,
+        "same_object": 244,
+        "same_address": 244,
+        "first_example": "features.0.0.weight",
+        "first_address": 125697085407232
+      },
+      {
+        "label": "B-off",
+        "total": 244,
+        "same_object": 244,
+        "same_address": 244,
+        "first_example": "features.0.0.weight",
+        "first_address": 125697085407232
+      }
+    ]
+  },
+  {
+    "rep": 206,
+    "pid": 4098952,
+    "timing_blocks": 294,
+    "four_way_rows": 312,
+    "distinct_inputs": 13,
+    "each_position_per_arm_per_mode": 3,
+    "new_fullgraphs": 6,
+    "bitwise_capture_matches": 6,
+    "shared_tensor_checks": [
+      {
+        "label": "A",
+        "total": 244,
+        "same_object": 244,
+        "same_address": 244,
+        "first_example": "features.0.0.weight",
+        "first_address": 126286200569856
+      },
+      {
+        "label": "S",
+        "total": 244,
+        "same_object": 244,
+        "same_address": 244,
+        "first_example": "features.0.0.weight",
+        "first_address": 126286200569856
+      },
+      {
+        "label": "B",
+        "total": 244,
+        "same_object": 244,
+        "same_address": 244,
+        "first_example": "features.0.0.weight",
+        "first_address": 126286200569856
+      },
+      {
+        "label": "P",
+        "total": 244,
+        "same_object": 244,
+        "same_address": 244,
+        "first_example": "features.0.0.weight",
+        "first_address": 126286200569856
+      },
+      {
+        "label": "A-off",
+        "total": 244,
+        "same_object": 244,
+        "same_address": 244,
+        "first_example": "features.0.0.weight",
+        "first_address": 126286200569856
+      },
+      {
+        "label": "B-off",
+        "total": 244,
+        "same_object": 244,
+        "same_address": 244,
+        "first_example": "features.0.0.weight",
+        "first_address": 126286200569856
+      }
+    ]
+  },
+  {
+    "rep": 207,
+    "pid": 4099120,
+    "timing_blocks": 294,
+    "four_way_rows": 312,
+    "distinct_inputs": 13,
+    "each_position_per_arm_per_mode": 3,
+    "new_fullgraphs": 6,
+    "bitwise_capture_matches": 6,
+    "shared_tensor_checks": [
+      {
+        "label": "A",
+        "total": 244,
+        "same_object": 244,
+        "same_address": 244,
+        "first_example": "features.0.0.weight",
+        "first_address": 123544434376704
+      },
+      {
+        "label": "S",
+        "total": 244,
+        "same_object": 244,
+        "same_address": 244,
+        "first_example": "features.0.0.weight",
+        "first_address": 123544434376704
+      },
+      {
+        "label": "B",
+        "total": 244,
+        "same_object": 244,
+        "same_address": 244,
+        "first_example": "features.0.0.weight",
+        "first_address": 123544434376704
+      },
+      {
+        "label": "P",
+        "total": 244,
+        "same_object": 244,
+        "same_address": 244,
+        "first_example": "features.0.0.weight",
+        "first_address": 123544434376704
+      },
+      {
+        "label": "A-off",
+        "total": 244,
+        "same_object": 244,
+        "same_address": 244,
+        "first_example": "features.0.0.weight",
+        "first_address": 123544434376704
+      },
+      {
+        "label": "B-off",
+        "total": 244,
+        "same_object": 244,
+        "same_address": 244,
+        "first_example": "features.0.0.weight",
+        "first_address": 123544434376704
+      }
+    ]
+  }
+]

@@ -1,0 +1,2 @@
+index, name, uuid, driver_version, pci.bus_id, memory.total [MiB], clocks.max.sm [MHz], clocks.max.memory [MHz], power.limit [W]
+3, NVIDIA RTX PRO 4500 Blackwell, GPU-index-3, 595.99.02, 00000000:4F:00.0, 32623 MiB, 3090 MHz, 14001 MHz, 200.00 W

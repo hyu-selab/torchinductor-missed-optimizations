@@ -1,0 +1,19 @@
+[
+  {
+    "node": "add_1",
+    "target": "aten.add.Tensor",
+    "users": [
+      "aten.gt.Scalar",
+      "aten.where.self"
+    ],
+    "shape": [
+      2,
+      58,
+      28,
+      28
+    ],
+    "type_before": "ComputedBuffer",
+    "stock": false,
+    "off": true
+  }
+]

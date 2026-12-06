@@ -1,0 +1,15 @@
+--- a/src/transformers/models/mobilebert/modeling_mobilebert.py
++++ b/src/transformers/models/mobilebert/modeling_mobilebert.py
+@@ -198,8 +198,10 @@
+         hidden_shape = (*input_shape, -1, self.attention_head_size)
+ 
+         # get all proj
+-        query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)
+-        key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)
++        query_flat = query_tensor.reshape(-1, query_tensor.shape[-1])
++        key_flat = key_tensor.reshape(-1, key_tensor.shape[-1])
++        query_layer = ((query_flat @ self.query.weight.T) + self.query.bias).view(*hidden_shape).transpose(1, 2)
++        key_layer = ((key_flat @ self.key.weight.T) + self.key.bias).view(*hidden_shape).transpose(1, 2)
+         value_layer = self.value(value_tensor).view(*hidden_shape).transpose(1, 2)
+ 
+         attention_interface: Callable = ALL_ATTENTION_FUNCTIONS.get_interface(

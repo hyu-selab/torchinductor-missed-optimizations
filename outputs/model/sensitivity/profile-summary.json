@@ -1,0 +1,32 @@
+{
+  "profile-ordinary-B": {
+    "device_events": 1074,
+    "kernel_count": 1026,
+    "sum_kernel_us": 2924.6219999999976
+  },
+  "profile-replay-B": {
+    "device_events": 1074,
+    "kernel_count": 1026,
+    "sum_kernel_us": 2827.853999999985
+  },
+  "profile-replay-C": {
+    "device_events": 1076,
+    "kernel_count": 1027,
+    "sum_kernel_us": 2831.3840000000014
+  },
+  "profile-ordinary-C": {
+    "device_events": 1076,
+    "kernel_count": 1027,
+    "sum_kernel_us": 2922.376000000023
+  },
+  "profile-replay-A": {
+    "device_events": 1076,
+    "kernel_count": 1027,
+    "sum_kernel_us": 2834.887999999989
+  },
+  "profile-ordinary-A": {
+    "device_events": 1076,
+    "kernel_count": 1027,
+    "sum_kernel_us": 2919.2620000000243
+  }
+}

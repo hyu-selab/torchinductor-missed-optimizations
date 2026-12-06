@@ -1,0 +1,2 @@
+{"idx": 0, "shape": [2, 17, 30522], "dtype": "torch.float32", "total": 1037748, "bit_different": 0, "bit_difference_rate": 0.0, "bit_equal": true, "max_abs_finite_pairs": 0.0, "max_rel_finite_pairs": 0.0, "nonfinite_a": 0, "nonfinite_b": 0, "nonfinite_class_mismatch": 0, "close": true}
+{"idx": 1, "shape": [2, 2], "dtype": "torch.float32", "total": 4, "bit_different": 0, "bit_difference_rate": 0.0, "bit_equal": true, "max_abs_finite_pairs": 0.0, "max_rel_finite_pairs": 0.0, "nonfinite_a": 0, "nonfinite_b": 0, "nonfinite_class_mismatch": 0, "close": true}

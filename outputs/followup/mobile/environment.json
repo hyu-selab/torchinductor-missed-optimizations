@@ -1,0 +1,68 @@
+{
+  "torch": "2.15.0+cu132",
+  "torch_commit": "d0f2af8b66b20da4baa50644c0cd3f887a2eae2e",
+  "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+  "transformers": "5.25.0",
+  "model_class": "MobileBertForPreTraining",
+  "parameter_count": 36597564,
+  "attention_implementation": "sdpa",
+  "autocast_cuda": false,
+  "cuda_version": "13.2",
+  "allow_tf32_matmul": false,
+  "allow_tf32_cudnn": false,
+  "triton_cudagraphs": false,
+  "max_autotune": false,
+  "max_autotune_gemm": false,
+  "freezing": true,
+  "epilogue_fusion": true,
+  "pattern_matcher": true,
+  "fullgraph": true,
+  "dynamic": false,
+  "inference_mode": true,
+  "batch_size": 2,
+  "seq_length_timed": 64,
+  "correctness_seq": [
+    64,
+    17
+  ],
+  "fx_graph_cache_final": false,
+  "functorch_enable_autograd_cache_final": false,
+  "manual_cuda_graph": true,
+  "local_gpu_index": 0,
+  "notes": "one process active on the study GPU; other agents use other devices on the same host",
+  "cpu_thread_count": 1,
+  "dtype": "FP32",
+  "accuracy_atol": 0.0005,
+  "accuracy_rtol": 0.0001,
+  "heads": [
+    "all-position vocabulary logits",
+    "next-sentence logits"
+  ],
+  "authors_input_sentences": [
+    "the temperature in the city was lower than expected today .",
+    "which book did the student read in the library ?"
+  ],
+  "gpu": [
+    "0, NVIDIA RTX PRO 4500 Blackwell, GPU-index-0, 595.99.02, 00000000:46:00.0, 32623 MiB, 3090 MHz, 14001 MHz, 200.00 W"
+  ],
+  "cpu": [
+    "Architecture:                            x86_64",
+    "CPU op-mode(s):                          32-bit, 64-bit",
+    "Address sizes:                           52 bits physical, 57 bits virtual",
+    "Byte Order:                              Little Endian",
+    "CPU(s):                                  64",
+    "On-line CPU(s) list:                     0-63",
+    "Vendor ID:                               AuthenticAMD",
+    "Model name:                              AMD EPYC 9354 32-Core Processor",
+    "CPU family:                              25",
+    "Model:                                   17",
+    "Thread(s) per core:                      1",
+    "Core(s) per socket:                      32",
+    "Socket(s):                               2",
+    "Stepping:                                1",
+    "Frequency boost:                         enabled",
+    "CPU(s) scaling MHz:                      48%",
+    "CPU max MHz:                             3800.2410",
+    "CPU min MHz:                             1500.0000"
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "shape_B_T_K_N": [
+    2,
+    197,
+    192,
+    576
+  ],
+  "program": "B",
+  "target_off": true,
+  "generated_kernel_count": 1,
+  "compiler_counters": {
+    "stats/calls_captured": 5,
+    "stats/unique_graphs": 1,
+    "aot_autograd/total": 1,
+    "aot_autograd/ok": 1,
+    "inductor/pattern_matcher_count": 2,
+    "inductor/pattern_matcher_nodes": 2,
+    "inductor/extern_calls": 1,
+    "inductor/async_compile_cache_miss": 1,
+    "inductor/benchmarking.InductorBenchmarker.benchmark": 2,
+    "inductor/benchmarking.InductorBenchmarker.benchmark_gpu": 2,
+    "aten_mm_info/aten.mm_394_576_192": 1
+  },
+  "events": {
+    "registration": 2,
+    "entry_apply": 2,
+    "structural_match": 2,
+    "guard": 1,
+    "post_grad_pass_2": 1
+  },
+  "other_entry_names": [
+    "pointless_view",
+    "pointless_view"
+  ],
+  "profile": {
+    "output_shape": [
+      2,
+      197,
+      576
+    ],
+    "output_dtype": "torch.float32",
+    "kernel_count": 2,
+    "kernel_total_us": 23.264,
+    "kernels": [
+      {
+        "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_64x64_8x5_tn_align1>(cutlass_80_simt_sgemm_64x64_8x5_tn_align1::Params)",
+        "duration_us": 22.016,
+        "ts": 5323440901177.764,
+        "args": {
+          "External id": 2054,
+          "queued": 0,
+          "device": 0,
+          "context": 1,
+          "stream": 7,
+          "correlation": 34709,
+          "registers per thread": 78,
+          "shared memory": 20480,
+          "blocks per SM": 1.3658536672592163,
+          "warps per SM": 5.463414669036865,
+          "grid": [
+            56,
+            2,
+            1
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 11,
+          "occupancy": {
+            "activeBlocksPerMultiprocessor": 4,
+            "limitingFactors": "SMEM",
+            "blockLimitRegs": 6,
+            "blockLimitSharedMem": 4,
+            "blockLimitWarps": 12,
+            "blockLimitBlocks": 24,
+            "blockLimitBarriers": 2147483647,
+            "allocatedRegistersPerBlock": 10240,
+            "allocatedSharedMemPerBlock": 21504
+          },
+          "graph id": 0,
+          "graph node id": 0,
+          "priority": 0,
+          "channel": 0,
+          "channel_type": 1
+        }
+      },
+      {
+        "name": "triton_poi_fused_add_0",
+        "duration_us": 1.248,
+        "ts": 5323440901231.396,
+        "args": {
+          "External id": 2055,
+          "queued": 0,
+          "device": 0,
+          "context": 1,
+          "stream": 7,
+          "correlation": 34715,
+          "registers per thread": 26,
+          "shared memory": 0,
+          "blocks per SM": 2.7073171138763428,
+          "warps per SM": 10.829268455505371,
+          "grid": [
+            222,
+            1,
+            1
+          ],
+          "block": [
+            128,
+            1,
+            1
+          ],
+          "est. achieved occupancy %": 23,
+          "occupancy": {
+            "activeBlocksPerMultiprocessor": 12,
+            "limitingFactors": "WARPS",
+            "blockLimitRegs": 16,
+            "blockLimitSharedMem": 100,
+            "blockLimitWarps": 12,
+            "blockLimitBlocks": 24,
+            "blockLimitBarriers": 2147483647,
+            "allocatedRegistersPerBlock": 4096,
+            "allocatedSharedMemPerBlock": 1024
+          },
+          "graph id": 0,
+          "graph node id": 0,
+          "priority": 0,
+          "channel": 0,
+          "channel_type": 1
+        }
+      }
+    ],
+    "trace_categories": {
+      "": 60,
+      "cpu_op": 7,
+      "overhead": 1,
+      "cuda_runtime": 3,
+      "ac2g": 7,
+      "kernel": 2,
+      "cuda_driver": 2,
+      "Trace": 1
+    }
+  }
+}

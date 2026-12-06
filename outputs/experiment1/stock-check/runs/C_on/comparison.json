@@ -1,0 +1,33 @@
+{
+  "arm": "C_on",
+  "kernel_names_order_identical": true,
+  "wrapper_calls_identical": true,
+  "stock_kernels": [
+    "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x64_8x5_tn_align1>(cutlass_80_simt_sgemm_128x64_8x5_tn_align1::Params)"
+  ],
+  "reference_kernels": [
+    "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x64_8x5_tn_align1>(cutlass_80_simt_sgemm_128x64_8x5_tn_align1::Params)"
+  ],
+  "stock_calls": [
+    "extern_kernels.addmm(arg2_1, reinterpret_tensor(arg0_1, (394, 192), (192, 1), 0), reinterpret_tensor(arg1_1, (192, 576), (1, 192), 0), alpha=1, beta=1, out=buf0)"
+  ],
+  "reference_calls": [
+    "extern_kernels.addmm(arg2_1, reinterpret_tensor(arg0_1, (394, 192), (192, 1), 0), reinterpret_tensor(arg1_1, (192, 576), (1, 192), 0), alpha=1, beta=1, out=buf0)"
+  ],
+  "shape": [
+    2,
+    197,
+    192,
+    576
+  ],
+  "reference": "raw/appendix/trace/2_197_192_576/C-on",
+  "gpu_uuid": "index-1",
+  "config": {
+    "force_disable_caches": false,
+    "fx_graph_cache": false,
+    "fx_graph_remote_cache": false,
+    "autograd_cache": false,
+    "remote_autograd_cache": false,
+    "trace_enabled": false
+  }
+}

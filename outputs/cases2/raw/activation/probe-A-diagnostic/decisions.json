@@ -1,0 +1,52 @@
+[
+  {
+    "node": "mul",
+    "op": "aten.mul.Tensor",
+    "users": {
+      "mul_1": "aten.mul.Tensor"
+    },
+    "origin": "rsqrt",
+    "origin_op": "aten.rsqrt.default",
+    "predicate": "should_realize_on_reuse",
+    "users_count": 1568,
+    "stock": false,
+    "reads": 1,
+    "opcount": 4,
+    "graph_reuse": false,
+    "override": false
+  },
+  {
+    "node": "add_1",
+    "op": "aten.add.Tensor",
+    "users": {
+      "gt": "aten.gt.Scalar",
+      "where": "aten.where.self"
+    },
+    "origin": null,
+    "origin_op": "None",
+    "predicate": "should_realize_on_reuse",
+    "users_count": 2,
+    "stock": true,
+    "reads": 5,
+    "opcount": 12,
+    "graph_reuse": true,
+    "override": true
+  },
+  {
+    "node": "add_1",
+    "op": "aten.add.Tensor",
+    "users": {
+      "gt": "aten.gt.Scalar",
+      "where": "aten.where.self"
+    },
+    "origin": null,
+    "origin_op": "None",
+    "predicate": "should_realize_on_reuse",
+    "users_count": 2,
+    "stock": true,
+    "reads": 5,
+    "opcount": 12,
+    "graph_reuse": true,
+    "override": true
+  }
+]

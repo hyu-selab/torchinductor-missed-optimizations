@@ -1,0 +1,17 @@
+{
+  "source_path": "work/model/deps/transformers/models/mobilebert/modeling_mobilebert.py",
+  "source_sha256": "64b0b897031d6ee0439c0af49fc643c6f791b327bdff65a2597e332fc2761928",
+  "source_url": "https://github.com/huggingface/transformers/blob/100a003cfc8854ef2d743c259304ae05d4b97b1e/src/transformers/models/mobilebert/modeling_mobilebert.py#L171-L220",
+  "source_target_lines": [
+    189,
+    220
+  ],
+  "checkpoint_url": "https://huggingface.co/google/mobilebert-uncased/tree/1f90a6c24c7879273a291d34a849033eba2dbc0f",
+  "checkpoint_sha256": "e3468adf28d7c30a6105f8704d199510c7c238484f2fe0fa9b6242b5b0e6a53c",
+  "vocab_sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+  "freeze_src": "work/venv/lib/python3.14/site-packages/torch/_inductor/fx_passes/freezing_patterns.py",
+  "freeze_src_sha256": "20757e52df9229cd7b1752ab41df1227de262861fc00a1ebc805f8a7866a4ef8",
+  "freeze_url": "https://github.com/pytorch/pytorch/blob/d0f2af8b66b20da4baa50644c0cd3f887a2eae2e/torch/_inductor/fx_passes/freezing_patterns.py#L248-L269",
+  "actual_patch": "exact bound function renamed forward and shown as class body",
+  "minimal_patch": "equivalent source-level change preserving original names and formatting for readability"
+}

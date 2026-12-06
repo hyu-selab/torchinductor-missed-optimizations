@@ -1,0 +1,67 @@
+{
+  "output_shape": [
+    2,
+    32,
+    6144
+  ],
+  "output_dtype": "torch.float32",
+  "kernel_count": 1,
+  "kernel_total_us": 127.936,
+  "kernels": [
+    {
+      "name": "void cutlass::Kernel2<cutlass_80_simt_sgemm_128x128_8x4_tn_align1>(cutlass_80_simt_sgemm_128x128_8x4_tn_align1::Params)",
+      "duration_us": 127.936,
+      "ts": 5323825211660.224,
+      "args": {
+        "External id": 1542,
+        "queued": 0,
+        "device": 0,
+        "context": 1,
+        "stream": 7,
+        "correlation": 11114,
+        "registers per thread": 200,
+        "shared memory": 32768,
+        "blocks per SM": 1.7560975551605225,
+        "warps per SM": 7.02439022064209,
+        "grid": [
+          8,
+          6,
+          3
+        ],
+        "block": [
+          128,
+          1,
+          1
+        ],
+        "est. achieved occupancy %": 15,
+        "occupancy": {
+          "activeBlocksPerMultiprocessor": 2,
+          "limitingFactors": "REGS",
+          "blockLimitRegs": 2,
+          "blockLimitSharedMem": 3,
+          "blockLimitWarps": 12,
+          "blockLimitBlocks": 24,
+          "blockLimitBarriers": 2147483647,
+          "allocatedRegistersPerBlock": 25600,
+          "allocatedSharedMemPerBlock": 33792
+        },
+        "graph id": 0,
+        "graph node id": 0,
+        "priority": 0,
+        "channel": 0,
+        "channel_type": 1
+      }
+    }
+  ],
+  "trace_categories": {
+    "": 60,
+    "cpu_op": 6,
+    "overhead": 1,
+    "cuda_runtime": 4,
+    "ac2g": 7,
+    "gpu_memset": 1,
+    "kernel": 1,
+    "cuda_driver": 1,
+    "Trace": 1
+  }
+}
