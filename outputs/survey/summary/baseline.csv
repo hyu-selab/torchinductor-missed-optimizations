@@ -1,0 +1,51 @@
+﻿id,lib,name,kind,freeze,input,parameters,graphs,first_s,kernels,baseline_outside,baseline_nonfinite,eager_P,eager_Q,raw_Q,Q,P,V,occurrences,cases,file
+tv00,tv,mobilenet_v3_large,CNN,False,"[1, 3, 224, 224]",5483032,1,9.435108341043815,74,0,0,16,0,0,0,16,0,16,1,raw/tv00/status.json
+timm00,timm,deit_tiny_patch16_224.fb_in1k,ViT/hybrid,False,"[1, 3, 224, 224]",5717416,1,5.764510791981593,39,0,0,0,0,0,0,0,0,0,0,raw/timm00/status.json
+hf00,hf,google/mobilebert-uncased,encoder,True,"[2, 32]",36597564,1,20.91821168200113,293,0,0,0,24,24,24,0,1,25,2,raw/hf00/status.json
+tv01,tv,resnet18,CNN,False,"[1, 3, 224, 224]",11689512,1,4.876645973883569,35,0,0,0,0,0,0,0,0,0,0,raw/tv01/status.json
+timm01,timm,mobilevit_xxs.cvnets_in1k,ViT/hybrid,False,"[1, 3, 256, 256]",1272024,1,16.888746364042163,79,0,0,0,0,0,0,0,0,0,0,raw/timm01/status.json
+hf01,hf,tiiuae/falcon-rw-1b,decoder,True,"[2, 32]",1311625216,1,12.058081283932552,149,149674,0,0,0,0,0,0,96,96,1,raw/hf01/status.json
+tv02,tv,shufflenet_v2_x1_0,CNN,False,"[1, 3, 224, 224]",2278604,1,10.466532577993348,71,0,0,0,0,0,0,0,0,0,0,raw/tv02/status.json
+timm02,timm,lcnet_050.ra2_in1k,CNN,False,"[1, 3, 224, 224]",1880856,1,5.567510774126276,34,0,0,5,0,0,0,5,0,5,1,raw/timm02/status.json
+hf02,hf,google-t5/t5-small,encoder-decoder,True,"[2, 32]",60506624,1,8.418512375093997,48,0,0,0,0,0,0,0,30,30,1,raw/hf02/status.json
+tv03,tv,efficientnet_b0,CNN,False,"[1, 3, 224, 224]",5288548,1,11.0821768110618,104,0,0,32,0,0,0,32,0,32,1,raw/tv03/status.json
+timm03,timm,vit_tiny_patch16_224.augreg_in21k_ft_in1k,ViT/hybrid,False,"[1, 3, 224, 224]",5717416,1,4.890296158846468,39,0,0,0,0,0,0,0,0,0,0,raw/timm03/status.json
+hf03,hf,YituTech/conv-bert-small,encoder,True,"[2, 32]",13143768,1,13.525296041043475,158,0,0,0,0,0,0,0,12,12,1,raw/hf03/status.json
+tv04,tv,regnet_y_400mf,CNN,False,"[1, 3, 224, 224]",4344144,1,8.129400209989399,118,0,0,32,0,0,0,32,0,32,1,raw/tv04/status.json
+timm04,timm,tiny_vit_5m_224.in1k,ViT/hybrid,False,"[1, 3, 224, 224]",5392764,1,16.850293413037434,116,0,0,0,0,0,0,0,0,0,0,raw/timm04/status.json
+hf04,hf,prajjwal1/bert-tiny,encoder,True,"[2, 32]",4385920,1,3.70970130385831,9,0,0,0,0,0,0,0,0,0,0,retry/hf04/status.json
+tv05,tv,squeezenet1_1,CNN,False,"[1, 3, 224, 224]",1235496,1,4.239792026812211,31,0,0,0,0,0,0,0,0,0,0,raw/tv05/status.json
+timm05,timm,convnext_atto.d2_in1k,CNN,False,"[1, 3, 224, 224]",3695520,1,7.167403622996062,46,0,0,0,0,0,0,0,0,0,0,raw/timm05/status.json
+hf05,hf,google/electra-small-discriminator,encoder,True,"[2, 32]",13483008,1,7.10553683899343,49,0,0,0,0,0,0,0,0,0,0,raw/hf05/status.json
+tv06,tv,mobilenet_v3_small,CNN,False,"[1, 3, 224, 224]",2542856,1,8.295067485887557,66,0,0,18,0,0,0,18,0,18,1,raw/tv06/status.json
+timm06,timm,efficientformerv2_s0.snap_dist_in1k,ViT/hybrid,False,"[1, 3, 224, 224]",3600256,1,12.72249953309074,100,0,0,0,1,0,0,0,0,0,0,raw/timm06/status.json
+hf06,hf,albert/albert-base-v2,encoder,True,"[2, 32]",11683584,1,8.297728888923302,49,0,0,0,0,0,0,0,0,0,0,raw/hf06/status.json
+tv07,tv,alexnet,CNN,False,"[1, 3, 224, 224]",61100840,1,3.4505996841471642,15,83,0,0,0,0,0,0,0,0,0,raw/tv07/status.json
+timm07,timm,edgenext_xx_small.in1k,CNN,False,"[1, 3, 256, 256]",1327216,1,13.656674531986937,77,0,0,0,0,0,0,0,3,3,1,raw/timm07/status.json
+hf07,hf,distilbert/distilgpt2,decoder,True,"[2, 32]",81912576,1,4.58252645120956,23,0,0,0,0,0,0,0,0,0,0,raw/hf07/status.json
+tv08,tv,densenet121,CNN,False,"[1, 3, 224, 224]",7978856,1,23.670279854908586,341,0,0,0,0,0,0,0,0,0,0,retry/tv08/status.json
+timm08,timm,ghostnet_100.in1k,CNN,False,"[1, 3, 224, 224]",5182508,1,13.001913857180625,100,0,0,15,0,0,0,15,0,15,1,raw/timm08/status.json
+hf08,hf,facebook/bart-base,encoder-decoder,True,"[2, 32]",139420416,1,8.078064665896818,44,0,0,0,0,0,0,0,0,0,0,raw/hf08/status.json
+tv09,tv,resnext50_32x4d,CNN,False,"[1, 3, 224, 224]",25028904,1,6.475787933217362,67,0,0,0,0,0,0,0,0,0,0,raw/tv09/status.json
+timm09,timm,repghostnet_050.in1k,CNN,False,"[1, 3, 224, 224]",2313968,1,13.50513505586423,100,0,0,15,0,0,0,15,0,15,1,raw/timm09/status.json
+hf09,hf,Helsinki-NLP/opus-mt-en-de,encoder-decoder,True,"[2, 32]",74410496,1,8.023032722994685,44,0,0,0,0,0,0,0,0,0,0,raw/hf09/status.json
+tv10,tv,resnet34,CNN,False,"[1, 3, 224, 224]",21797672,1,4.517862286185846,67,0,0,0,0,0,0,0,0,0,0,raw/tv10/status.json
+timm10,timm,semnasnet_075.rmsp_in1k,CNN,False,"[1, 3, 224, 224]",2912278,1,8.762788776075467,77,0,0,16,0,0,0,16,0,16,1,raw/timm10/status.json
+hf10,hf,HuggingFaceTB/SmolLM2-135M,decoder,True,"[2, 32]",134515008,1,18.241134793963283,185,0,0,0,0,0,0,0,60,60,1,raw/hf10/status.json
+tv11,tv,mobilenet_v2,CNN,False,"[1, 3, 224, 224]",3504872,1,7.244496025145054,53,0,0,0,0,0,0,0,0,0,0,raw/tv11/status.json
+timm11,timm,cait_xxs24_224.fb_dist_in1k,ViT/hybrid,False,"[1, 3, 224, 224]",11956264,1,15.507372822845355,252,0,0,0,2,0,0,0,48,48,1,raw/timm11/status.json
+hf11,hf,EleutherAI/pythia-70m,decoder,True,"[2, 32]",70426624,1,5.480445263907313,41,0,0,0,0,0,0,0,0,0,0,raw/hf11/status.json
+tv12,tv,efficientnet_b1,CNN,False,"[1, 3, 240, 240]",7794184,1,13.138701050076634,148,0,0,46,0,0,0,46,0,46,1,raw/tv12/status.json
+timm12,timm,pit_ti_224.in1k,ViT/hybrid,False,"[1, 3, 224, 224]",4847272,1,8.05956968688406,43,0,0,0,0,0,0,0,0,0,0,raw/timm12/status.json
+hf12,hf,google/bert_uncased_L-4_H-256_A-4,encoder,True,"[2, 32]",11170560,1,3.7346195029094815,17,0,0,0,0,0,0,0,0,0,0,raw/hf12/status.json
+tv13,tv,regnet_x_400mf,CNN,False,"[1, 3, 224, 224]",5495976,1,7.154130371985957,90,0,0,0,0,0,0,0,0,0,0,raw/tv13/status.json
+timm13,timm,pvt_v2_b0.in1k,ViT/hybrid,False,"[1, 3, 224, 224]",3666760,1,10.172738836146891,46,0,0,0,2,0,0,0,0,0,0,raw/timm13/status.json
+hf13,hf,microsoft/Multilingual-MiniLM-L12-H384,encoder,True,"[2, 32]",117653760,1,6.889848308870569,49,0,0,0,0,0,0,0,0,0,0,raw/hf13/status.json
+tv14,tv,mnasnet1_0,CNN,False,"[1, 3, 224, 224]",4383312,1,6.725857133977115,53,0,0,0,0,0,0,0,0,0,0,raw/tv14/status.json
+timm14,timm,mobilevitv2_050.cvnets_in1k,ViT/hybrid,False,"[1, 3, 256, 256]",1370593,1,15.107488463865593,111,0,0,0,0,0,0,0,0,0,0,raw/timm14/status.json
+hf14,hf,microsoft/deberta-v3-xsmall,encoder,True,"[2, 32]",70682112,1,11.324367091059685,97,0,0,0,12,0,0,0,0,0,0,raw/hf14/status.json
+tv15,tv,googlenet,CNN,False,"[1, 3, 224, 224]",6624904,1,10.833660463104025,64,0,0,0,0,0,0,0,0,0,0,raw/tv15/status.json
+tv16,tv,convnext_tiny,CNN,False,"[1, 3, 224, 224]",28589128,1,6.661004907917231,63,0,0,0,0,0,0,0,0,0,0,raw/tv16/status.json
+tv17,tv,swin_t,ViT/hybrid,False,"[1, 3, 224, 224]",28288354,1,20.472580834990367,111,0,0,0,0,0,0,0,3,3,1,raw/tv17/status.json
+tv18,tv,shufflenet_v2_x0_5,CNN,False,"[1, 3, 224, 224]",1366792,1,9.66434368211776,71,0,0,0,0,0,0,0,0,0,0,raw/tv18/status.json
+tv19,tv,squeezenet1_0,CNN,False,"[1, 3, 224, 224]",1248424,1,4.483959955861792,31,0,0,0,0,0,0,0,0,0,0,raw/tv19/status.json

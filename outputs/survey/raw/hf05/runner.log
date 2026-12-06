@@ -1,0 +1,11 @@
+[transformers] [1mElectraModel LOAD REPORT[0m from: work/survey/weights/hf05
+Key                                               | Status     |  | 
+--------------------------------------------------+------------+--+-
+discriminator_predictions.dense_prediction.weight | UNEXPECTED |  | 
+discriminator_predictions.dense.weight            | UNEXPECTED |  | 
+discriminator_predictions.dense.bias              | UNEXPECTED |  | 
+discriminator_predictions.dense_prediction.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+W1203 06:42:04.247000 4152904 torch/_inductor/debug.py:587] [0/0] model__0_inference_0 debug trace: /workspace/outputs/survey/raw/hf05/torchinductor/model__0_inference_0.0

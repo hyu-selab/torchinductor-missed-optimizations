@@ -1,0 +1,81 @@
+{
+ "id": "hf09",
+ "lib": "hf",
+ "name": "Helsinki-NLP/opus-mt-en-de",
+ "kind": "encoder-decoder",
+ "freeze": true,
+ "start": 1796280218.3533196,
+ "device": "1",
+ "state": "complete",
+ "elapsed": 10.582923650741577,
+ "load_info": {
+  "missing_keys": "set()",
+  "unexpected_keys": "{'final_logits_bias'}",
+  "mismatched_keys": "set()",
+  "error_msgs": []
+ },
+ "params": 74410496,
+ "input": [
+  2,
+  32
+ ],
+ "source": "/workspace/work/model/deps/transformers/models/marian/modeling_marian.py",
+ "model_class": "MarianModel",
+ "sites": {
+  "P": [],
+  "Q": [],
+  "other": []
+ },
+ "first_s": 8.023032722994685,
+ "graphs": 1,
+ "kernels": 44,
+ "executed": true,
+ "baseline": [
+  {
+   "shape": [
+    2,
+    16,
+    512
+   ],
+   "dtype": "torch.float32",
+   "max_abs": 0.00022590160369873047,
+   "outside": 0,
+   "nonfinite": 0,
+   "bits": 16098,
+   "n": 16384
+  }
+ ],
+ "scan": {
+  "counts": {
+   "Q": 0,
+   "P": 0,
+   "V": 0
+  },
+  "hits": [],
+  "op_counts": {
+   "embedding.default": 4,
+   "mul.Tensor": 62,
+   "torch.ops.prims.iota.default": 2,
+   "add.Tensor": 146,
+   "reshape.default": 229,
+   "addmm.default": 22,
+   "split_with_sizes.default": 16,
+   "permute.default": 72,
+   "_scaled_dot_product_efficient_attention.default": 18,
+   "mm.default": 42,
+   "var_mean.correction": 30,
+   "sub.Tensor": 30,
+   "rsqrt.default": 30,
+   "neg.default": 12,
+   "exp.default": 12,
+   "div.Tensor": 12,
+   "slice.Tensor": 1
+  }
+ },
+ "graph_file": "torchinductor/model__0_inference_0.0/fx_graph_transformed.py",
+ "counts": {
+  "Q": 0,
+  "P": 0,
+  "V": 0
+ }
+}

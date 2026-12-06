@@ -1,0 +1,27 @@
+{
+  "reported": {
+    "checkpoints": 50,
+    "compiled": 50,
+    "executed": 50,
+    "baseline_pass": 48,
+    "detected": 17,
+    "no_candidates": 33,
+    "cases": 18,
+    "occurrences": 472,
+    "net_events": 370,
+    "additional_models": 15,
+    "additional_cases": 16,
+    "validated_models": 14,
+    "validated_cases": 15,
+    "request_reduction_models": 5,
+    "simultaneous_reduction_models": 3
+  },
+  "architectures": {
+    "CNN": [25,10],
+    "ViT/hybrid": [10,2],
+    "encoder": [8,2],
+    "decoder": [4,2],
+    "encoder-decoder": [3,1]
+  },
+  "libraries": {"tv": 20, "timm": 15, "hf": 15}
+}

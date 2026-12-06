@@ -1,0 +1,2 @@
+{"arm": "A", "input": [2, 32, 128], "names": ["net.encoder.layer.0.attention.self.conv_kernel_layer"], "seconds": 0.10869196802377701}
+{"arm": "B", "input": [2, 32, 128], "names": ["net.encoder.layer.0.attention.self.conv_kernel_layer"], "seconds": 0.09817103110253811}

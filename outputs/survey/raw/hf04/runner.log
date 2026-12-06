@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "/workspace/outputs/survey/code/run.py", line 18, in run
+    m,cpu,info=load(k);x=cpu().cuda()
+               ~~~~^^^
+  File "/workspace/outputs/survey/code/models.py", line 54, in load
+    model,info=cls.from_pretrained(str(d),local_files_only=True,dtype=torch.float32,output_loading_info=True)
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/work/model/deps/transformers/models/auto/auto_factory.py", line 405, in from_pretrained
+    config, kwargs = AutoConfig.from_pretrained(
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        pretrained_model_name_or_path,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "/workspace/work/model/deps/transformers/models/auto/configuration_auto.py", line 452, in from_pretrained
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: Unrecognized model in work/survey/weights/hf04. Should have a `model_type` key in its config.json.

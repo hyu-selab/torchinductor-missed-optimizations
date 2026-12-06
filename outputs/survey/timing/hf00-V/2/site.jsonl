@@ -1,0 +1,2 @@
+{"arm": "A", "input": [2, 32, 512], "names": ["net.cls.predictions"], "seconds": 0.1906671489123255}
+{"arm": "B", "input": [2, 32, 512], "names": ["net.cls.predictions"], "seconds": 0.1807952078524977}

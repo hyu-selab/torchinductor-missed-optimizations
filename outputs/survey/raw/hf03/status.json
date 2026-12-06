@@ -1,0 +1,670 @@
+{
+ "id": "hf03",
+ "lib": "hf",
+ "name": "YituTech/conv-bert-small",
+ "kind": "encoder",
+ "freeze": true,
+ "start": 1796280026.031676,
+ "device": "2",
+ "state": "complete",
+ "elapsed": 15.367092847824097,
+ "load_info": {
+  "missing_keys": "set()",
+  "unexpected_keys": "set()",
+  "mismatched_keys": "set()",
+  "error_msgs": []
+ },
+ "params": 13143768,
+ "input": [
+  2,
+  32
+ ],
+ "source": "/workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py",
+ "model_class": "ConvBertModel",
+ "sites": {
+  "P": [],
+  "Q": [],
+  "other": []
+ },
+ "first_s": 13.525296041043475,
+ "graphs": 1,
+ "kernels": 158,
+ "executed": true,
+ "baseline": [
+  {
+   "shape": [
+    2,
+    32,
+    256
+   ],
+   "dtype": "torch.float32",
+   "max_abs": 7.62939453125e-06,
+   "outside": 0,
+   "nonfinite": 0,
+   "bits": 15885,
+   "n": 16384
+  }
+ ],
+ "scan": {
+  "counts": {
+   "Q": 0,
+   "P": 0,
+   "V": 12
+  },
+  "hits": [
+   {
+    "kind": "V",
+    "nodes": [
+     "mm",
+     "view_12",
+     "add_7"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_11",
+       "permute_10"
+      ],
+      "shape": [
+       64,
+       18
+      ],
+      "source": "transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm",
+       "[2, 32, 18]"
+      ],
+      "shape": [
+       2,
+       32,
+       18
+      ],
+      "source": "transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_12",
+       "arg17_1"
+      ],
+      "shape": [
+       2,
+       32,
+       18
+      ],
+      "source": "transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_1",
+     "view_48",
+     "add_19"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_47",
+       "permute_29"
+      ],
+      "shape": [
+       64,
+       18
+      ],
+      "source": "transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_1",
+       "[2, 32, 18]"
+      ],
+      "shape": [
+       2,
+       32,
+       18
+      ],
+      "source": "transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_48",
+       "arg40_1"
+      ],
+      "shape": [
+       2,
+       32,
+       18
+      ],
+      "source": "transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_2",
+     "view_84",
+     "add_31"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_83",
+       "permute_48"
+      ],
+      "shape": [
+       64,
+       18
+      ],
+      "source": "transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_2",
+       "[2, 32, 18]"
+      ],
+      "shape": [
+       2,
+       32,
+       18
+      ],
+      "source": "transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_84",
+       "arg63_1"
+      ],
+      "shape": [
+       2,
+       32,
+       18
+      ],
+      "source": "transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_3",
+     "view_120",
+     "add_43"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_119",
+       "permute_67"
+      ],
+      "shape": [
+       64,
+       18
+      ],
+      "source": "transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_3",
+       "[2, 32, 18]"
+      ],
+      "shape": [
+       2,
+       32,
+       18
+      ],
+      "source": "transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_120",
+       "arg86_1"
+      ],
+      "shape": [
+       2,
+       32,
+       18
+      ],
+      "source": "transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_4",
+     "view_156",
+     "add_55"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_155",
+       "permute_86"
+      ],
+      "shape": [
+       64,
+       18
+      ],
+      "source": "transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_4",
+       "[2, 32, 18]"
+      ],
+      "shape": [
+       2,
+       32,
+       18
+      ],
+      "source": "transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_156",
+       "arg109_1"
+      ],
+      "shape": [
+       2,
+       32,
+       18
+      ],
+      "source": "transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_5",
+     "view_192",
+     "add_67"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_191",
+       "permute_105"
+      ],
+      "shape": [
+       64,
+       18
+      ],
+      "source": "transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_5",
+       "[2, 32, 18]"
+      ],
+      "shape": [
+       2,
+       32,
+       18
+      ],
+      "source": "transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_192",
+       "arg132_1"
+      ],
+      "shape": [
+       2,
+       32,
+       18
+      ],
+      "source": "transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_6",
+     "view_228",
+     "add_79"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_227",
+       "permute_124"
+      ],
+      "shape": [
+       64,
+       18
+      ],
+      "source": "transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_6",
+       "[2, 32, 18]"
+      ],
+      "shape": [
+       2,
+       32,
+       18
+      ],
+      "source": "transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_228",
+       "arg155_1"
+      ],
+      "shape": [
+       2,
+       32,
+       18
+      ],
+      "source": "transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_7",
+     "view_264",
+     "add_91"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_263",
+       "permute_143"
+      ],
+      "shape": [
+       64,
+       18
+      ],
+      "source": "transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_7",
+       "[2, 32, 18]"
+      ],
+      "shape": [
+       2,
+       32,
+       18
+      ],
+      "source": "transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_264",
+       "arg178_1"
+      ],
+      "shape": [
+       2,
+       32,
+       18
+      ],
+      "source": "transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_8",
+     "view_300",
+     "add_103"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_299",
+       "permute_162"
+      ],
+      "shape": [
+       64,
+       18
+      ],
+      "source": "transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_8",
+       "[2, 32, 18]"
+      ],
+      "shape": [
+       2,
+       32,
+       18
+      ],
+      "source": "transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_300",
+       "arg201_1"
+      ],
+      "shape": [
+       2,
+       32,
+       18
+      ],
+      "source": "transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_9",
+     "view_336",
+     "add_115"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_335",
+       "permute_181"
+      ],
+      "shape": [
+       64,
+       18
+      ],
+      "source": "transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_9",
+       "[2, 32, 18]"
+      ],
+      "shape": [
+       2,
+       32,
+       18
+      ],
+      "source": "transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_336",
+       "arg224_1"
+      ],
+      "shape": [
+       2,
+       32,
+       18
+      ],
+      "source": "transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_10",
+     "view_372",
+     "add_127"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_371",
+       "permute_200"
+      ],
+      "shape": [
+       64,
+       18
+      ],
+      "source": "transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_10",
+       "[2, 32, 18]"
+      ],
+      "shape": [
+       2,
+       32,
+       18
+      ],
+      "source": "transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_372",
+       "arg247_1"
+      ],
+      "shape": [
+       2,
+       32,
+       18
+      ],
+      "source": "transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_11",
+     "view_408",
+     "add_139"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_407",
+       "permute_219"
+      ],
+      "shape": [
+       64,
+       18
+      ],
+      "source": "transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_11",
+       "[2, 32, 18]"
+      ],
+      "shape": [
+       2,
+       32,
+       18
+      ],
+      "source": "transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_408",
+       "arg270_1"
+      ],
+      "shape": [
+       2,
+       32,
+       18
+      ],
+      "source": "transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)"
+     }
+    ]
+   }
+  ],
+  "op_counts": {
+   "embedding.default": 1,
+   "add.Tensor": 174,
+   "var_mean.correction": 25,
+   "sub.Tensor": 49,
+   "rsqrt.default": 25,
+   "mul.Tensor": 98,
+   "reshape.default": 350,
+   "addmm.default": 1,
+   "mm.default": 72,
+   "split_with_sizes.default": 12,
+   "permute.default": 120,
+   "expand.default": 73,
+   "clone.default": 84,
+   "bmm.default": 36,
+   "div.Tensor": 36,
+   "full.default": 4,
+   "torch.ops.prims.iota.default": 4,
+   "unsqueeze.default": 24,
+   "ge.Scalar": 1,
+   "bitwise_and.Tensor": 2,
+   "index.Tensor": 13,
+   "where.self": 1,
+   "torch.ops.prims.prepare_softmax_online.default": 24,
+   "exp.default": 24,
+   "constant_pad_nd.default": 12,
+   "convolution.default": 24,
+   "cat.default": 12,
+   "erf.default": 12,
+   "torch.ops.prims.inductor_force_stride_order.default": 1
+  }
+ },
+ "graph_file": "torchinductor/model__0_inference_0.0/fx_graph_transformed.py",
+ "counts": {
+  "Q": 0,
+  "P": 0,
+  "V": 12
+ }
+}

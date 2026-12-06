@@ -1,0 +1,85 @@
+{
+ "id": "hf04",
+ "lib": "hf",
+ "name": "prajjwal1/bert-tiny",
+ "kind": "encoder",
+ "freeze": true,
+ "start": 1796280130.6542659,
+ "device": "2",
+ "state": "complete",
+ "elapsed": 5.402224063873291,
+ "load_info": {
+  "missing_keys": "set()",
+  "unexpected_keys": "{'cls.predictions.transform.LayerNorm.weight', 'cls.seq_relationship.weight', 'cls.predictions.transform.dense.bias', 'cls.predictions.transform.LayerNorm.bias', 'cls.predictions.bias', 'cls.predictions.decoder.bias', 'cls.seq_relationship.bias', 'cls.predictions.transform.dense.weight', 'cls.predictions.decoder.weight'}",
+  "mismatched_keys": "set()",
+  "error_msgs": []
+ },
+ "params": 4385920,
+ "input": [
+  2,
+  32
+ ],
+ "source": "/workspace/work/model/deps/transformers/models/bert/modeling_bert.py",
+ "model_class": "BertModel",
+ "sites": {
+  "P": [],
+  "Q": [],
+  "other": []
+ },
+ "first_s": 3.70970130385831,
+ "graphs": 1,
+ "kernels": 9,
+ "executed": true,
+ "baseline": [
+  {
+   "shape": [
+    2,
+    32,
+    128
+   ],
+   "dtype": "torch.float32",
+   "max_abs": 2.0265579223632812e-06,
+   "outside": 0,
+   "nonfinite": 0,
+   "bits": 7564,
+   "n": 8192
+  }
+ ],
+ "scan": {
+  "counts": {
+   "Q": 0,
+   "P": 0,
+   "V": 0
+  },
+  "hits": [],
+  "op_counts": {
+   "embedding.default": 1,
+   "add.Tensor": 24,
+   "var_mean.correction": 5,
+   "sub.Tensor": 5,
+   "rsqrt.default": 5,
+   "mul.Tensor": 16,
+   "reshape.default": 28,
+   "addmm.default": 2,
+   "split_with_sizes.default": 2,
+   "permute.default": 8,
+   "full.default": 4,
+   "torch.ops.prims.iota.default": 2,
+   "unsqueeze.default": 7,
+   "ge.Scalar": 1,
+   "bitwise_and.Tensor": 2,
+   "index.Tensor": 1,
+   "expand.default": 2,
+   "where.self": 1,
+   "_scaled_dot_product_efficient_attention.default": 2,
+   "mm.default": 6,
+   "erf.default": 2
+  }
+ },
+ "graph_file": "torchinductor/model__0_inference_0.0/fx_graph_transformed.py",
+ "counts": {
+  "Q": 0,
+  "P": 0,
+  "V": 0
+ }
+}

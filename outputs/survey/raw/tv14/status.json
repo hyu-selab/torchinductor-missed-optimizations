@@ -1,0 +1,70 @@
+{
+ "id": "tv14",
+ "lib": "tv",
+ "name": "mnasnet1_0",
+ "kind": "CNN",
+ "freeze": false,
+ "start": 1796280231.5479484,
+ "device": "0",
+ "state": "complete",
+ "elapsed": 7.700549602508545,
+ "load_info": {},
+ "params": 4383312,
+ "input": [
+  1,
+  3,
+  224,
+  224
+ ],
+ "source": "/workspace/work/vision-follow/deps/torchvision/models/mnasnet.py",
+ "model_class": "MNASNet",
+ "sites": {
+  "P": [],
+  "Q": [],
+  "other": []
+ },
+ "first_s": 6.725857133977115,
+ "graphs": 1,
+ "kernels": 53,
+ "executed": true,
+ "baseline": [
+  {
+   "shape": [
+    1,
+    1000
+   ],
+   "dtype": "torch.float32",
+   "max_abs": 8.106231689453125e-06,
+   "outside": 0,
+   "nonfinite": 0,
+   "bits": 957,
+   "n": 1000
+  }
+ ],
+ "scan": {
+  "counts": {
+   "Q": 0,
+   "P": 0,
+   "V": 0
+  },
+  "hits": [],
+  "op_counts": {
+   "convolution.default": 52,
+   "unsqueeze.default": 416,
+   "sub.Tensor": 52,
+   "add.Tensor": 114,
+   "rsqrt.default": 52,
+   "mul.Tensor": 104,
+   "relu.default": 35,
+   "mean.dim": 1,
+   "permute.default": 1,
+   "addmm.default": 1
+  }
+ },
+ "graph_file": "torchinductor/model__0_inference_0.0/fx_graph_transformed.py",
+ "counts": {
+  "Q": 0,
+  "P": 0,
+  "V": 0
+ }
+}

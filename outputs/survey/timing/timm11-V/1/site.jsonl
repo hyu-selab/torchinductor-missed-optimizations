@@ -1,0 +1,2 @@
+{"arm": "A", "input": [1, 196, 196, 4], "names": ["net.blocks.0.attn.proj_l"], "seconds": 0.345793274929747}
+{"arm": "B", "input": [1, 196, 196, 4], "names": ["net.blocks.0.attn.proj_l"], "seconds": 0.0723400879651308}

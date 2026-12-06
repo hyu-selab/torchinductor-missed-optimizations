@@ -1,0 +1,2 @@
+{"arm": "A", "input": [2, 32, 128], "names": ["net.mobilebert.encoder.layer.0.attention.self.query", "net.mobilebert.encoder.layer.0.attention.self.key"], "seconds": 0.10566468816250563}
+{"arm": "B", "input": [2, 32, 128], "names": ["net.mobilebert.encoder.layer.0.attention.self.query", "net.mobilebert.encoder.layer.0.attention.self.key"], "seconds": 0.1342433667741716}

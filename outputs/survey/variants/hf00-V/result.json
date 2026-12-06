@@ -1,0 +1,479 @@
+{
+ "model": "hf00",
+ "kind": "V",
+ "names": [
+  "net.cls.predictions"
+ ],
+ "registered": 1,
+ "compiles": [
+  {
+   "label": "A",
+   "elapsed": 20.68031913600862,
+   "graphs": 1,
+   "events": [],
+   "generated": 293,
+   "counts": {
+    "Q": 24,
+    "P": 0,
+    "V": 1
+   },
+   "ops": {
+    "embedding.default": 2,
+    "slice.Tensor": 2,
+    "constant_pad_nd.default": 2,
+    "cat.default": 1,
+    "reshape.default": 750,
+    "mm.default": 243,
+    "add.Tensor": 584,
+    "full.default": 5,
+    "mul.Tensor": 195,
+    "addmm.default": 73,
+    "split_with_sizes.default": 24,
+    "permute.default": 96,
+    "torch.ops.prims.iota.default": 2,
+    "unsqueeze.default": 7,
+    "ge.Scalar": 1,
+    "bitwise_and.Tensor": 2,
+    "index.Tensor": 1,
+    "expand.default": 2,
+    "where.self": 1,
+    "_scaled_dot_product_efficient_attention.default": 24,
+    "relu.default": 97,
+    "var_mean.correction": 1,
+    "sub.Tensor": 1,
+    "rsqrt.default": 1,
+    "select.int": 1
+   }
+  },
+  {
+   "label": "B",
+   "elapsed": 19.645854972070083,
+   "graphs": 1,
+   "events": [
+    {
+     "rule": "post_grad.addmm"
+    }
+   ],
+   "generated": 292,
+   "counts": {
+    "Q": 24,
+    "P": 0,
+    "V": 0
+   },
+   "ops": {
+    "embedding.default": 2,
+    "slice.Tensor": 2,
+    "constant_pad_nd.default": 2,
+    "cat.default": 1,
+    "reshape.default": 750,
+    "mm.default": 242,
+    "add.Tensor": 583,
+    "full.default": 5,
+    "mul.Tensor": 195,
+    "addmm.default": 74,
+    "split_with_sizes.default": 24,
+    "permute.default": 96,
+    "torch.ops.prims.iota.default": 2,
+    "unsqueeze.default": 7,
+    "ge.Scalar": 1,
+    "bitwise_and.Tensor": 2,
+    "index.Tensor": 1,
+    "expand.default": 2,
+    "where.self": 1,
+    "_scaled_dot_product_efficient_attention.default": 24,
+    "relu.default": 97,
+    "var_mean.correction": 1,
+    "sub.Tensor": 1,
+    "rsqrt.default": 1,
+    "select.int": 1
+   }
+  }
+ ],
+ "checks": [
+  {
+   "seed": 0,
+   "pair": "Ae-Be",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      32,
+      30522
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 0.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 0,
+     "n": 1953408
+    },
+    {
+     "shape": [
+      2,
+      2
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 0.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 0,
+     "n": 4
+    }
+   ]
+  },
+  {
+   "seed": 0,
+   "pair": "Ae-Ac",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      32,
+      30522
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 5.0902366638183594e-05,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 1886308,
+     "n": 1953408
+    },
+    {
+     "shape": [
+      2,
+      2
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 160.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 4,
+     "n": 4
+    }
+   ]
+  },
+  {
+   "seed": 0,
+   "pair": "Ae-Bc",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      32,
+      30522
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 5.0902366638183594e-05,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 1886308,
+     "n": 1953408
+    },
+    {
+     "shape": [
+      2,
+      2
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 160.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 4,
+     "n": 4
+    }
+   ]
+  },
+  {
+   "seed": 0,
+   "pair": "Ac-Bc",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      32,
+      30522
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 0.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 0,
+     "n": 1953408
+    },
+    {
+     "shape": [
+      2,
+      2
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 0.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 0,
+     "n": 4
+    }
+   ]
+  },
+  {
+   "seed": 7,
+   "pair": "Ae-Be",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      32,
+      30522
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 0.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 0,
+     "n": 1953408
+    },
+    {
+     "shape": [
+      2,
+      2
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 0.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 0,
+     "n": 4
+    }
+   ]
+  },
+  {
+   "seed": 7,
+   "pair": "Ae-Ac",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      32,
+      30522
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 3.910064697265625e-05,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 1892833,
+     "n": 1953408
+    },
+    {
+     "shape": [
+      2,
+      2
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 88.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 4,
+     "n": 4
+    }
+   ]
+  },
+  {
+   "seed": 7,
+   "pair": "Ae-Bc",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      32,
+      30522
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 3.910064697265625e-05,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 1892833,
+     "n": 1953408
+    },
+    {
+     "shape": [
+      2,
+      2
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 88.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 4,
+     "n": 4
+    }
+   ]
+  },
+  {
+   "seed": 7,
+   "pair": "Ac-Bc",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      32,
+      30522
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 0.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 0,
+     "n": 1953408
+    },
+    {
+     "shape": [
+      2,
+      2
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 0.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 0,
+     "n": 4
+    }
+   ]
+  },
+  {
+   "seed": 37,
+   "pair": "Ae-Be",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      32,
+      30522
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 0.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 0,
+     "n": 1953408
+    },
+    {
+     "shape": [
+      2,
+      2
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 0.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 0,
+     "n": 4
+    }
+   ]
+  },
+  {
+   "seed": 37,
+   "pair": "Ae-Ac",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      32,
+      30522
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 5.125999450683594e-05,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 1883613,
+     "n": 1953408
+    },
+    {
+     "shape": [
+      2,
+      2
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 8.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 3,
+     "n": 4
+    }
+   ]
+  },
+  {
+   "seed": 37,
+   "pair": "Ae-Bc",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      32,
+      30522
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 5.125999450683594e-05,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 1883613,
+     "n": 1953408
+    },
+    {
+     "shape": [
+      2,
+      2
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 8.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 3,
+     "n": 4
+    }
+   ]
+  },
+  {
+   "seed": 37,
+   "pair": "Ac-Bc",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      32,
+      30522
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 0.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 0,
+     "n": 1953408
+    },
+    {
+     "shape": [
+      2,
+      2
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 0.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 0,
+     "n": 4
+    }
+   ]
+  }
+ ],
+ "state": "complete",
+ "gpu": "3",
+ "source": {
+  "MobileBertLMPredictionHead": {
+   "original": "    def forward(self, hidden_states: torch.Tensor) -> torch.Tensor:\n        hidden_states = self.transform(hidden_states)\n        hidden_states = hidden_states.matmul(torch.cat([self.decoder.weight.t(), self.dense.weight], dim=0))\n        hidden_states += self.decoder.bias\n        return hidden_states\n",
+   "original_file": "/workspace/work/model/deps/transformers/models/mobilebert/modeling_mobilebert.py",
+   "line": 503,
+   "patch": "def head(self,hidden_states):\n    x=self.transform(hidden_states)\n    w=torch.cat([self.decoder.weight.t(),self.dense.weight],dim=0)\n    return (x.reshape(-1,w.shape[0])@w+self.decoder.bias).reshape(*x.shape[:-1],w.shape[1])\n"
+  }
+ },
+ "net_events": 1,
+ "l3": true,
+ "correct": true
+}

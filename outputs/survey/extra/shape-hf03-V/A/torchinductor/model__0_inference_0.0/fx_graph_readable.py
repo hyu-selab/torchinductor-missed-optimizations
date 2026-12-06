@@ -1,0 +1,2578 @@
+class <lambda>(torch.nn.Module):
+    def forward(self, arg285_1: "i64[1, 48]"):
+        # No stacktrace found for following nodes
+        arg0_1: "f32[30522, 128]" = self._frozen_param0
+        arg3_1: "f32[128]" = self._frozen_param3
+        arg4_1: "f32[128]" = self._frozen_param4
+        arg6_1: "f32[256]" = self._frozen_param6
+        arg11_1: "f32[256, 1, 9]" = self._frozen_param11
+        arg12_1: "f32[128, 256, 1]" = self._frozen_param12
+        arg15_1: "f32[128]" = self._frozen_param15
+        arg17_1: "f32[18]" = self._frozen_param17
+        arg21_1: "f32[256]" = self._frozen_param21
+        arg22_1: "f32[256]" = self._frozen_param22
+        arg23_1: "f32[256]" = self._frozen_param23
+        arg25_1: "f32[1024]" = self._frozen_param25
+        arg27_1: "f32[256]" = self._frozen_param27
+        arg28_1: "f32[256]" = self._frozen_param28
+        arg29_1: "f32[256]" = self._frozen_param29
+        arg34_1: "f32[256, 1, 9]" = self._frozen_param34
+        arg35_1: "f32[128, 256, 1]" = self._frozen_param35
+        arg38_1: "f32[128]" = self._frozen_param38
+        arg40_1: "f32[18]" = self._frozen_param40
+        arg44_1: "f32[256]" = self._frozen_param44
+        arg45_1: "f32[256]" = self._frozen_param45
+        arg46_1: "f32[256]" = self._frozen_param46
+        arg48_1: "f32[1024]" = self._frozen_param48
+        arg50_1: "f32[256]" = self._frozen_param50
+        arg51_1: "f32[256]" = self._frozen_param51
+        arg52_1: "f32[256]" = self._frozen_param52
+        arg57_1: "f32[256, 1, 9]" = self._frozen_param57
+        arg58_1: "f32[128, 256, 1]" = self._frozen_param58
+        arg61_1: "f32[128]" = self._frozen_param61
+        arg63_1: "f32[18]" = self._frozen_param63
+        arg67_1: "f32[256]" = self._frozen_param67
+        arg68_1: "f32[256]" = self._frozen_param68
+        arg69_1: "f32[256]" = self._frozen_param69
+        arg71_1: "f32[1024]" = self._frozen_param71
+        arg73_1: "f32[256]" = self._frozen_param73
+        arg74_1: "f32[256]" = self._frozen_param74
+        arg75_1: "f32[256]" = self._frozen_param75
+        arg80_1: "f32[256, 1, 9]" = self._frozen_param80
+        arg81_1: "f32[128, 256, 1]" = self._frozen_param81
+        arg84_1: "f32[128]" = self._frozen_param84
+        arg86_1: "f32[18]" = self._frozen_param86
+        arg90_1: "f32[256]" = self._frozen_param90
+        arg91_1: "f32[256]" = self._frozen_param91
+        arg92_1: "f32[256]" = self._frozen_param92
+        arg94_1: "f32[1024]" = self._frozen_param94
+        arg96_1: "f32[256]" = self._frozen_param96
+        arg97_1: "f32[256]" = self._frozen_param97
+        arg98_1: "f32[256]" = self._frozen_param98
+        arg103_1: "f32[256, 1, 9]" = self._frozen_param103
+        arg104_1: "f32[128, 256, 1]" = self._frozen_param104
+        arg107_1: "f32[128]" = self._frozen_param107
+        arg109_1: "f32[18]" = self._frozen_param109
+        arg113_1: "f32[256]" = self._frozen_param113
+        arg114_1: "f32[256]" = self._frozen_param114
+        arg115_1: "f32[256]" = self._frozen_param115
+        arg117_1: "f32[1024]" = self._frozen_param117
+        arg119_1: "f32[256]" = self._frozen_param119
+        arg120_1: "f32[256]" = self._frozen_param120
+        arg121_1: "f32[256]" = self._frozen_param121
+        arg126_1: "f32[256, 1, 9]" = self._frozen_param126
+        arg127_1: "f32[128, 256, 1]" = self._frozen_param127
+        arg130_1: "f32[128]" = self._frozen_param130
+        arg132_1: "f32[18]" = self._frozen_param132
+        arg136_1: "f32[256]" = self._frozen_param136
+        arg137_1: "f32[256]" = self._frozen_param137
+        arg138_1: "f32[256]" = self._frozen_param138
+        arg140_1: "f32[1024]" = self._frozen_param140
+        arg142_1: "f32[256]" = self._frozen_param142
+        arg143_1: "f32[256]" = self._frozen_param143
+        arg144_1: "f32[256]" = self._frozen_param144
+        arg149_1: "f32[256, 1, 9]" = self._frozen_param149
+        arg150_1: "f32[128, 256, 1]" = self._frozen_param150
+        arg153_1: "f32[128]" = self._frozen_param153
+        arg155_1: "f32[18]" = self._frozen_param155
+        arg159_1: "f32[256]" = self._frozen_param159
+        arg160_1: "f32[256]" = self._frozen_param160
+        arg161_1: "f32[256]" = self._frozen_param161
+        arg163_1: "f32[1024]" = self._frozen_param163
+        arg165_1: "f32[256]" = self._frozen_param165
+        arg166_1: "f32[256]" = self._frozen_param166
+        arg167_1: "f32[256]" = self._frozen_param167
+        arg172_1: "f32[256, 1, 9]" = self._frozen_param172
+        arg173_1: "f32[128, 256, 1]" = self._frozen_param173
+        arg176_1: "f32[128]" = self._frozen_param176
+        arg178_1: "f32[18]" = self._frozen_param178
+        arg182_1: "f32[256]" = self._frozen_param182
+        arg183_1: "f32[256]" = self._frozen_param183
+        arg184_1: "f32[256]" = self._frozen_param184
+        arg186_1: "f32[1024]" = self._frozen_param186
+        arg188_1: "f32[256]" = self._frozen_param188
+        arg189_1: "f32[256]" = self._frozen_param189
+        arg190_1: "f32[256]" = self._frozen_param190
+        arg195_1: "f32[256, 1, 9]" = self._frozen_param195
+        arg196_1: "f32[128, 256, 1]" = self._frozen_param196
+        arg199_1: "f32[128]" = self._frozen_param199
+        arg201_1: "f32[18]" = self._frozen_param201
+        arg205_1: "f32[256]" = self._frozen_param205
+        arg206_1: "f32[256]" = self._frozen_param206
+        arg207_1: "f32[256]" = self._frozen_param207
+        arg209_1: "f32[1024]" = self._frozen_param209
+        arg211_1: "f32[256]" = self._frozen_param211
+        arg212_1: "f32[256]" = self._frozen_param212
+        arg213_1: "f32[256]" = self._frozen_param213
+        arg218_1: "f32[256, 1, 9]" = self._frozen_param218
+        arg219_1: "f32[128, 256, 1]" = self._frozen_param219
+        arg222_1: "f32[128]" = self._frozen_param222
+        arg224_1: "f32[18]" = self._frozen_param224
+        arg228_1: "f32[256]" = self._frozen_param228
+        arg229_1: "f32[256]" = self._frozen_param229
+        arg230_1: "f32[256]" = self._frozen_param230
+        arg232_1: "f32[1024]" = self._frozen_param232
+        arg234_1: "f32[256]" = self._frozen_param234
+        arg235_1: "f32[256]" = self._frozen_param235
+        arg236_1: "f32[256]" = self._frozen_param236
+        arg241_1: "f32[256, 1, 9]" = self._frozen_param241
+        arg242_1: "f32[128, 256, 1]" = self._frozen_param242
+        arg245_1: "f32[128]" = self._frozen_param245
+        arg247_1: "f32[18]" = self._frozen_param247
+        arg251_1: "f32[256]" = self._frozen_param251
+        arg252_1: "f32[256]" = self._frozen_param252
+        arg253_1: "f32[256]" = self._frozen_param253
+        arg255_1: "f32[1024]" = self._frozen_param255
+        arg257_1: "f32[256]" = self._frozen_param257
+        arg258_1: "f32[256]" = self._frozen_param258
+        arg259_1: "f32[256]" = self._frozen_param259
+        arg264_1: "f32[256, 1, 9]" = self._frozen_param264
+        arg265_1: "f32[128, 256, 1]" = self._frozen_param265
+        arg268_1: "f32[128]" = self._frozen_param268
+        arg270_1: "f32[18]" = self._frozen_param270
+        arg274_1: "f32[256]" = self._frozen_param274
+        arg275_1: "f32[256]" = self._frozen_param275
+        arg276_1: "f32[256]" = self._frozen_param276
+        arg278_1: "f32[1024]" = self._frozen_param278
+        arg280_1: "f32[256]" = self._frozen_param280
+        arg281_1: "f32[256]" = self._frozen_param281
+        arg282_1: "f32[256]" = self._frozen_param282
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:96 in forward, code: inputs_embeds = self.word_embeddings(input_ids)
+        embedding: "f32[1, 48, 128]" = torch.ops.aten.embedding.default(arg0_1, arg285_1, 0);  arg0_1 = arg285_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:97 in forward, code: position_embeddings = self.position_embeddings(position_ids)
+        embedding_1: "f32[1, 48, 128]" = self._frozen_param285
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:98 in forward, code: token_type_embeddings = self.token_type_embeddings(token_type_ids)
+        embedding_2: "f32[1, 48, 128]" = self._frozen_param286
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:100 in forward, code: embeddings = inputs_embeds + position_embeddings + token_type_embeddings
+        add: "f32[1, 48, 128]" = torch.ops.aten.add.Tensor(embedding, embedding_1);  embedding = embedding_1 = None
+        add_1: "f32[1, 48, 128]" = torch.ops.aten.add.Tensor(add, embedding_2);  add = embedding_2 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:101 in forward, code: embeddings = self.LayerNorm(embeddings)
+        var_mean = torch.ops.aten.var_mean.correction(add_1, [2], correction = 0, keepdim = True)
+        getitem: "f32[1, 48, 1]" = var_mean[0]
+        getitem_1: "f32[1, 48, 1]" = var_mean[1];  var_mean = None
+        add_2: "f32[1, 48, 1]" = torch.ops.aten.add.Tensor(getitem, 1e-12);  getitem = None
+        rsqrt: "f32[1, 48, 1]" = torch.ops.aten.rsqrt.default(add_2);  add_2 = None
+        sub: "f32[1, 48, 128]" = torch.ops.aten.sub.Tensor(add_1, getitem_1);  add_1 = getitem_1 = None
+        mul: "f32[1, 48, 128]" = torch.ops.aten.mul.Tensor(sub, rsqrt);  sub = rsqrt = None
+        mul_1: "f32[1, 48, 128]" = torch.ops.aten.mul.Tensor(mul, arg3_1);  mul = arg3_1 = None
+        add_3: "f32[1, 48, 128]" = torch.ops.aten.add.Tensor(mul_1, arg4_1);  mul_1 = arg4_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:632 in forward, code: hidden_states = self.embeddings_project(hidden_states)
+        view: "f32[48, 128]" = torch.ops.aten.reshape.default(add_3, [48, 128]);  add_3 = None
+        permute: "f32[128, 256]" = self._frozen_param287
+        addmm: "f32[48, 256]" = torch.ops.aten.addmm.default(arg6_1, view, permute);  arg6_1 = view = permute = None
+        view_1: "f32[1, 48, 256]" = torch.ops.aten.reshape.default(addmm, [1, 48, 256]);  addmm = None
+
+        # File: /workspace/work/model/deps/transformers/masking_utils.py:835 in _preprocess_mask_arguments, code: attention_mask = attention_mask.to(device=inputs_embeds.device, dtype=torch.bool)
+        full_default: "b8[1, 48]" = torch.ops.aten.full.default([1, 48], True, dtype = torch.bool, layout = torch.strided, device = device(type='cuda', index=0), pin_memory = False)
+
+        # File: /workspace/work/model/deps/transformers/masking_utils.py:528 in sdpa_mask, code: batch_arange = torch.arange(batch_size, device=device)
+        iota: "i64[1]" = torch.ops.prims.iota.default(1, start = 0, step = 1, dtype = torch.int64, device = device(type='cuda', index=0), requires_grad = False)
+
+        # File: /workspace/work/model/deps/transformers/masking_utils.py:530 in sdpa_mask, code: q_arange = torch.arange(q_length, device=device) + q_offset
+        iota_2: "i64[48]" = torch.ops.prims.iota.default(48, start = 0, step = 1, dtype = torch.int64, device = device(type='cuda', index=0), requires_grad = False)
+
+        # File: /workspace/work/model/deps/transformers/masking_utils.py:388 in _non_vmap_expansion_sdpa, code: batch_indices = batch_indices[:, None, None, None]
+        unsqueeze: "i64[1, 1]" = torch.ops.aten.unsqueeze.default(iota, 1)
+        unsqueeze_1: "i64[1, 1, 1]" = torch.ops.aten.unsqueeze.default(unsqueeze, 2);  unsqueeze = None
+        unsqueeze_2: "i64[1, 1, 1, 1]" = torch.ops.aten.unsqueeze.default(unsqueeze_1, 3);  unsqueeze_1 = None
+
+        # File: /workspace/work/model/deps/transformers/masking_utils.py:390 in _non_vmap_expansion_sdpa, code: q_indices = q_indices[None, None, :, None]
+        unsqueeze_3: "i64[1, 48]" = torch.ops.aten.unsqueeze.default(iota_2, 0);  iota_2 = None
+        unsqueeze_4: "i64[1, 1, 48]" = torch.ops.aten.unsqueeze.default(unsqueeze_3, 1)
+        unsqueeze_5: "i64[1, 1, 48, 1]" = torch.ops.aten.unsqueeze.default(unsqueeze_4, 3)
+
+        # File: /workspace/work/model/deps/transformers/masking_utils.py:391 in _non_vmap_expansion_sdpa, code: kv_indices = kv_indices[None, None, None, :]
+        unsqueeze_8: "i64[1, 1, 1, 48]" = torch.ops.aten.unsqueeze.default(unsqueeze_4, 2);  unsqueeze_4 = None
+
+        # File: /workspace/work/model/deps/transformers/masking_utils.py:52 in and_mask, code: result = q_idx.new_ones((), dtype=torch.bool)
+        full_default_1: "b8[]" = torch.ops.aten.full.default([], True, dtype = torch.bool, layout = torch.strided, device = device(type='cuda', index=0), pin_memory = False)
+
+        # File: /workspace/work/model/deps/transformers/masking_utils.py:87 in bidirectional_mask_function, code: return q_idx >= 0
+        ge: "b8[1, 1, 48, 1]" = torch.ops.aten.ge.Scalar(unsqueeze_5, 0);  unsqueeze_5 = None
+
+        # File: /workspace/work/model/deps/transformers/masking_utils.py:54 in and_mask, code: result = result & mask(batch_idx, head_idx, q_idx, kv_idx).to(result.device)
+        bitwise_and: "b8[1, 1, 48, 1]" = torch.ops.aten.bitwise_and.Tensor(full_default_1, ge);  full_default_1 = ge = None
+
+        # File: /workspace/work/model/deps/transformers/masking_utils.py:175 in inner_mask, code: return padding_mask[batch_idx, kv_idx]
+        index: "b8[1, 1, 1, 48]" = torch.ops.aten.index.Tensor(full_default, [unsqueeze_2, unsqueeze_8]);  full_default = unsqueeze_2 = unsqueeze_8 = None
+
+        # File: /workspace/work/model/deps/transformers/masking_utils.py:54 in and_mask, code: result = result & mask(batch_idx, head_idx, q_idx, kv_idx).to(result.device)
+        bitwise_and_1: "b8[1, 1, 48, 48]" = torch.ops.aten.bitwise_and.Tensor(bitwise_and, index);  bitwise_and = index = None
+
+        # File: /workspace/work/model/deps/transformers/masking_utils.py:539 in sdpa_mask, code: attention_mask = attention_mask.expand(batch_size, -1, q_length, kv_length)
+        expand_1: "b8[1, 1, 48, 48]" = torch.ops.aten.expand.default(bitwise_and_1, [1, -1, 48, 48]);  bitwise_and_1 = None
+
+        # File: /workspace/work/model/deps/transformers/masking_utils.py:617 in eager_mask, code: mask = torch.where(mask, torch.zeros((), device=mask.device, dtype=dtype), min_dtype)
+        full_default_2: "f32[]" = torch.ops.aten.full.default([], 0, dtype = torch.float32, layout = torch.strided, device = device(type='cuda', index=0), pin_memory = False)
+        full_default_3: "f32[]" = torch.ops.aten.full.default([], -3.4028234663852886e+38, dtype = torch.float32, layout = torch.strided, device = device(type='cuda', index=0), pin_memory = False)
+        where: "f32[1, 1, 48, 48]" = torch.ops.aten.where.self(expand_1, full_default_2, full_default_3);  expand_1 = full_default_2 = full_default_3 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:188 in forward, code: mixed_key_layer = self.key(hidden_states)
+        view_2: "f32[48, 256]" = torch.ops.aten.reshape.default(view_1, [48, 256])
+
+        # No stacktrace found for following nodes
+        cat_default_23: "f32[384]" = self._frozen_param396
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:191 in forward, code: mixed_key_conv_attn_layer = self.key_conv_attn_layer(hidden_states.transpose(1, 2))
+        permute_3: "f32[1, 256, 48]" = torch.ops.aten.permute.default(view_1, [0, 2, 1])
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:126 in forward, code: x = self.depthwise(hidden_states)
+        convolution: "f32[1, 256, 48]" = torch.ops.aten.convolution.default(permute_3, arg11_1, None, [1], [4], [1], False, [0], 256);  permute_3 = arg11_1 = None
+
+        # No stacktrace found for following nodes
+        add_tensor_11: "f32[128]" = self._frozen_param384
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:127 in forward, code: x = self.pointwise(x)
+        convolution_default_11: "f32[1, 128, 48]" = torch.ops.aten.convolution.default(convolution, arg12_1, add_tensor_11, [1], [0], [1], False, [0], 1);  convolution = arg12_1 = add_tensor_11 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:194 in forward, code: mixed_query_layer = self.query(hidden_states)
+        permute_5: "f32[256, 128]" = self._frozen_param290
+        addmm_3: "f32[48, 128]" = torch.ops.aten.addmm.default(arg15_1, view_2, permute_5);  arg15_1 = permute_5 = None
+        view_7: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(addmm_3, [1, 48, 128]);  addmm_3 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:195 in forward, code: query_layer = mixed_query_layer.view(hidden_shape).transpose(1, 2)
+        view_8: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_7, [1, 48, -1, 64])
+        permute_6: "f32[1, 2, 48, 64]" = torch.ops.aten.permute.default(view_8, [0, 2, 1, 3]);  view_8 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:192 in forward, code: mixed_key_conv_attn_layer = mixed_key_conv_attn_layer.transpose(1, 2)
+        permute_9: "f32[1, 48, 128]" = torch.ops.aten.permute.default(convolution_default_11, [0, 2, 1]);  convolution_default_11 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:200 in forward, code: conv_attn_layer = torch.multiply(mixed_key_conv_attn_layer, mixed_query_layer)
+        mul_2: "f32[1, 48, 128]" = torch.ops.aten.mul.Tensor(permute_9, view_7);  permute_9 = view_7 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)
+        permute_10: "f32[128, 18]" = self._frozen_param291
+        view_11: "f32[48, 128]" = torch.ops.aten.reshape.default(mul_2, [48, 128]);  mul_2 = None
+        mm: "f32[48, 18]" = torch.ops.aten.mm.default(view_11, permute_10);  view_11 = permute_10 = None
+        view_12: "f32[1, 48, 18]" = torch.ops.aten.reshape.default(mm, [1, 48, 18]);  mm = None
+        add_7: "f32[1, 48, 18]" = torch.ops.aten.add.Tensor(view_12, arg17_1);  view_12 = arg17_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:203 in forward, code: conv_kernel_layer = torch.reshape(conv_kernel_layer, [-1, self.conv_kernel_size, 1])
+        view_13: "f32[96, 9, 1]" = torch.ops.aten.reshape.default(add_7, [-1, 9, 1]);  add_7 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:204 in forward, code: conv_kernel_layer = torch.softmax(conv_kernel_layer, dim=1)
+        amax: "f32[96, 1, 1]" = torch.ops.aten.amax.default(view_13, [1], True)
+        sub_1: "f32[96, 9, 1]" = torch.ops.aten.sub.Tensor(view_13, amax);  view_13 = amax = None
+        exp: "f32[96, 9, 1]" = torch.ops.aten.exp.default(sub_1);  sub_1 = None
+        sum_1: "f32[96, 1, 1]" = torch.ops.aten.sum.dim_IntList(exp, [1], True)
+        div: "f32[96, 9, 1]" = torch.ops.aten.div.Tensor(exp, sum_1);  exp = sum_1 = None
+
+        # No stacktrace found for following nodes
+        cat_default_22: "f32[256, 384]" = self._frozen_param397
+        addmm_default_11: "f32[48, 384]" = torch.ops.aten.addmm.default(cat_default_23, view_2, cat_default_22);  cat_default_23 = view_2 = cat_default_22 = None
+        split_with_sizes_default_11 = torch.ops.aten.split_with_sizes.default(addmm_default_11, [128, 128, 128], 1);  addmm_default_11 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:206 in forward, code: conv_out_layer = self.conv_out_layer(hidden_states)
+        getitem_83: "f32[48, 128]" = split_with_sizes_default_11[0]
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:188 in forward, code: mixed_key_layer = self.key(hidden_states)
+        getitem_84: "f32[48, 128]" = split_with_sizes_default_11[1]
+        view_3: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(getitem_84, [1, 48, 128]);  getitem_84 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:197 in forward, code: key_layer = mixed_key_layer.view(hidden_shape).transpose(1, 2)
+        view_9: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_3, [1, 48, -1, 64]);  view_3 = None
+        permute_7: "f32[1, 2, 48, 64]" = torch.ops.aten.permute.default(view_9, [0, 2, 1, 3]);  view_9 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:189 in forward, code: mixed_value_layer = self.value(hidden_states)
+        getitem_85: "f32[48, 128]" = split_with_sizes_default_11[2];  split_with_sizes_default_11 = None
+        view_5: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(getitem_85, [1, 48, 128]);  getitem_85 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:198 in forward, code: value_layer = mixed_value_layer.view(hidden_shape).transpose(1, 2)
+        view_10: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_5, [1, 48, -1, 64]);  view_5 = None
+        permute_8: "f32[1, 2, 48, 64]" = torch.ops.aten.permute.default(view_10, [0, 2, 1, 3]);  view_10 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:206 in forward, code: conv_out_layer = self.conv_out_layer(hidden_states)
+        view_15: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(getitem_83, [1, 48, 128]);  getitem_83 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:208 in forward, code: conv_out_layer = conv_out_layer.transpose(1, 2).contiguous().unsqueeze(-1)
+        permute_12: "f32[1, 128, 48]" = torch.ops.aten.permute.default(view_15, [0, 2, 1]);  view_15 = None
+        clone: "f32[1, 128, 48]" = torch.ops.aten.clone.default(permute_12, memory_format = torch.contiguous_format);  permute_12 = None
+        unsqueeze_9: "f32[1, 128, 48, 1]" = torch.ops.aten.unsqueeze.default(clone, -1);  clone = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:209 in forward, code: conv_out_layer = nn.functional.unfold(
+        iota_5: "i64[9]" = torch.ops.prims.iota.default(9, start = 0, step = 1, dtype = torch.int64, device = device(type='cuda', index=0), requires_grad = False)
+        unsqueeze_11: "i64[9, 1]" = torch.ops.aten.unsqueeze.default(iota_5, -1);  iota_5 = None
+        add_8: "i64[9, 48]" = torch.ops.aten.add.Tensor(unsqueeze_3, unsqueeze_11);  unsqueeze_3 = unsqueeze_11 = None
+        unsqueeze_12: "i64[1, 1]" = torch.ops.aten.unsqueeze.default(iota, 0)
+        unsqueeze_13: "i64[1, 1]" = torch.ops.aten.unsqueeze.default(iota, -1);  iota = None
+        add_9: "i64[1, 1]" = torch.ops.aten.add.Tensor(unsqueeze_12, unsqueeze_13);  unsqueeze_12 = unsqueeze_13 = None
+        constant_pad_nd: "f32[1, 128, 56, 1]" = torch.ops.aten.constant_pad_nd.default(unsqueeze_9, [0, 0, 4, 4], 0.0);  unsqueeze_9 = None
+        unsqueeze_14: "i64[9, 48, 1]" = torch.ops.aten.unsqueeze.default(add_8, -1);  add_8 = None
+        unsqueeze_15: "i64[9, 48, 1, 1]" = torch.ops.aten.unsqueeze.default(unsqueeze_14, -1);  unsqueeze_14 = None
+        index_1: "f32[1, 128, 9, 48, 1, 1]" = torch.ops.aten.index.Tensor(constant_pad_nd, [None, None, unsqueeze_15, add_9]);  constant_pad_nd = None
+        permute_13: "f32[1, 128, 9, 1, 48, 1]" = torch.ops.aten.permute.default(index_1, [0, 1, 2, 4, 3, 5]);  index_1 = None
+        view_17: "f32[1, 1152, 48]" = torch.ops.aten.reshape.default(permute_13, [1, 1152, 48]);  permute_13 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:216 in forward, code: conv_out_layer = conv_out_layer.transpose(1, 2).reshape(
+        permute_14: "f32[1, 48, 1152]" = torch.ops.aten.permute.default(view_17, [0, 2, 1]);  view_17 = None
+        view_18: "f32[1, 48, 128, 9]" = torch.ops.aten.reshape.default(permute_14, [1, 48, 128, 9]);  permute_14 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:219 in forward, code: conv_out_layer = torch.reshape(conv_out_layer, [-1, self.attention_head_size, self.conv_kernel_size])
+        clone_1: "f32[1, 48, 128, 9]" = torch.ops.aten.clone.default(view_18, memory_format = torch.contiguous_format);  view_18 = None
+        view_19: "f32[96, 64, 9]" = torch.ops.aten.reshape.default(clone_1, [96, 64, 9]);  clone_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:220 in forward, code: conv_out_layer = torch.matmul(conv_out_layer, conv_kernel_layer)
+        expand_2: "f32[96, 64, 9]" = torch.ops.aten.expand.default(view_19, [96, 64, 9]);  view_19 = None
+        expand_3: "f32[96, 9, 1]" = torch.ops.aten.expand.default(div, [96, 9, 1]);  div = None
+        bmm: "f32[96, 64, 1]" = torch.ops.aten.bmm.default(expand_2, expand_3);  expand_2 = expand_3 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:221 in forward, code: conv_out_layer = torch.reshape(conv_out_layer, [-1, self.all_head_size])
+        view_23: "f32[48, 128]" = torch.ops.aten.reshape.default(bmm, [-1, 128]);  bmm = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:224 in forward, code: attention_scores = torch.matmul(query_layer, key_layer.transpose(-1, -2))
+        permute_15: "f32[1, 2, 64, 48]" = torch.ops.aten.permute.default(permute_7, [0, 1, 3, 2]);  permute_7 = None
+        expand_4: "f32[1, 2, 48, 64]" = torch.ops.aten.expand.default(permute_6, [1, 2, 48, 64]);  permute_6 = None
+        view_24: "f32[2, 48, 64]" = torch.ops.aten.reshape.default(expand_4, [2, 48, 64]);  expand_4 = None
+        expand_5: "f32[1, 2, 64, 48]" = torch.ops.aten.expand.default(permute_15, [1, 2, 64, 48]);  permute_15 = None
+        view_25: "f32[2, 64, 48]" = torch.ops.aten.reshape.default(expand_5, [2, 64, 48]);  expand_5 = None
+        bmm_1: "f32[2, 48, 48]" = torch.ops.aten.bmm.default(view_24, view_25);  view_24 = view_25 = None
+        view_26: "f32[1, 2, 48, 48]" = torch.ops.aten.reshape.default(bmm_1, [1, 2, 48, 48]);  bmm_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:225 in forward, code: attention_scores = attention_scores / math.sqrt(self.attention_head_size)
+        div_1: "f32[1, 2, 48, 48]" = torch.ops.aten.div.Tensor(view_26, 8.0);  view_26 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:228 in forward, code: attention_scores = attention_scores + attention_mask
+        add_10: "f32[1, 2, 48, 48]" = torch.ops.aten.add.Tensor(div_1, where);  div_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:231 in forward, code: attention_probs = nn.functional.softmax(attention_scores, dim=-1)
+        amax_1: "f32[1, 2, 48, 1]" = torch.ops.aten.amax.default(add_10, [-1], True)
+        sub_2: "f32[1, 2, 48, 48]" = torch.ops.aten.sub.Tensor(add_10, amax_1);  add_10 = amax_1 = None
+        exp_1: "f32[1, 2, 48, 48]" = torch.ops.aten.exp.default(sub_2);  sub_2 = None
+        sum_2: "f32[1, 2, 48, 1]" = torch.ops.aten.sum.dim_IntList(exp_1, [-1], True)
+        div_2: "f32[1, 2, 48, 48]" = torch.ops.aten.div.Tensor(exp_1, sum_2);  exp_1 = sum_2 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:237 in forward, code: context_layer = torch.matmul(attention_probs, value_layer)
+        expand_6: "f32[1, 2, 48, 48]" = torch.ops.aten.expand.default(div_2, [1, 2, 48, 48]);  div_2 = None
+        view_27: "f32[2, 48, 48]" = torch.ops.aten.reshape.default(expand_6, [2, 48, 48]);  expand_6 = None
+        expand_7: "f32[1, 2, 48, 64]" = torch.ops.aten.expand.default(permute_8, [1, 2, 48, 64]);  permute_8 = None
+        view_28: "f32[2, 48, 64]" = torch.ops.aten.reshape.default(expand_7, [2, 48, 64]);  expand_7 = None
+        bmm_2: "f32[2, 48, 64]" = torch.ops.aten.bmm.default(view_27, view_28);  view_27 = view_28 = None
+        view_29: "f32[1, 2, 48, 64]" = torch.ops.aten.reshape.default(bmm_2, [1, 2, 48, 64]);  bmm_2 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:238 in forward, code: context_layer = context_layer.permute(0, 2, 1, 3).contiguous()
+        permute_16: "f32[1, 48, 2, 64]" = torch.ops.aten.permute.default(view_29, [0, 2, 1, 3]);  view_29 = None
+        clone_2: "f32[1, 48, 2, 64]" = torch.ops.aten.clone.default(permute_16, memory_format = torch.contiguous_format);  permute_16 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:240 in forward, code: conv_out = torch.reshape(
+        view_30: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_23, [1, -1, 2, 64]);  view_23 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:243 in forward, code: context_layer = torch.cat([context_layer, conv_out], 2)
+        cat: "f32[1, 48, 4, 64]" = torch.ops.aten.cat.default([clone_2, view_30], 2);  clone_2 = view_30 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:249 in forward, code: context_layer = context_layer.view(*new_context_layer_shape)
+        view_31: "f32[1, 48, 256]" = torch.ops.aten.reshape.default(cat, [1, 48, 256]);  cat = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:262 in forward, code: hidden_states = self.dense(hidden_states)
+        view_32: "f32[48, 256]" = torch.ops.aten.reshape.default(view_31, [48, 256]);  view_31 = None
+        permute_17: "f32[256, 256]" = self._frozen_param293
+        addmm_5: "f32[48, 256]" = torch.ops.aten.addmm.default(arg21_1, view_32, permute_17);  arg21_1 = view_32 = permute_17 = None
+        view_33: "f32[1, 48, 256]" = torch.ops.aten.reshape.default(addmm_5, [1, 48, 256]);  addmm_5 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:264 in forward, code: hidden_states = self.LayerNorm(hidden_states + input_tensor)
+        add_11: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(view_33, view_1);  view_33 = view_1 = None
+        var_mean_1 = torch.ops.aten.var_mean.correction(add_11, [2], correction = 0, keepdim = True)
+        getitem_2: "f32[1, 48, 1]" = var_mean_1[0]
+        getitem_3: "f32[1, 48, 1]" = var_mean_1[1];  var_mean_1 = None
+        add_12: "f32[1, 48, 1]" = torch.ops.aten.add.Tensor(getitem_2, 1e-12);  getitem_2 = None
+        rsqrt_1: "f32[1, 48, 1]" = torch.ops.aten.rsqrt.default(add_12);  add_12 = None
+        sub_3: "f32[1, 48, 256]" = torch.ops.aten.sub.Tensor(add_11, getitem_3);  add_11 = getitem_3 = None
+        mul_3: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(sub_3, rsqrt_1);  sub_3 = rsqrt_1 = None
+        mul_4: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(mul_3, arg22_1);  mul_3 = arg22_1 = None
+        add_13: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(mul_4, arg23_1);  mul_4 = arg23_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:328 in forward, code: hidden_states = self.dense(hidden_states)
+        view_34: "f32[48, 256]" = torch.ops.aten.reshape.default(add_13, [48, 256])
+        permute_18: "f32[256, 1024]" = self._frozen_param294
+        addmm_6: "f32[48, 1024]" = torch.ops.aten.addmm.default(arg25_1, view_34, permute_18);  arg25_1 = view_34 = permute_18 = None
+        view_35: "f32[1, 48, 1024]" = torch.ops.aten.reshape.default(addmm_6, [1, 48, 1024]);  addmm_6 = None
+
+        # File: /workspace/work/model/deps/transformers/activations.py:89 in forward, code: return self.act(input)
+        mul_5: "f32[1, 48, 1024]" = torch.ops.aten.mul.Tensor(view_35, 0.5)
+        mul_6: "f32[1, 48, 1024]" = torch.ops.aten.mul.Tensor(view_35, 0.7071067811865476);  view_35 = None
+        erf: "f32[1, 48, 1024]" = torch.ops.aten.erf.default(mul_6);  mul_6 = None
+        add_14: "f32[1, 48, 1024]" = torch.ops.aten.add.Tensor(erf, 1);  erf = None
+        mul_7: "f32[1, 48, 1024]" = torch.ops.aten.mul.Tensor(mul_5, add_14);  mul_5 = add_14 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:346 in forward, code: hidden_states = self.dense(hidden_states)
+        view_36: "f32[48, 1024]" = torch.ops.aten.reshape.default(mul_7, [48, 1024]);  mul_7 = None
+        permute_19: "f32[1024, 256]" = self._frozen_param295
+        addmm_7: "f32[48, 256]" = torch.ops.aten.addmm.default(arg27_1, view_36, permute_19);  arg27_1 = view_36 = permute_19 = None
+        view_37: "f32[1, 48, 256]" = torch.ops.aten.reshape.default(addmm_7, [1, 48, 256]);  addmm_7 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:348 in forward, code: hidden_states = self.LayerNorm(hidden_states + input_tensor)
+        add_15: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(view_37, add_13);  view_37 = add_13 = None
+        var_mean_2 = torch.ops.aten.var_mean.correction(add_15, [2], correction = 0, keepdim = True)
+        getitem_4: "f32[1, 48, 1]" = var_mean_2[0]
+        getitem_5: "f32[1, 48, 1]" = var_mean_2[1];  var_mean_2 = None
+        add_16: "f32[1, 48, 1]" = torch.ops.aten.add.Tensor(getitem_4, 1e-12);  getitem_4 = None
+        rsqrt_2: "f32[1, 48, 1]" = torch.ops.aten.rsqrt.default(add_16);  add_16 = None
+        sub_4: "f32[1, 48, 256]" = torch.ops.aten.sub.Tensor(add_15, getitem_5);  add_15 = getitem_5 = None
+        mul_8: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(sub_4, rsqrt_2);  sub_4 = rsqrt_2 = None
+        mul_9: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(mul_8, arg28_1);  mul_8 = arg28_1 = None
+        add_17: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(mul_9, arg29_1);  mul_9 = arg29_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:188 in forward, code: mixed_key_layer = self.key(hidden_states)
+        view_38: "f32[48, 256]" = torch.ops.aten.reshape.default(add_17, [48, 256])
+
+        # No stacktrace found for following nodes
+        cat_default_21: "f32[384]" = self._frozen_param398
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:191 in forward, code: mixed_key_conv_attn_layer = self.key_conv_attn_layer(hidden_states.transpose(1, 2))
+        permute_22: "f32[1, 256, 48]" = torch.ops.aten.permute.default(add_17, [0, 2, 1])
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:126 in forward, code: x = self.depthwise(hidden_states)
+        convolution_2: "f32[1, 256, 48]" = torch.ops.aten.convolution.default(permute_22, arg34_1, None, [1], [4], [1], False, [0], 256);  permute_22 = arg34_1 = None
+
+        # No stacktrace found for following nodes
+        add_tensor_10: "f32[128]" = self._frozen_param385
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:127 in forward, code: x = self.pointwise(x)
+        convolution_default_10: "f32[1, 128, 48]" = torch.ops.aten.convolution.default(convolution_2, arg35_1, add_tensor_10, [1], [0], [1], False, [0], 1);  convolution_2 = arg35_1 = add_tensor_10 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:194 in forward, code: mixed_query_layer = self.query(hidden_states)
+        permute_24: "f32[256, 128]" = self._frozen_param298
+        addmm_10: "f32[48, 128]" = torch.ops.aten.addmm.default(arg38_1, view_38, permute_24);  arg38_1 = permute_24 = None
+        view_43: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(addmm_10, [1, 48, 128]);  addmm_10 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:195 in forward, code: query_layer = mixed_query_layer.view(hidden_shape).transpose(1, 2)
+        view_44: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_43, [1, 48, -1, 64])
+        permute_25: "f32[1, 2, 48, 64]" = torch.ops.aten.permute.default(view_44, [0, 2, 1, 3]);  view_44 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:192 in forward, code: mixed_key_conv_attn_layer = mixed_key_conv_attn_layer.transpose(1, 2)
+        permute_28: "f32[1, 48, 128]" = torch.ops.aten.permute.default(convolution_default_10, [0, 2, 1]);  convolution_default_10 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:200 in forward, code: conv_attn_layer = torch.multiply(mixed_key_conv_attn_layer, mixed_query_layer)
+        mul_10: "f32[1, 48, 128]" = torch.ops.aten.mul.Tensor(permute_28, view_43);  permute_28 = view_43 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)
+        permute_29: "f32[128, 18]" = self._frozen_param299
+        view_47: "f32[48, 128]" = torch.ops.aten.reshape.default(mul_10, [48, 128]);  mul_10 = None
+        mm_1: "f32[48, 18]" = torch.ops.aten.mm.default(view_47, permute_29);  view_47 = permute_29 = None
+        view_48: "f32[1, 48, 18]" = torch.ops.aten.reshape.default(mm_1, [1, 48, 18]);  mm_1 = None
+        add_19: "f32[1, 48, 18]" = torch.ops.aten.add.Tensor(view_48, arg40_1);  view_48 = arg40_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:203 in forward, code: conv_kernel_layer = torch.reshape(conv_kernel_layer, [-1, self.conv_kernel_size, 1])
+        view_49: "f32[96, 9, 1]" = torch.ops.aten.reshape.default(add_19, [-1, 9, 1]);  add_19 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:204 in forward, code: conv_kernel_layer = torch.softmax(conv_kernel_layer, dim=1)
+        amax_2: "f32[96, 1, 1]" = torch.ops.aten.amax.default(view_49, [1], True)
+        sub_5: "f32[96, 9, 1]" = torch.ops.aten.sub.Tensor(view_49, amax_2);  view_49 = amax_2 = None
+        exp_2: "f32[96, 9, 1]" = torch.ops.aten.exp.default(sub_5);  sub_5 = None
+        sum_3: "f32[96, 1, 1]" = torch.ops.aten.sum.dim_IntList(exp_2, [1], True)
+        div_3: "f32[96, 9, 1]" = torch.ops.aten.div.Tensor(exp_2, sum_3);  exp_2 = sum_3 = None
+
+        # No stacktrace found for following nodes
+        cat_default_20: "f32[256, 384]" = self._frozen_param399
+        addmm_default_10: "f32[48, 384]" = torch.ops.aten.addmm.default(cat_default_21, view_38, cat_default_20);  cat_default_21 = view_38 = cat_default_20 = None
+        split_with_sizes_default_10 = torch.ops.aten.split_with_sizes.default(addmm_default_10, [128, 128, 128], 1);  addmm_default_10 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:206 in forward, code: conv_out_layer = self.conv_out_layer(hidden_states)
+        getitem_80: "f32[48, 128]" = split_with_sizes_default_10[0]
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:188 in forward, code: mixed_key_layer = self.key(hidden_states)
+        getitem_81: "f32[48, 128]" = split_with_sizes_default_10[1]
+        view_39: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(getitem_81, [1, 48, 128]);  getitem_81 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:197 in forward, code: key_layer = mixed_key_layer.view(hidden_shape).transpose(1, 2)
+        view_45: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_39, [1, 48, -1, 64]);  view_39 = None
+        permute_26: "f32[1, 2, 48, 64]" = torch.ops.aten.permute.default(view_45, [0, 2, 1, 3]);  view_45 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:189 in forward, code: mixed_value_layer = self.value(hidden_states)
+        getitem_82: "f32[48, 128]" = split_with_sizes_default_10[2];  split_with_sizes_default_10 = None
+        view_41: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(getitem_82, [1, 48, 128]);  getitem_82 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:198 in forward, code: value_layer = mixed_value_layer.view(hidden_shape).transpose(1, 2)
+        view_46: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_41, [1, 48, -1, 64]);  view_41 = None
+        permute_27: "f32[1, 2, 48, 64]" = torch.ops.aten.permute.default(view_46, [0, 2, 1, 3]);  view_46 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:206 in forward, code: conv_out_layer = self.conv_out_layer(hidden_states)
+        view_51: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(getitem_80, [1, 48, 128]);  getitem_80 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:208 in forward, code: conv_out_layer = conv_out_layer.transpose(1, 2).contiguous().unsqueeze(-1)
+        permute_31: "f32[1, 128, 48]" = torch.ops.aten.permute.default(view_51, [0, 2, 1]);  view_51 = None
+        clone_3: "f32[1, 128, 48]" = torch.ops.aten.clone.default(permute_31, memory_format = torch.contiguous_format);  permute_31 = None
+        unsqueeze_16: "f32[1, 128, 48, 1]" = torch.ops.aten.unsqueeze.default(clone_3, -1);  clone_3 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:209 in forward, code: conv_out_layer = nn.functional.unfold(
+        constant_pad_nd_1: "f32[1, 128, 56, 1]" = torch.ops.aten.constant_pad_nd.default(unsqueeze_16, [0, 0, 4, 4], 0.0);  unsqueeze_16 = None
+        index_2: "f32[1, 128, 9, 48, 1, 1]" = torch.ops.aten.index.Tensor(constant_pad_nd_1, [None, None, unsqueeze_15, add_9]);  constant_pad_nd_1 = None
+        permute_32: "f32[1, 128, 9, 1, 48, 1]" = torch.ops.aten.permute.default(index_2, [0, 1, 2, 4, 3, 5]);  index_2 = None
+        view_53: "f32[1, 1152, 48]" = torch.ops.aten.reshape.default(permute_32, [1, 1152, 48]);  permute_32 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:216 in forward, code: conv_out_layer = conv_out_layer.transpose(1, 2).reshape(
+        permute_33: "f32[1, 48, 1152]" = torch.ops.aten.permute.default(view_53, [0, 2, 1]);  view_53 = None
+        view_54: "f32[1, 48, 128, 9]" = torch.ops.aten.reshape.default(permute_33, [1, 48, 128, 9]);  permute_33 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:219 in forward, code: conv_out_layer = torch.reshape(conv_out_layer, [-1, self.attention_head_size, self.conv_kernel_size])
+        clone_4: "f32[1, 48, 128, 9]" = torch.ops.aten.clone.default(view_54, memory_format = torch.contiguous_format);  view_54 = None
+        view_55: "f32[96, 64, 9]" = torch.ops.aten.reshape.default(clone_4, [96, 64, 9]);  clone_4 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:220 in forward, code: conv_out_layer = torch.matmul(conv_out_layer, conv_kernel_layer)
+        expand_8: "f32[96, 64, 9]" = torch.ops.aten.expand.default(view_55, [96, 64, 9]);  view_55 = None
+        expand_9: "f32[96, 9, 1]" = torch.ops.aten.expand.default(div_3, [96, 9, 1]);  div_3 = None
+        bmm_3: "f32[96, 64, 1]" = torch.ops.aten.bmm.default(expand_8, expand_9);  expand_8 = expand_9 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:221 in forward, code: conv_out_layer = torch.reshape(conv_out_layer, [-1, self.all_head_size])
+        view_59: "f32[48, 128]" = torch.ops.aten.reshape.default(bmm_3, [-1, 128]);  bmm_3 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:224 in forward, code: attention_scores = torch.matmul(query_layer, key_layer.transpose(-1, -2))
+        permute_34: "f32[1, 2, 64, 48]" = torch.ops.aten.permute.default(permute_26, [0, 1, 3, 2]);  permute_26 = None
+        expand_10: "f32[1, 2, 48, 64]" = torch.ops.aten.expand.default(permute_25, [1, 2, 48, 64]);  permute_25 = None
+        view_60: "f32[2, 48, 64]" = torch.ops.aten.reshape.default(expand_10, [2, 48, 64]);  expand_10 = None
+        expand_11: "f32[1, 2, 64, 48]" = torch.ops.aten.expand.default(permute_34, [1, 2, 64, 48]);  permute_34 = None
+        view_61: "f32[2, 64, 48]" = torch.ops.aten.reshape.default(expand_11, [2, 64, 48]);  expand_11 = None
+        bmm_4: "f32[2, 48, 48]" = torch.ops.aten.bmm.default(view_60, view_61);  view_60 = view_61 = None
+        view_62: "f32[1, 2, 48, 48]" = torch.ops.aten.reshape.default(bmm_4, [1, 2, 48, 48]);  bmm_4 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:225 in forward, code: attention_scores = attention_scores / math.sqrt(self.attention_head_size)
+        div_4: "f32[1, 2, 48, 48]" = torch.ops.aten.div.Tensor(view_62, 8.0);  view_62 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:228 in forward, code: attention_scores = attention_scores + attention_mask
+        add_22: "f32[1, 2, 48, 48]" = torch.ops.aten.add.Tensor(div_4, where);  div_4 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:231 in forward, code: attention_probs = nn.functional.softmax(attention_scores, dim=-1)
+        amax_3: "f32[1, 2, 48, 1]" = torch.ops.aten.amax.default(add_22, [-1], True)
+        sub_6: "f32[1, 2, 48, 48]" = torch.ops.aten.sub.Tensor(add_22, amax_3);  add_22 = amax_3 = None
+        exp_3: "f32[1, 2, 48, 48]" = torch.ops.aten.exp.default(sub_6);  sub_6 = None
+        sum_4: "f32[1, 2, 48, 1]" = torch.ops.aten.sum.dim_IntList(exp_3, [-1], True)
+        div_5: "f32[1, 2, 48, 48]" = torch.ops.aten.div.Tensor(exp_3, sum_4);  exp_3 = sum_4 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:237 in forward, code: context_layer = torch.matmul(attention_probs, value_layer)
+        expand_12: "f32[1, 2, 48, 48]" = torch.ops.aten.expand.default(div_5, [1, 2, 48, 48]);  div_5 = None
+        view_63: "f32[2, 48, 48]" = torch.ops.aten.reshape.default(expand_12, [2, 48, 48]);  expand_12 = None
+        expand_13: "f32[1, 2, 48, 64]" = torch.ops.aten.expand.default(permute_27, [1, 2, 48, 64]);  permute_27 = None
+        view_64: "f32[2, 48, 64]" = torch.ops.aten.reshape.default(expand_13, [2, 48, 64]);  expand_13 = None
+        bmm_5: "f32[2, 48, 64]" = torch.ops.aten.bmm.default(view_63, view_64);  view_63 = view_64 = None
+        view_65: "f32[1, 2, 48, 64]" = torch.ops.aten.reshape.default(bmm_5, [1, 2, 48, 64]);  bmm_5 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:238 in forward, code: context_layer = context_layer.permute(0, 2, 1, 3).contiguous()
+        permute_35: "f32[1, 48, 2, 64]" = torch.ops.aten.permute.default(view_65, [0, 2, 1, 3]);  view_65 = None
+        clone_5: "f32[1, 48, 2, 64]" = torch.ops.aten.clone.default(permute_35, memory_format = torch.contiguous_format);  permute_35 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:240 in forward, code: conv_out = torch.reshape(
+        view_66: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_59, [1, -1, 2, 64]);  view_59 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:243 in forward, code: context_layer = torch.cat([context_layer, conv_out], 2)
+        cat_1: "f32[1, 48, 4, 64]" = torch.ops.aten.cat.default([clone_5, view_66], 2);  clone_5 = view_66 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:249 in forward, code: context_layer = context_layer.view(*new_context_layer_shape)
+        view_67: "f32[1, 48, 256]" = torch.ops.aten.reshape.default(cat_1, [1, 48, 256]);  cat_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:262 in forward, code: hidden_states = self.dense(hidden_states)
+        view_68: "f32[48, 256]" = torch.ops.aten.reshape.default(view_67, [48, 256]);  view_67 = None
+        permute_36: "f32[256, 256]" = self._frozen_param301
+        addmm_12: "f32[48, 256]" = torch.ops.aten.addmm.default(arg44_1, view_68, permute_36);  arg44_1 = view_68 = permute_36 = None
+        view_69: "f32[1, 48, 256]" = torch.ops.aten.reshape.default(addmm_12, [1, 48, 256]);  addmm_12 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:264 in forward, code: hidden_states = self.LayerNorm(hidden_states + input_tensor)
+        add_23: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(view_69, add_17);  view_69 = add_17 = None
+        var_mean_3 = torch.ops.aten.var_mean.correction(add_23, [2], correction = 0, keepdim = True)
+        getitem_6: "f32[1, 48, 1]" = var_mean_3[0]
+        getitem_7: "f32[1, 48, 1]" = var_mean_3[1];  var_mean_3 = None
+        add_24: "f32[1, 48, 1]" = torch.ops.aten.add.Tensor(getitem_6, 1e-12);  getitem_6 = None
+        rsqrt_3: "f32[1, 48, 1]" = torch.ops.aten.rsqrt.default(add_24);  add_24 = None
+        sub_7: "f32[1, 48, 256]" = torch.ops.aten.sub.Tensor(add_23, getitem_7);  add_23 = getitem_7 = None
+        mul_11: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(sub_7, rsqrt_3);  sub_7 = rsqrt_3 = None
+        mul_12: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(mul_11, arg45_1);  mul_11 = arg45_1 = None
+        add_25: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(mul_12, arg46_1);  mul_12 = arg46_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:328 in forward, code: hidden_states = self.dense(hidden_states)
+        view_70: "f32[48, 256]" = torch.ops.aten.reshape.default(add_25, [48, 256])
+        permute_37: "f32[256, 1024]" = self._frozen_param302
+        addmm_13: "f32[48, 1024]" = torch.ops.aten.addmm.default(arg48_1, view_70, permute_37);  arg48_1 = view_70 = permute_37 = None
+        view_71: "f32[1, 48, 1024]" = torch.ops.aten.reshape.default(addmm_13, [1, 48, 1024]);  addmm_13 = None
+
+        # File: /workspace/work/model/deps/transformers/activations.py:89 in forward, code: return self.act(input)
+        mul_13: "f32[1, 48, 1024]" = torch.ops.aten.mul.Tensor(view_71, 0.5)
+        mul_14: "f32[1, 48, 1024]" = torch.ops.aten.mul.Tensor(view_71, 0.7071067811865476);  view_71 = None
+        erf_1: "f32[1, 48, 1024]" = torch.ops.aten.erf.default(mul_14);  mul_14 = None
+        add_26: "f32[1, 48, 1024]" = torch.ops.aten.add.Tensor(erf_1, 1);  erf_1 = None
+        mul_15: "f32[1, 48, 1024]" = torch.ops.aten.mul.Tensor(mul_13, add_26);  mul_13 = add_26 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:346 in forward, code: hidden_states = self.dense(hidden_states)
+        view_72: "f32[48, 1024]" = torch.ops.aten.reshape.default(mul_15, [48, 1024]);  mul_15 = None
+        permute_38: "f32[1024, 256]" = self._frozen_param303
+        addmm_14: "f32[48, 256]" = torch.ops.aten.addmm.default(arg50_1, view_72, permute_38);  arg50_1 = view_72 = permute_38 = None
+        view_73: "f32[1, 48, 256]" = torch.ops.aten.reshape.default(addmm_14, [1, 48, 256]);  addmm_14 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:348 in forward, code: hidden_states = self.LayerNorm(hidden_states + input_tensor)
+        add_27: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(view_73, add_25);  view_73 = add_25 = None
+        var_mean_4 = torch.ops.aten.var_mean.correction(add_27, [2], correction = 0, keepdim = True)
+        getitem_8: "f32[1, 48, 1]" = var_mean_4[0]
+        getitem_9: "f32[1, 48, 1]" = var_mean_4[1];  var_mean_4 = None
+        add_28: "f32[1, 48, 1]" = torch.ops.aten.add.Tensor(getitem_8, 1e-12);  getitem_8 = None
+        rsqrt_4: "f32[1, 48, 1]" = torch.ops.aten.rsqrt.default(add_28);  add_28 = None
+        sub_8: "f32[1, 48, 256]" = torch.ops.aten.sub.Tensor(add_27, getitem_9);  add_27 = getitem_9 = None
+        mul_16: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(sub_8, rsqrt_4);  sub_8 = rsqrt_4 = None
+        mul_17: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(mul_16, arg51_1);  mul_16 = arg51_1 = None
+        add_29: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(mul_17, arg52_1);  mul_17 = arg52_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:188 in forward, code: mixed_key_layer = self.key(hidden_states)
+        view_74: "f32[48, 256]" = torch.ops.aten.reshape.default(add_29, [48, 256])
+
+        # No stacktrace found for following nodes
+        cat_default_19: "f32[384]" = self._frozen_param400
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:191 in forward, code: mixed_key_conv_attn_layer = self.key_conv_attn_layer(hidden_states.transpose(1, 2))
+        permute_41: "f32[1, 256, 48]" = torch.ops.aten.permute.default(add_29, [0, 2, 1])
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:126 in forward, code: x = self.depthwise(hidden_states)
+        convolution_4: "f32[1, 256, 48]" = torch.ops.aten.convolution.default(permute_41, arg57_1, None, [1], [4], [1], False, [0], 256);  permute_41 = arg57_1 = None
+
+        # No stacktrace found for following nodes
+        add_tensor_9: "f32[128]" = self._frozen_param386
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:127 in forward, code: x = self.pointwise(x)
+        convolution_default_9: "f32[1, 128, 48]" = torch.ops.aten.convolution.default(convolution_4, arg58_1, add_tensor_9, [1], [0], [1], False, [0], 1);  convolution_4 = arg58_1 = add_tensor_9 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:194 in forward, code: mixed_query_layer = self.query(hidden_states)
+        permute_43: "f32[256, 128]" = self._frozen_param306
+        addmm_17: "f32[48, 128]" = torch.ops.aten.addmm.default(arg61_1, view_74, permute_43);  arg61_1 = permute_43 = None
+        view_79: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(addmm_17, [1, 48, 128]);  addmm_17 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:195 in forward, code: query_layer = mixed_query_layer.view(hidden_shape).transpose(1, 2)
+        view_80: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_79, [1, 48, -1, 64])
+        permute_44: "f32[1, 2, 48, 64]" = torch.ops.aten.permute.default(view_80, [0, 2, 1, 3]);  view_80 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:192 in forward, code: mixed_key_conv_attn_layer = mixed_key_conv_attn_layer.transpose(1, 2)
+        permute_47: "f32[1, 48, 128]" = torch.ops.aten.permute.default(convolution_default_9, [0, 2, 1]);  convolution_default_9 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:200 in forward, code: conv_attn_layer = torch.multiply(mixed_key_conv_attn_layer, mixed_query_layer)
+        mul_18: "f32[1, 48, 128]" = torch.ops.aten.mul.Tensor(permute_47, view_79);  permute_47 = view_79 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)
+        permute_48: "f32[128, 18]" = self._frozen_param307
+        view_83: "f32[48, 128]" = torch.ops.aten.reshape.default(mul_18, [48, 128]);  mul_18 = None
+        mm_2: "f32[48, 18]" = torch.ops.aten.mm.default(view_83, permute_48);  view_83 = permute_48 = None
+        view_84: "f32[1, 48, 18]" = torch.ops.aten.reshape.default(mm_2, [1, 48, 18]);  mm_2 = None
+        add_31: "f32[1, 48, 18]" = torch.ops.aten.add.Tensor(view_84, arg63_1);  view_84 = arg63_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:203 in forward, code: conv_kernel_layer = torch.reshape(conv_kernel_layer, [-1, self.conv_kernel_size, 1])
+        view_85: "f32[96, 9, 1]" = torch.ops.aten.reshape.default(add_31, [-1, 9, 1]);  add_31 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:204 in forward, code: conv_kernel_layer = torch.softmax(conv_kernel_layer, dim=1)
+        amax_4: "f32[96, 1, 1]" = torch.ops.aten.amax.default(view_85, [1], True)
+        sub_9: "f32[96, 9, 1]" = torch.ops.aten.sub.Tensor(view_85, amax_4);  view_85 = amax_4 = None
+        exp_4: "f32[96, 9, 1]" = torch.ops.aten.exp.default(sub_9);  sub_9 = None
+        sum_5: "f32[96, 1, 1]" = torch.ops.aten.sum.dim_IntList(exp_4, [1], True)
+        div_6: "f32[96, 9, 1]" = torch.ops.aten.div.Tensor(exp_4, sum_5);  exp_4 = sum_5 = None
+
+        # No stacktrace found for following nodes
+        cat_default_18: "f32[256, 384]" = self._frozen_param401
+        addmm_default_9: "f32[48, 384]" = torch.ops.aten.addmm.default(cat_default_19, view_74, cat_default_18);  cat_default_19 = view_74 = cat_default_18 = None
+        split_with_sizes_default_9 = torch.ops.aten.split_with_sizes.default(addmm_default_9, [128, 128, 128], 1);  addmm_default_9 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:206 in forward, code: conv_out_layer = self.conv_out_layer(hidden_states)
+        getitem_77: "f32[48, 128]" = split_with_sizes_default_9[0]
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:188 in forward, code: mixed_key_layer = self.key(hidden_states)
+        getitem_78: "f32[48, 128]" = split_with_sizes_default_9[1]
+        view_75: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(getitem_78, [1, 48, 128]);  getitem_78 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:197 in forward, code: key_layer = mixed_key_layer.view(hidden_shape).transpose(1, 2)
+        view_81: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_75, [1, 48, -1, 64]);  view_75 = None
+        permute_45: "f32[1, 2, 48, 64]" = torch.ops.aten.permute.default(view_81, [0, 2, 1, 3]);  view_81 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:189 in forward, code: mixed_value_layer = self.value(hidden_states)
+        getitem_79: "f32[48, 128]" = split_with_sizes_default_9[2];  split_with_sizes_default_9 = None
+        view_77: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(getitem_79, [1, 48, 128]);  getitem_79 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:198 in forward, code: value_layer = mixed_value_layer.view(hidden_shape).transpose(1, 2)
+        view_82: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_77, [1, 48, -1, 64]);  view_77 = None
+        permute_46: "f32[1, 2, 48, 64]" = torch.ops.aten.permute.default(view_82, [0, 2, 1, 3]);  view_82 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:206 in forward, code: conv_out_layer = self.conv_out_layer(hidden_states)
+        view_87: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(getitem_77, [1, 48, 128]);  getitem_77 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:208 in forward, code: conv_out_layer = conv_out_layer.transpose(1, 2).contiguous().unsqueeze(-1)
+        permute_50: "f32[1, 128, 48]" = torch.ops.aten.permute.default(view_87, [0, 2, 1]);  view_87 = None
+        clone_6: "f32[1, 128, 48]" = torch.ops.aten.clone.default(permute_50, memory_format = torch.contiguous_format);  permute_50 = None
+        unsqueeze_23: "f32[1, 128, 48, 1]" = torch.ops.aten.unsqueeze.default(clone_6, -1);  clone_6 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:209 in forward, code: conv_out_layer = nn.functional.unfold(
+        constant_pad_nd_2: "f32[1, 128, 56, 1]" = torch.ops.aten.constant_pad_nd.default(unsqueeze_23, [0, 0, 4, 4], 0.0);  unsqueeze_23 = None
+        index_3: "f32[1, 128, 9, 48, 1, 1]" = torch.ops.aten.index.Tensor(constant_pad_nd_2, [None, None, unsqueeze_15, add_9]);  constant_pad_nd_2 = None
+        permute_51: "f32[1, 128, 9, 1, 48, 1]" = torch.ops.aten.permute.default(index_3, [0, 1, 2, 4, 3, 5]);  index_3 = None
+        view_89: "f32[1, 1152, 48]" = torch.ops.aten.reshape.default(permute_51, [1, 1152, 48]);  permute_51 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:216 in forward, code: conv_out_layer = conv_out_layer.transpose(1, 2).reshape(
+        permute_52: "f32[1, 48, 1152]" = torch.ops.aten.permute.default(view_89, [0, 2, 1]);  view_89 = None
+        view_90: "f32[1, 48, 128, 9]" = torch.ops.aten.reshape.default(permute_52, [1, 48, 128, 9]);  permute_52 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:219 in forward, code: conv_out_layer = torch.reshape(conv_out_layer, [-1, self.attention_head_size, self.conv_kernel_size])
+        clone_7: "f32[1, 48, 128, 9]" = torch.ops.aten.clone.default(view_90, memory_format = torch.contiguous_format);  view_90 = None
+        view_91: "f32[96, 64, 9]" = torch.ops.aten.reshape.default(clone_7, [96, 64, 9]);  clone_7 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:220 in forward, code: conv_out_layer = torch.matmul(conv_out_layer, conv_kernel_layer)
+        expand_14: "f32[96, 64, 9]" = torch.ops.aten.expand.default(view_91, [96, 64, 9]);  view_91 = None
+        expand_15: "f32[96, 9, 1]" = torch.ops.aten.expand.default(div_6, [96, 9, 1]);  div_6 = None
+        bmm_6: "f32[96, 64, 1]" = torch.ops.aten.bmm.default(expand_14, expand_15);  expand_14 = expand_15 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:221 in forward, code: conv_out_layer = torch.reshape(conv_out_layer, [-1, self.all_head_size])
+        view_95: "f32[48, 128]" = torch.ops.aten.reshape.default(bmm_6, [-1, 128]);  bmm_6 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:224 in forward, code: attention_scores = torch.matmul(query_layer, key_layer.transpose(-1, -2))
+        permute_53: "f32[1, 2, 64, 48]" = torch.ops.aten.permute.default(permute_45, [0, 1, 3, 2]);  permute_45 = None
+        expand_16: "f32[1, 2, 48, 64]" = torch.ops.aten.expand.default(permute_44, [1, 2, 48, 64]);  permute_44 = None
+        view_96: "f32[2, 48, 64]" = torch.ops.aten.reshape.default(expand_16, [2, 48, 64]);  expand_16 = None
+        expand_17: "f32[1, 2, 64, 48]" = torch.ops.aten.expand.default(permute_53, [1, 2, 64, 48]);  permute_53 = None
+        view_97: "f32[2, 64, 48]" = torch.ops.aten.reshape.default(expand_17, [2, 64, 48]);  expand_17 = None
+        bmm_7: "f32[2, 48, 48]" = torch.ops.aten.bmm.default(view_96, view_97);  view_96 = view_97 = None
+        view_98: "f32[1, 2, 48, 48]" = torch.ops.aten.reshape.default(bmm_7, [1, 2, 48, 48]);  bmm_7 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:225 in forward, code: attention_scores = attention_scores / math.sqrt(self.attention_head_size)
+        div_7: "f32[1, 2, 48, 48]" = torch.ops.aten.div.Tensor(view_98, 8.0);  view_98 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:228 in forward, code: attention_scores = attention_scores + attention_mask
+        add_34: "f32[1, 2, 48, 48]" = torch.ops.aten.add.Tensor(div_7, where);  div_7 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:231 in forward, code: attention_probs = nn.functional.softmax(attention_scores, dim=-1)
+        amax_5: "f32[1, 2, 48, 1]" = torch.ops.aten.amax.default(add_34, [-1], True)
+        sub_10: "f32[1, 2, 48, 48]" = torch.ops.aten.sub.Tensor(add_34, amax_5);  add_34 = amax_5 = None
+        exp_5: "f32[1, 2, 48, 48]" = torch.ops.aten.exp.default(sub_10);  sub_10 = None
+        sum_6: "f32[1, 2, 48, 1]" = torch.ops.aten.sum.dim_IntList(exp_5, [-1], True)
+        div_8: "f32[1, 2, 48, 48]" = torch.ops.aten.div.Tensor(exp_5, sum_6);  exp_5 = sum_6 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:237 in forward, code: context_layer = torch.matmul(attention_probs, value_layer)
+        expand_18: "f32[1, 2, 48, 48]" = torch.ops.aten.expand.default(div_8, [1, 2, 48, 48]);  div_8 = None
+        view_99: "f32[2, 48, 48]" = torch.ops.aten.reshape.default(expand_18, [2, 48, 48]);  expand_18 = None
+        expand_19: "f32[1, 2, 48, 64]" = torch.ops.aten.expand.default(permute_46, [1, 2, 48, 64]);  permute_46 = None
+        view_100: "f32[2, 48, 64]" = torch.ops.aten.reshape.default(expand_19, [2, 48, 64]);  expand_19 = None
+        bmm_8: "f32[2, 48, 64]" = torch.ops.aten.bmm.default(view_99, view_100);  view_99 = view_100 = None
+        view_101: "f32[1, 2, 48, 64]" = torch.ops.aten.reshape.default(bmm_8, [1, 2, 48, 64]);  bmm_8 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:238 in forward, code: context_layer = context_layer.permute(0, 2, 1, 3).contiguous()
+        permute_54: "f32[1, 48, 2, 64]" = torch.ops.aten.permute.default(view_101, [0, 2, 1, 3]);  view_101 = None
+        clone_8: "f32[1, 48, 2, 64]" = torch.ops.aten.clone.default(permute_54, memory_format = torch.contiguous_format);  permute_54 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:240 in forward, code: conv_out = torch.reshape(
+        view_102: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_95, [1, -1, 2, 64]);  view_95 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:243 in forward, code: context_layer = torch.cat([context_layer, conv_out], 2)
+        cat_2: "f32[1, 48, 4, 64]" = torch.ops.aten.cat.default([clone_8, view_102], 2);  clone_8 = view_102 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:249 in forward, code: context_layer = context_layer.view(*new_context_layer_shape)
+        view_103: "f32[1, 48, 256]" = torch.ops.aten.reshape.default(cat_2, [1, 48, 256]);  cat_2 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:262 in forward, code: hidden_states = self.dense(hidden_states)
+        view_104: "f32[48, 256]" = torch.ops.aten.reshape.default(view_103, [48, 256]);  view_103 = None
+        permute_55: "f32[256, 256]" = self._frozen_param309
+        addmm_19: "f32[48, 256]" = torch.ops.aten.addmm.default(arg67_1, view_104, permute_55);  arg67_1 = view_104 = permute_55 = None
+        view_105: "f32[1, 48, 256]" = torch.ops.aten.reshape.default(addmm_19, [1, 48, 256]);  addmm_19 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:264 in forward, code: hidden_states = self.LayerNorm(hidden_states + input_tensor)
+        add_35: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(view_105, add_29);  view_105 = add_29 = None
+        var_mean_5 = torch.ops.aten.var_mean.correction(add_35, [2], correction = 0, keepdim = True)
+        getitem_10: "f32[1, 48, 1]" = var_mean_5[0]
+        getitem_11: "f32[1, 48, 1]" = var_mean_5[1];  var_mean_5 = None
+        add_36: "f32[1, 48, 1]" = torch.ops.aten.add.Tensor(getitem_10, 1e-12);  getitem_10 = None
+        rsqrt_5: "f32[1, 48, 1]" = torch.ops.aten.rsqrt.default(add_36);  add_36 = None
+        sub_11: "f32[1, 48, 256]" = torch.ops.aten.sub.Tensor(add_35, getitem_11);  add_35 = getitem_11 = None
+        mul_19: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(sub_11, rsqrt_5);  sub_11 = rsqrt_5 = None
+        mul_20: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(mul_19, arg68_1);  mul_19 = arg68_1 = None
+        add_37: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(mul_20, arg69_1);  mul_20 = arg69_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:328 in forward, code: hidden_states = self.dense(hidden_states)
+        view_106: "f32[48, 256]" = torch.ops.aten.reshape.default(add_37, [48, 256])
+        permute_56: "f32[256, 1024]" = self._frozen_param310
+        addmm_20: "f32[48, 1024]" = torch.ops.aten.addmm.default(arg71_1, view_106, permute_56);  arg71_1 = view_106 = permute_56 = None
+        view_107: "f32[1, 48, 1024]" = torch.ops.aten.reshape.default(addmm_20, [1, 48, 1024]);  addmm_20 = None
+
+        # File: /workspace/work/model/deps/transformers/activations.py:89 in forward, code: return self.act(input)
+        mul_21: "f32[1, 48, 1024]" = torch.ops.aten.mul.Tensor(view_107, 0.5)
+        mul_22: "f32[1, 48, 1024]" = torch.ops.aten.mul.Tensor(view_107, 0.7071067811865476);  view_107 = None
+        erf_2: "f32[1, 48, 1024]" = torch.ops.aten.erf.default(mul_22);  mul_22 = None
+        add_38: "f32[1, 48, 1024]" = torch.ops.aten.add.Tensor(erf_2, 1);  erf_2 = None
+        mul_23: "f32[1, 48, 1024]" = torch.ops.aten.mul.Tensor(mul_21, add_38);  mul_21 = add_38 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:346 in forward, code: hidden_states = self.dense(hidden_states)
+        view_108: "f32[48, 1024]" = torch.ops.aten.reshape.default(mul_23, [48, 1024]);  mul_23 = None
+        permute_57: "f32[1024, 256]" = self._frozen_param311
+        addmm_21: "f32[48, 256]" = torch.ops.aten.addmm.default(arg73_1, view_108, permute_57);  arg73_1 = view_108 = permute_57 = None
+        view_109: "f32[1, 48, 256]" = torch.ops.aten.reshape.default(addmm_21, [1, 48, 256]);  addmm_21 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:348 in forward, code: hidden_states = self.LayerNorm(hidden_states + input_tensor)
+        add_39: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(view_109, add_37);  view_109 = add_37 = None
+        var_mean_6 = torch.ops.aten.var_mean.correction(add_39, [2], correction = 0, keepdim = True)
+        getitem_12: "f32[1, 48, 1]" = var_mean_6[0]
+        getitem_13: "f32[1, 48, 1]" = var_mean_6[1];  var_mean_6 = None
+        add_40: "f32[1, 48, 1]" = torch.ops.aten.add.Tensor(getitem_12, 1e-12);  getitem_12 = None
+        rsqrt_6: "f32[1, 48, 1]" = torch.ops.aten.rsqrt.default(add_40);  add_40 = None
+        sub_12: "f32[1, 48, 256]" = torch.ops.aten.sub.Tensor(add_39, getitem_13);  add_39 = getitem_13 = None
+        mul_24: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(sub_12, rsqrt_6);  sub_12 = rsqrt_6 = None
+        mul_25: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(mul_24, arg74_1);  mul_24 = arg74_1 = None
+        add_41: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(mul_25, arg75_1);  mul_25 = arg75_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:188 in forward, code: mixed_key_layer = self.key(hidden_states)
+        view_110: "f32[48, 256]" = torch.ops.aten.reshape.default(add_41, [48, 256])
+
+        # No stacktrace found for following nodes
+        cat_default_17: "f32[384]" = self._frozen_param402
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:191 in forward, code: mixed_key_conv_attn_layer = self.key_conv_attn_layer(hidden_states.transpose(1, 2))
+        permute_60: "f32[1, 256, 48]" = torch.ops.aten.permute.default(add_41, [0, 2, 1])
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:126 in forward, code: x = self.depthwise(hidden_states)
+        convolution_6: "f32[1, 256, 48]" = torch.ops.aten.convolution.default(permute_60, arg80_1, None, [1], [4], [1], False, [0], 256);  permute_60 = arg80_1 = None
+
+        # No stacktrace found for following nodes
+        add_tensor_8: "f32[128]" = self._frozen_param387
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:127 in forward, code: x = self.pointwise(x)
+        convolution_default_8: "f32[1, 128, 48]" = torch.ops.aten.convolution.default(convolution_6, arg81_1, add_tensor_8, [1], [0], [1], False, [0], 1);  convolution_6 = arg81_1 = add_tensor_8 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:194 in forward, code: mixed_query_layer = self.query(hidden_states)
+        permute_62: "f32[256, 128]" = self._frozen_param314
+        addmm_24: "f32[48, 128]" = torch.ops.aten.addmm.default(arg84_1, view_110, permute_62);  arg84_1 = permute_62 = None
+        view_115: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(addmm_24, [1, 48, 128]);  addmm_24 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:195 in forward, code: query_layer = mixed_query_layer.view(hidden_shape).transpose(1, 2)
+        view_116: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_115, [1, 48, -1, 64])
+        permute_63: "f32[1, 2, 48, 64]" = torch.ops.aten.permute.default(view_116, [0, 2, 1, 3]);  view_116 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:192 in forward, code: mixed_key_conv_attn_layer = mixed_key_conv_attn_layer.transpose(1, 2)
+        permute_66: "f32[1, 48, 128]" = torch.ops.aten.permute.default(convolution_default_8, [0, 2, 1]);  convolution_default_8 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:200 in forward, code: conv_attn_layer = torch.multiply(mixed_key_conv_attn_layer, mixed_query_layer)
+        mul_26: "f32[1, 48, 128]" = torch.ops.aten.mul.Tensor(permute_66, view_115);  permute_66 = view_115 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)
+        permute_67: "f32[128, 18]" = self._frozen_param315
+        view_119: "f32[48, 128]" = torch.ops.aten.reshape.default(mul_26, [48, 128]);  mul_26 = None
+        mm_3: "f32[48, 18]" = torch.ops.aten.mm.default(view_119, permute_67);  view_119 = permute_67 = None
+        view_120: "f32[1, 48, 18]" = torch.ops.aten.reshape.default(mm_3, [1, 48, 18]);  mm_3 = None
+        add_43: "f32[1, 48, 18]" = torch.ops.aten.add.Tensor(view_120, arg86_1);  view_120 = arg86_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:203 in forward, code: conv_kernel_layer = torch.reshape(conv_kernel_layer, [-1, self.conv_kernel_size, 1])
+        view_121: "f32[96, 9, 1]" = torch.ops.aten.reshape.default(add_43, [-1, 9, 1]);  add_43 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:204 in forward, code: conv_kernel_layer = torch.softmax(conv_kernel_layer, dim=1)
+        amax_6: "f32[96, 1, 1]" = torch.ops.aten.amax.default(view_121, [1], True)
+        sub_13: "f32[96, 9, 1]" = torch.ops.aten.sub.Tensor(view_121, amax_6);  view_121 = amax_6 = None
+        exp_6: "f32[96, 9, 1]" = torch.ops.aten.exp.default(sub_13);  sub_13 = None
+        sum_7: "f32[96, 1, 1]" = torch.ops.aten.sum.dim_IntList(exp_6, [1], True)
+        div_9: "f32[96, 9, 1]" = torch.ops.aten.div.Tensor(exp_6, sum_7);  exp_6 = sum_7 = None
+
+        # No stacktrace found for following nodes
+        cat_default_16: "f32[256, 384]" = self._frozen_param403
+        addmm_default_8: "f32[48, 384]" = torch.ops.aten.addmm.default(cat_default_17, view_110, cat_default_16);  cat_default_17 = view_110 = cat_default_16 = None
+        split_with_sizes_default_8 = torch.ops.aten.split_with_sizes.default(addmm_default_8, [128, 128, 128], 1);  addmm_default_8 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:206 in forward, code: conv_out_layer = self.conv_out_layer(hidden_states)
+        getitem_74: "f32[48, 128]" = split_with_sizes_default_8[0]
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:188 in forward, code: mixed_key_layer = self.key(hidden_states)
+        getitem_75: "f32[48, 128]" = split_with_sizes_default_8[1]
+        view_111: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(getitem_75, [1, 48, 128]);  getitem_75 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:197 in forward, code: key_layer = mixed_key_layer.view(hidden_shape).transpose(1, 2)
+        view_117: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_111, [1, 48, -1, 64]);  view_111 = None
+        permute_64: "f32[1, 2, 48, 64]" = torch.ops.aten.permute.default(view_117, [0, 2, 1, 3]);  view_117 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:189 in forward, code: mixed_value_layer = self.value(hidden_states)
+        getitem_76: "f32[48, 128]" = split_with_sizes_default_8[2];  split_with_sizes_default_8 = None
+        view_113: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(getitem_76, [1, 48, 128]);  getitem_76 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:198 in forward, code: value_layer = mixed_value_layer.view(hidden_shape).transpose(1, 2)
+        view_118: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_113, [1, 48, -1, 64]);  view_113 = None
+        permute_65: "f32[1, 2, 48, 64]" = torch.ops.aten.permute.default(view_118, [0, 2, 1, 3]);  view_118 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:206 in forward, code: conv_out_layer = self.conv_out_layer(hidden_states)
+        view_123: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(getitem_74, [1, 48, 128]);  getitem_74 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:208 in forward, code: conv_out_layer = conv_out_layer.transpose(1, 2).contiguous().unsqueeze(-1)
+        permute_69: "f32[1, 128, 48]" = torch.ops.aten.permute.default(view_123, [0, 2, 1]);  view_123 = None
+        clone_9: "f32[1, 128, 48]" = torch.ops.aten.clone.default(permute_69, memory_format = torch.contiguous_format);  permute_69 = None
+        unsqueeze_30: "f32[1, 128, 48, 1]" = torch.ops.aten.unsqueeze.default(clone_9, -1);  clone_9 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:209 in forward, code: conv_out_layer = nn.functional.unfold(
+        constant_pad_nd_3: "f32[1, 128, 56, 1]" = torch.ops.aten.constant_pad_nd.default(unsqueeze_30, [0, 0, 4, 4], 0.0);  unsqueeze_30 = None
+        index_4: "f32[1, 128, 9, 48, 1, 1]" = torch.ops.aten.index.Tensor(constant_pad_nd_3, [None, None, unsqueeze_15, add_9]);  constant_pad_nd_3 = None
+        permute_70: "f32[1, 128, 9, 1, 48, 1]" = torch.ops.aten.permute.default(index_4, [0, 1, 2, 4, 3, 5]);  index_4 = None
+        view_125: "f32[1, 1152, 48]" = torch.ops.aten.reshape.default(permute_70, [1, 1152, 48]);  permute_70 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:216 in forward, code: conv_out_layer = conv_out_layer.transpose(1, 2).reshape(
+        permute_71: "f32[1, 48, 1152]" = torch.ops.aten.permute.default(view_125, [0, 2, 1]);  view_125 = None
+        view_126: "f32[1, 48, 128, 9]" = torch.ops.aten.reshape.default(permute_71, [1, 48, 128, 9]);  permute_71 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:219 in forward, code: conv_out_layer = torch.reshape(conv_out_layer, [-1, self.attention_head_size, self.conv_kernel_size])
+        clone_10: "f32[1, 48, 128, 9]" = torch.ops.aten.clone.default(view_126, memory_format = torch.contiguous_format);  view_126 = None
+        view_127: "f32[96, 64, 9]" = torch.ops.aten.reshape.default(clone_10, [96, 64, 9]);  clone_10 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:220 in forward, code: conv_out_layer = torch.matmul(conv_out_layer, conv_kernel_layer)
+        expand_20: "f32[96, 64, 9]" = torch.ops.aten.expand.default(view_127, [96, 64, 9]);  view_127 = None
+        expand_21: "f32[96, 9, 1]" = torch.ops.aten.expand.default(div_9, [96, 9, 1]);  div_9 = None
+        bmm_9: "f32[96, 64, 1]" = torch.ops.aten.bmm.default(expand_20, expand_21);  expand_20 = expand_21 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:221 in forward, code: conv_out_layer = torch.reshape(conv_out_layer, [-1, self.all_head_size])
+        view_131: "f32[48, 128]" = torch.ops.aten.reshape.default(bmm_9, [-1, 128]);  bmm_9 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:224 in forward, code: attention_scores = torch.matmul(query_layer, key_layer.transpose(-1, -2))
+        permute_72: "f32[1, 2, 64, 48]" = torch.ops.aten.permute.default(permute_64, [0, 1, 3, 2]);  permute_64 = None
+        expand_22: "f32[1, 2, 48, 64]" = torch.ops.aten.expand.default(permute_63, [1, 2, 48, 64]);  permute_63 = None
+        view_132: "f32[2, 48, 64]" = torch.ops.aten.reshape.default(expand_22, [2, 48, 64]);  expand_22 = None
+        expand_23: "f32[1, 2, 64, 48]" = torch.ops.aten.expand.default(permute_72, [1, 2, 64, 48]);  permute_72 = None
+        view_133: "f32[2, 64, 48]" = torch.ops.aten.reshape.default(expand_23, [2, 64, 48]);  expand_23 = None
+        bmm_10: "f32[2, 48, 48]" = torch.ops.aten.bmm.default(view_132, view_133);  view_132 = view_133 = None
+        view_134: "f32[1, 2, 48, 48]" = torch.ops.aten.reshape.default(bmm_10, [1, 2, 48, 48]);  bmm_10 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:225 in forward, code: attention_scores = attention_scores / math.sqrt(self.attention_head_size)
+        div_10: "f32[1, 2, 48, 48]" = torch.ops.aten.div.Tensor(view_134, 8.0);  view_134 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:228 in forward, code: attention_scores = attention_scores + attention_mask
+        add_46: "f32[1, 2, 48, 48]" = torch.ops.aten.add.Tensor(div_10, where);  div_10 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:231 in forward, code: attention_probs = nn.functional.softmax(attention_scores, dim=-1)
+        amax_7: "f32[1, 2, 48, 1]" = torch.ops.aten.amax.default(add_46, [-1], True)
+        sub_14: "f32[1, 2, 48, 48]" = torch.ops.aten.sub.Tensor(add_46, amax_7);  add_46 = amax_7 = None
+        exp_7: "f32[1, 2, 48, 48]" = torch.ops.aten.exp.default(sub_14);  sub_14 = None
+        sum_8: "f32[1, 2, 48, 1]" = torch.ops.aten.sum.dim_IntList(exp_7, [-1], True)
+        div_11: "f32[1, 2, 48, 48]" = torch.ops.aten.div.Tensor(exp_7, sum_8);  exp_7 = sum_8 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:237 in forward, code: context_layer = torch.matmul(attention_probs, value_layer)
+        expand_24: "f32[1, 2, 48, 48]" = torch.ops.aten.expand.default(div_11, [1, 2, 48, 48]);  div_11 = None
+        view_135: "f32[2, 48, 48]" = torch.ops.aten.reshape.default(expand_24, [2, 48, 48]);  expand_24 = None
+        expand_25: "f32[1, 2, 48, 64]" = torch.ops.aten.expand.default(permute_65, [1, 2, 48, 64]);  permute_65 = None
+        view_136: "f32[2, 48, 64]" = torch.ops.aten.reshape.default(expand_25, [2, 48, 64]);  expand_25 = None
+        bmm_11: "f32[2, 48, 64]" = torch.ops.aten.bmm.default(view_135, view_136);  view_135 = view_136 = None
+        view_137: "f32[1, 2, 48, 64]" = torch.ops.aten.reshape.default(bmm_11, [1, 2, 48, 64]);  bmm_11 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:238 in forward, code: context_layer = context_layer.permute(0, 2, 1, 3).contiguous()
+        permute_73: "f32[1, 48, 2, 64]" = torch.ops.aten.permute.default(view_137, [0, 2, 1, 3]);  view_137 = None
+        clone_11: "f32[1, 48, 2, 64]" = torch.ops.aten.clone.default(permute_73, memory_format = torch.contiguous_format);  permute_73 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:240 in forward, code: conv_out = torch.reshape(
+        view_138: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_131, [1, -1, 2, 64]);  view_131 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:243 in forward, code: context_layer = torch.cat([context_layer, conv_out], 2)
+        cat_3: "f32[1, 48, 4, 64]" = torch.ops.aten.cat.default([clone_11, view_138], 2);  clone_11 = view_138 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:249 in forward, code: context_layer = context_layer.view(*new_context_layer_shape)
+        view_139: "f32[1, 48, 256]" = torch.ops.aten.reshape.default(cat_3, [1, 48, 256]);  cat_3 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:262 in forward, code: hidden_states = self.dense(hidden_states)
+        view_140: "f32[48, 256]" = torch.ops.aten.reshape.default(view_139, [48, 256]);  view_139 = None
+        permute_74: "f32[256, 256]" = self._frozen_param317
+        addmm_26: "f32[48, 256]" = torch.ops.aten.addmm.default(arg90_1, view_140, permute_74);  arg90_1 = view_140 = permute_74 = None
+        view_141: "f32[1, 48, 256]" = torch.ops.aten.reshape.default(addmm_26, [1, 48, 256]);  addmm_26 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:264 in forward, code: hidden_states = self.LayerNorm(hidden_states + input_tensor)
+        add_47: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(view_141, add_41);  view_141 = add_41 = None
+        var_mean_7 = torch.ops.aten.var_mean.correction(add_47, [2], correction = 0, keepdim = True)
+        getitem_14: "f32[1, 48, 1]" = var_mean_7[0]
+        getitem_15: "f32[1, 48, 1]" = var_mean_7[1];  var_mean_7 = None
+        add_48: "f32[1, 48, 1]" = torch.ops.aten.add.Tensor(getitem_14, 1e-12);  getitem_14 = None
+        rsqrt_7: "f32[1, 48, 1]" = torch.ops.aten.rsqrt.default(add_48);  add_48 = None
+        sub_15: "f32[1, 48, 256]" = torch.ops.aten.sub.Tensor(add_47, getitem_15);  add_47 = getitem_15 = None
+        mul_27: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(sub_15, rsqrt_7);  sub_15 = rsqrt_7 = None
+        mul_28: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(mul_27, arg91_1);  mul_27 = arg91_1 = None
+        add_49: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(mul_28, arg92_1);  mul_28 = arg92_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:328 in forward, code: hidden_states = self.dense(hidden_states)
+        view_142: "f32[48, 256]" = torch.ops.aten.reshape.default(add_49, [48, 256])
+        permute_75: "f32[256, 1024]" = self._frozen_param318
+        addmm_27: "f32[48, 1024]" = torch.ops.aten.addmm.default(arg94_1, view_142, permute_75);  arg94_1 = view_142 = permute_75 = None
+        view_143: "f32[1, 48, 1024]" = torch.ops.aten.reshape.default(addmm_27, [1, 48, 1024]);  addmm_27 = None
+
+        # File: /workspace/work/model/deps/transformers/activations.py:89 in forward, code: return self.act(input)
+        mul_29: "f32[1, 48, 1024]" = torch.ops.aten.mul.Tensor(view_143, 0.5)
+        mul_30: "f32[1, 48, 1024]" = torch.ops.aten.mul.Tensor(view_143, 0.7071067811865476);  view_143 = None
+        erf_3: "f32[1, 48, 1024]" = torch.ops.aten.erf.default(mul_30);  mul_30 = None
+        add_50: "f32[1, 48, 1024]" = torch.ops.aten.add.Tensor(erf_3, 1);  erf_3 = None
+        mul_31: "f32[1, 48, 1024]" = torch.ops.aten.mul.Tensor(mul_29, add_50);  mul_29 = add_50 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:346 in forward, code: hidden_states = self.dense(hidden_states)
+        view_144: "f32[48, 1024]" = torch.ops.aten.reshape.default(mul_31, [48, 1024]);  mul_31 = None
+        permute_76: "f32[1024, 256]" = self._frozen_param319
+        addmm_28: "f32[48, 256]" = torch.ops.aten.addmm.default(arg96_1, view_144, permute_76);  arg96_1 = view_144 = permute_76 = None
+        view_145: "f32[1, 48, 256]" = torch.ops.aten.reshape.default(addmm_28, [1, 48, 256]);  addmm_28 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:348 in forward, code: hidden_states = self.LayerNorm(hidden_states + input_tensor)
+        add_51: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(view_145, add_49);  view_145 = add_49 = None
+        var_mean_8 = torch.ops.aten.var_mean.correction(add_51, [2], correction = 0, keepdim = True)
+        getitem_16: "f32[1, 48, 1]" = var_mean_8[0]
+        getitem_17: "f32[1, 48, 1]" = var_mean_8[1];  var_mean_8 = None
+        add_52: "f32[1, 48, 1]" = torch.ops.aten.add.Tensor(getitem_16, 1e-12);  getitem_16 = None
+        rsqrt_8: "f32[1, 48, 1]" = torch.ops.aten.rsqrt.default(add_52);  add_52 = None
+        sub_16: "f32[1, 48, 256]" = torch.ops.aten.sub.Tensor(add_51, getitem_17);  add_51 = getitem_17 = None
+        mul_32: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(sub_16, rsqrt_8);  sub_16 = rsqrt_8 = None
+        mul_33: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(mul_32, arg97_1);  mul_32 = arg97_1 = None
+        add_53: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(mul_33, arg98_1);  mul_33 = arg98_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:188 in forward, code: mixed_key_layer = self.key(hidden_states)
+        view_146: "f32[48, 256]" = torch.ops.aten.reshape.default(add_53, [48, 256])
+
+        # No stacktrace found for following nodes
+        cat_default_15: "f32[384]" = self._frozen_param404
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:191 in forward, code: mixed_key_conv_attn_layer = self.key_conv_attn_layer(hidden_states.transpose(1, 2))
+        permute_79: "f32[1, 256, 48]" = torch.ops.aten.permute.default(add_53, [0, 2, 1])
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:126 in forward, code: x = self.depthwise(hidden_states)
+        convolution_8: "f32[1, 256, 48]" = torch.ops.aten.convolution.default(permute_79, arg103_1, None, [1], [4], [1], False, [0], 256);  permute_79 = arg103_1 = None
+
+        # No stacktrace found for following nodes
+        add_tensor_7: "f32[128]" = self._frozen_param388
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:127 in forward, code: x = self.pointwise(x)
+        convolution_default_7: "f32[1, 128, 48]" = torch.ops.aten.convolution.default(convolution_8, arg104_1, add_tensor_7, [1], [0], [1], False, [0], 1);  convolution_8 = arg104_1 = add_tensor_7 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:194 in forward, code: mixed_query_layer = self.query(hidden_states)
+        permute_81: "f32[256, 128]" = self._frozen_param322
+        addmm_31: "f32[48, 128]" = torch.ops.aten.addmm.default(arg107_1, view_146, permute_81);  arg107_1 = permute_81 = None
+        view_151: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(addmm_31, [1, 48, 128]);  addmm_31 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:195 in forward, code: query_layer = mixed_query_layer.view(hidden_shape).transpose(1, 2)
+        view_152: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_151, [1, 48, -1, 64])
+        permute_82: "f32[1, 2, 48, 64]" = torch.ops.aten.permute.default(view_152, [0, 2, 1, 3]);  view_152 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:192 in forward, code: mixed_key_conv_attn_layer = mixed_key_conv_attn_layer.transpose(1, 2)
+        permute_85: "f32[1, 48, 128]" = torch.ops.aten.permute.default(convolution_default_7, [0, 2, 1]);  convolution_default_7 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:200 in forward, code: conv_attn_layer = torch.multiply(mixed_key_conv_attn_layer, mixed_query_layer)
+        mul_34: "f32[1, 48, 128]" = torch.ops.aten.mul.Tensor(permute_85, view_151);  permute_85 = view_151 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)
+        permute_86: "f32[128, 18]" = self._frozen_param323
+        view_155: "f32[48, 128]" = torch.ops.aten.reshape.default(mul_34, [48, 128]);  mul_34 = None
+        mm_4: "f32[48, 18]" = torch.ops.aten.mm.default(view_155, permute_86);  view_155 = permute_86 = None
+        view_156: "f32[1, 48, 18]" = torch.ops.aten.reshape.default(mm_4, [1, 48, 18]);  mm_4 = None
+        add_55: "f32[1, 48, 18]" = torch.ops.aten.add.Tensor(view_156, arg109_1);  view_156 = arg109_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:203 in forward, code: conv_kernel_layer = torch.reshape(conv_kernel_layer, [-1, self.conv_kernel_size, 1])
+        view_157: "f32[96, 9, 1]" = torch.ops.aten.reshape.default(add_55, [-1, 9, 1]);  add_55 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:204 in forward, code: conv_kernel_layer = torch.softmax(conv_kernel_layer, dim=1)
+        amax_8: "f32[96, 1, 1]" = torch.ops.aten.amax.default(view_157, [1], True)
+        sub_17: "f32[96, 9, 1]" = torch.ops.aten.sub.Tensor(view_157, amax_8);  view_157 = amax_8 = None
+        exp_8: "f32[96, 9, 1]" = torch.ops.aten.exp.default(sub_17);  sub_17 = None
+        sum_9: "f32[96, 1, 1]" = torch.ops.aten.sum.dim_IntList(exp_8, [1], True)
+        div_12: "f32[96, 9, 1]" = torch.ops.aten.div.Tensor(exp_8, sum_9);  exp_8 = sum_9 = None
+
+        # No stacktrace found for following nodes
+        cat_default_14: "f32[256, 384]" = self._frozen_param405
+        addmm_default_7: "f32[48, 384]" = torch.ops.aten.addmm.default(cat_default_15, view_146, cat_default_14);  cat_default_15 = view_146 = cat_default_14 = None
+        split_with_sizes_default_7 = torch.ops.aten.split_with_sizes.default(addmm_default_7, [128, 128, 128], 1);  addmm_default_7 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:206 in forward, code: conv_out_layer = self.conv_out_layer(hidden_states)
+        getitem_71: "f32[48, 128]" = split_with_sizes_default_7[0]
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:188 in forward, code: mixed_key_layer = self.key(hidden_states)
+        getitem_72: "f32[48, 128]" = split_with_sizes_default_7[1]
+        view_147: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(getitem_72, [1, 48, 128]);  getitem_72 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:197 in forward, code: key_layer = mixed_key_layer.view(hidden_shape).transpose(1, 2)
+        view_153: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_147, [1, 48, -1, 64]);  view_147 = None
+        permute_83: "f32[1, 2, 48, 64]" = torch.ops.aten.permute.default(view_153, [0, 2, 1, 3]);  view_153 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:189 in forward, code: mixed_value_layer = self.value(hidden_states)
+        getitem_73: "f32[48, 128]" = split_with_sizes_default_7[2];  split_with_sizes_default_7 = None
+        view_149: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(getitem_73, [1, 48, 128]);  getitem_73 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:198 in forward, code: value_layer = mixed_value_layer.view(hidden_shape).transpose(1, 2)
+        view_154: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_149, [1, 48, -1, 64]);  view_149 = None
+        permute_84: "f32[1, 2, 48, 64]" = torch.ops.aten.permute.default(view_154, [0, 2, 1, 3]);  view_154 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:206 in forward, code: conv_out_layer = self.conv_out_layer(hidden_states)
+        view_159: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(getitem_71, [1, 48, 128]);  getitem_71 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:208 in forward, code: conv_out_layer = conv_out_layer.transpose(1, 2).contiguous().unsqueeze(-1)
+        permute_88: "f32[1, 128, 48]" = torch.ops.aten.permute.default(view_159, [0, 2, 1]);  view_159 = None
+        clone_12: "f32[1, 128, 48]" = torch.ops.aten.clone.default(permute_88, memory_format = torch.contiguous_format);  permute_88 = None
+        unsqueeze_37: "f32[1, 128, 48, 1]" = torch.ops.aten.unsqueeze.default(clone_12, -1);  clone_12 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:209 in forward, code: conv_out_layer = nn.functional.unfold(
+        constant_pad_nd_4: "f32[1, 128, 56, 1]" = torch.ops.aten.constant_pad_nd.default(unsqueeze_37, [0, 0, 4, 4], 0.0);  unsqueeze_37 = None
+        index_5: "f32[1, 128, 9, 48, 1, 1]" = torch.ops.aten.index.Tensor(constant_pad_nd_4, [None, None, unsqueeze_15, add_9]);  constant_pad_nd_4 = None
+        permute_89: "f32[1, 128, 9, 1, 48, 1]" = torch.ops.aten.permute.default(index_5, [0, 1, 2, 4, 3, 5]);  index_5 = None
+        view_161: "f32[1, 1152, 48]" = torch.ops.aten.reshape.default(permute_89, [1, 1152, 48]);  permute_89 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:216 in forward, code: conv_out_layer = conv_out_layer.transpose(1, 2).reshape(
+        permute_90: "f32[1, 48, 1152]" = torch.ops.aten.permute.default(view_161, [0, 2, 1]);  view_161 = None
+        view_162: "f32[1, 48, 128, 9]" = torch.ops.aten.reshape.default(permute_90, [1, 48, 128, 9]);  permute_90 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:219 in forward, code: conv_out_layer = torch.reshape(conv_out_layer, [-1, self.attention_head_size, self.conv_kernel_size])
+        clone_13: "f32[1, 48, 128, 9]" = torch.ops.aten.clone.default(view_162, memory_format = torch.contiguous_format);  view_162 = None
+        view_163: "f32[96, 64, 9]" = torch.ops.aten.reshape.default(clone_13, [96, 64, 9]);  clone_13 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:220 in forward, code: conv_out_layer = torch.matmul(conv_out_layer, conv_kernel_layer)
+        expand_26: "f32[96, 64, 9]" = torch.ops.aten.expand.default(view_163, [96, 64, 9]);  view_163 = None
+        expand_27: "f32[96, 9, 1]" = torch.ops.aten.expand.default(div_12, [96, 9, 1]);  div_12 = None
+        bmm_12: "f32[96, 64, 1]" = torch.ops.aten.bmm.default(expand_26, expand_27);  expand_26 = expand_27 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:221 in forward, code: conv_out_layer = torch.reshape(conv_out_layer, [-1, self.all_head_size])
+        view_167: "f32[48, 128]" = torch.ops.aten.reshape.default(bmm_12, [-1, 128]);  bmm_12 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:224 in forward, code: attention_scores = torch.matmul(query_layer, key_layer.transpose(-1, -2))
+        permute_91: "f32[1, 2, 64, 48]" = torch.ops.aten.permute.default(permute_83, [0, 1, 3, 2]);  permute_83 = None
+        expand_28: "f32[1, 2, 48, 64]" = torch.ops.aten.expand.default(permute_82, [1, 2, 48, 64]);  permute_82 = None
+        view_168: "f32[2, 48, 64]" = torch.ops.aten.reshape.default(expand_28, [2, 48, 64]);  expand_28 = None
+        expand_29: "f32[1, 2, 64, 48]" = torch.ops.aten.expand.default(permute_91, [1, 2, 64, 48]);  permute_91 = None
+        view_169: "f32[2, 64, 48]" = torch.ops.aten.reshape.default(expand_29, [2, 64, 48]);  expand_29 = None
+        bmm_13: "f32[2, 48, 48]" = torch.ops.aten.bmm.default(view_168, view_169);  view_168 = view_169 = None
+        view_170: "f32[1, 2, 48, 48]" = torch.ops.aten.reshape.default(bmm_13, [1, 2, 48, 48]);  bmm_13 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:225 in forward, code: attention_scores = attention_scores / math.sqrt(self.attention_head_size)
+        div_13: "f32[1, 2, 48, 48]" = torch.ops.aten.div.Tensor(view_170, 8.0);  view_170 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:228 in forward, code: attention_scores = attention_scores + attention_mask
+        add_58: "f32[1, 2, 48, 48]" = torch.ops.aten.add.Tensor(div_13, where);  div_13 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:231 in forward, code: attention_probs = nn.functional.softmax(attention_scores, dim=-1)
+        amax_9: "f32[1, 2, 48, 1]" = torch.ops.aten.amax.default(add_58, [-1], True)
+        sub_18: "f32[1, 2, 48, 48]" = torch.ops.aten.sub.Tensor(add_58, amax_9);  add_58 = amax_9 = None
+        exp_9: "f32[1, 2, 48, 48]" = torch.ops.aten.exp.default(sub_18);  sub_18 = None
+        sum_10: "f32[1, 2, 48, 1]" = torch.ops.aten.sum.dim_IntList(exp_9, [-1], True)
+        div_14: "f32[1, 2, 48, 48]" = torch.ops.aten.div.Tensor(exp_9, sum_10);  exp_9 = sum_10 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:237 in forward, code: context_layer = torch.matmul(attention_probs, value_layer)
+        expand_30: "f32[1, 2, 48, 48]" = torch.ops.aten.expand.default(div_14, [1, 2, 48, 48]);  div_14 = None
+        view_171: "f32[2, 48, 48]" = torch.ops.aten.reshape.default(expand_30, [2, 48, 48]);  expand_30 = None
+        expand_31: "f32[1, 2, 48, 64]" = torch.ops.aten.expand.default(permute_84, [1, 2, 48, 64]);  permute_84 = None
+        view_172: "f32[2, 48, 64]" = torch.ops.aten.reshape.default(expand_31, [2, 48, 64]);  expand_31 = None
+        bmm_14: "f32[2, 48, 64]" = torch.ops.aten.bmm.default(view_171, view_172);  view_171 = view_172 = None
+        view_173: "f32[1, 2, 48, 64]" = torch.ops.aten.reshape.default(bmm_14, [1, 2, 48, 64]);  bmm_14 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:238 in forward, code: context_layer = context_layer.permute(0, 2, 1, 3).contiguous()
+        permute_92: "f32[1, 48, 2, 64]" = torch.ops.aten.permute.default(view_173, [0, 2, 1, 3]);  view_173 = None
+        clone_14: "f32[1, 48, 2, 64]" = torch.ops.aten.clone.default(permute_92, memory_format = torch.contiguous_format);  permute_92 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:240 in forward, code: conv_out = torch.reshape(
+        view_174: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_167, [1, -1, 2, 64]);  view_167 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:243 in forward, code: context_layer = torch.cat([context_layer, conv_out], 2)
+        cat_4: "f32[1, 48, 4, 64]" = torch.ops.aten.cat.default([clone_14, view_174], 2);  clone_14 = view_174 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:249 in forward, code: context_layer = context_layer.view(*new_context_layer_shape)
+        view_175: "f32[1, 48, 256]" = torch.ops.aten.reshape.default(cat_4, [1, 48, 256]);  cat_4 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:262 in forward, code: hidden_states = self.dense(hidden_states)
+        view_176: "f32[48, 256]" = torch.ops.aten.reshape.default(view_175, [48, 256]);  view_175 = None
+        permute_93: "f32[256, 256]" = self._frozen_param325
+        addmm_33: "f32[48, 256]" = torch.ops.aten.addmm.default(arg113_1, view_176, permute_93);  arg113_1 = view_176 = permute_93 = None
+        view_177: "f32[1, 48, 256]" = torch.ops.aten.reshape.default(addmm_33, [1, 48, 256]);  addmm_33 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:264 in forward, code: hidden_states = self.LayerNorm(hidden_states + input_tensor)
+        add_59: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(view_177, add_53);  view_177 = add_53 = None
+        var_mean_9 = torch.ops.aten.var_mean.correction(add_59, [2], correction = 0, keepdim = True)
+        getitem_18: "f32[1, 48, 1]" = var_mean_9[0]
+        getitem_19: "f32[1, 48, 1]" = var_mean_9[1];  var_mean_9 = None
+        add_60: "f32[1, 48, 1]" = torch.ops.aten.add.Tensor(getitem_18, 1e-12);  getitem_18 = None
+        rsqrt_9: "f32[1, 48, 1]" = torch.ops.aten.rsqrt.default(add_60);  add_60 = None
+        sub_19: "f32[1, 48, 256]" = torch.ops.aten.sub.Tensor(add_59, getitem_19);  add_59 = getitem_19 = None
+        mul_35: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(sub_19, rsqrt_9);  sub_19 = rsqrt_9 = None
+        mul_36: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(mul_35, arg114_1);  mul_35 = arg114_1 = None
+        add_61: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(mul_36, arg115_1);  mul_36 = arg115_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:328 in forward, code: hidden_states = self.dense(hidden_states)
+        view_178: "f32[48, 256]" = torch.ops.aten.reshape.default(add_61, [48, 256])
+        permute_94: "f32[256, 1024]" = self._frozen_param326
+        addmm_34: "f32[48, 1024]" = torch.ops.aten.addmm.default(arg117_1, view_178, permute_94);  arg117_1 = view_178 = permute_94 = None
+        view_179: "f32[1, 48, 1024]" = torch.ops.aten.reshape.default(addmm_34, [1, 48, 1024]);  addmm_34 = None
+
+        # File: /workspace/work/model/deps/transformers/activations.py:89 in forward, code: return self.act(input)
+        mul_37: "f32[1, 48, 1024]" = torch.ops.aten.mul.Tensor(view_179, 0.5)
+        mul_38: "f32[1, 48, 1024]" = torch.ops.aten.mul.Tensor(view_179, 0.7071067811865476);  view_179 = None
+        erf_4: "f32[1, 48, 1024]" = torch.ops.aten.erf.default(mul_38);  mul_38 = None
+        add_62: "f32[1, 48, 1024]" = torch.ops.aten.add.Tensor(erf_4, 1);  erf_4 = None
+        mul_39: "f32[1, 48, 1024]" = torch.ops.aten.mul.Tensor(mul_37, add_62);  mul_37 = add_62 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:346 in forward, code: hidden_states = self.dense(hidden_states)
+        view_180: "f32[48, 1024]" = torch.ops.aten.reshape.default(mul_39, [48, 1024]);  mul_39 = None
+        permute_95: "f32[1024, 256]" = self._frozen_param327
+        addmm_35: "f32[48, 256]" = torch.ops.aten.addmm.default(arg119_1, view_180, permute_95);  arg119_1 = view_180 = permute_95 = None
+        view_181: "f32[1, 48, 256]" = torch.ops.aten.reshape.default(addmm_35, [1, 48, 256]);  addmm_35 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:348 in forward, code: hidden_states = self.LayerNorm(hidden_states + input_tensor)
+        add_63: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(view_181, add_61);  view_181 = add_61 = None
+        var_mean_10 = torch.ops.aten.var_mean.correction(add_63, [2], correction = 0, keepdim = True)
+        getitem_20: "f32[1, 48, 1]" = var_mean_10[0]
+        getitem_21: "f32[1, 48, 1]" = var_mean_10[1];  var_mean_10 = None
+        add_64: "f32[1, 48, 1]" = torch.ops.aten.add.Tensor(getitem_20, 1e-12);  getitem_20 = None
+        rsqrt_10: "f32[1, 48, 1]" = torch.ops.aten.rsqrt.default(add_64);  add_64 = None
+        sub_20: "f32[1, 48, 256]" = torch.ops.aten.sub.Tensor(add_63, getitem_21);  add_63 = getitem_21 = None
+        mul_40: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(sub_20, rsqrt_10);  sub_20 = rsqrt_10 = None
+        mul_41: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(mul_40, arg120_1);  mul_40 = arg120_1 = None
+        add_65: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(mul_41, arg121_1);  mul_41 = arg121_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:188 in forward, code: mixed_key_layer = self.key(hidden_states)
+        view_182: "f32[48, 256]" = torch.ops.aten.reshape.default(add_65, [48, 256])
+
+        # No stacktrace found for following nodes
+        cat_default_13: "f32[384]" = self._frozen_param406
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:191 in forward, code: mixed_key_conv_attn_layer = self.key_conv_attn_layer(hidden_states.transpose(1, 2))
+        permute_98: "f32[1, 256, 48]" = torch.ops.aten.permute.default(add_65, [0, 2, 1])
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:126 in forward, code: x = self.depthwise(hidden_states)
+        convolution_10: "f32[1, 256, 48]" = torch.ops.aten.convolution.default(permute_98, arg126_1, None, [1], [4], [1], False, [0], 256);  permute_98 = arg126_1 = None
+
+        # No stacktrace found for following nodes
+        add_tensor_6: "f32[128]" = self._frozen_param389
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:127 in forward, code: x = self.pointwise(x)
+        convolution_default_6: "f32[1, 128, 48]" = torch.ops.aten.convolution.default(convolution_10, arg127_1, add_tensor_6, [1], [0], [1], False, [0], 1);  convolution_10 = arg127_1 = add_tensor_6 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:194 in forward, code: mixed_query_layer = self.query(hidden_states)
+        permute_100: "f32[256, 128]" = self._frozen_param330
+        addmm_38: "f32[48, 128]" = torch.ops.aten.addmm.default(arg130_1, view_182, permute_100);  arg130_1 = permute_100 = None
+        view_187: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(addmm_38, [1, 48, 128]);  addmm_38 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:195 in forward, code: query_layer = mixed_query_layer.view(hidden_shape).transpose(1, 2)
+        view_188: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_187, [1, 48, -1, 64])
+        permute_101: "f32[1, 2, 48, 64]" = torch.ops.aten.permute.default(view_188, [0, 2, 1, 3]);  view_188 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:192 in forward, code: mixed_key_conv_attn_layer = mixed_key_conv_attn_layer.transpose(1, 2)
+        permute_104: "f32[1, 48, 128]" = torch.ops.aten.permute.default(convolution_default_6, [0, 2, 1]);  convolution_default_6 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:200 in forward, code: conv_attn_layer = torch.multiply(mixed_key_conv_attn_layer, mixed_query_layer)
+        mul_42: "f32[1, 48, 128]" = torch.ops.aten.mul.Tensor(permute_104, view_187);  permute_104 = view_187 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)
+        permute_105: "f32[128, 18]" = self._frozen_param331
+        view_191: "f32[48, 128]" = torch.ops.aten.reshape.default(mul_42, [48, 128]);  mul_42 = None
+        mm_5: "f32[48, 18]" = torch.ops.aten.mm.default(view_191, permute_105);  view_191 = permute_105 = None
+        view_192: "f32[1, 48, 18]" = torch.ops.aten.reshape.default(mm_5, [1, 48, 18]);  mm_5 = None
+        add_67: "f32[1, 48, 18]" = torch.ops.aten.add.Tensor(view_192, arg132_1);  view_192 = arg132_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:203 in forward, code: conv_kernel_layer = torch.reshape(conv_kernel_layer, [-1, self.conv_kernel_size, 1])
+        view_193: "f32[96, 9, 1]" = torch.ops.aten.reshape.default(add_67, [-1, 9, 1]);  add_67 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:204 in forward, code: conv_kernel_layer = torch.softmax(conv_kernel_layer, dim=1)
+        amax_10: "f32[96, 1, 1]" = torch.ops.aten.amax.default(view_193, [1], True)
+        sub_21: "f32[96, 9, 1]" = torch.ops.aten.sub.Tensor(view_193, amax_10);  view_193 = amax_10 = None
+        exp_10: "f32[96, 9, 1]" = torch.ops.aten.exp.default(sub_21);  sub_21 = None
+        sum_11: "f32[96, 1, 1]" = torch.ops.aten.sum.dim_IntList(exp_10, [1], True)
+        div_15: "f32[96, 9, 1]" = torch.ops.aten.div.Tensor(exp_10, sum_11);  exp_10 = sum_11 = None
+
+        # No stacktrace found for following nodes
+        cat_default_12: "f32[256, 384]" = self._frozen_param407
+        addmm_default_6: "f32[48, 384]" = torch.ops.aten.addmm.default(cat_default_13, view_182, cat_default_12);  cat_default_13 = view_182 = cat_default_12 = None
+        split_with_sizes_default_6 = torch.ops.aten.split_with_sizes.default(addmm_default_6, [128, 128, 128], 1);  addmm_default_6 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:206 in forward, code: conv_out_layer = self.conv_out_layer(hidden_states)
+        getitem_68: "f32[48, 128]" = split_with_sizes_default_6[0]
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:188 in forward, code: mixed_key_layer = self.key(hidden_states)
+        getitem_69: "f32[48, 128]" = split_with_sizes_default_6[1]
+        view_183: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(getitem_69, [1, 48, 128]);  getitem_69 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:197 in forward, code: key_layer = mixed_key_layer.view(hidden_shape).transpose(1, 2)
+        view_189: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_183, [1, 48, -1, 64]);  view_183 = None
+        permute_102: "f32[1, 2, 48, 64]" = torch.ops.aten.permute.default(view_189, [0, 2, 1, 3]);  view_189 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:189 in forward, code: mixed_value_layer = self.value(hidden_states)
+        getitem_70: "f32[48, 128]" = split_with_sizes_default_6[2];  split_with_sizes_default_6 = None
+        view_185: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(getitem_70, [1, 48, 128]);  getitem_70 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:198 in forward, code: value_layer = mixed_value_layer.view(hidden_shape).transpose(1, 2)
+        view_190: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_185, [1, 48, -1, 64]);  view_185 = None
+        permute_103: "f32[1, 2, 48, 64]" = torch.ops.aten.permute.default(view_190, [0, 2, 1, 3]);  view_190 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:206 in forward, code: conv_out_layer = self.conv_out_layer(hidden_states)
+        view_195: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(getitem_68, [1, 48, 128]);  getitem_68 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:208 in forward, code: conv_out_layer = conv_out_layer.transpose(1, 2).contiguous().unsqueeze(-1)
+        permute_107: "f32[1, 128, 48]" = torch.ops.aten.permute.default(view_195, [0, 2, 1]);  view_195 = None
+        clone_15: "f32[1, 128, 48]" = torch.ops.aten.clone.default(permute_107, memory_format = torch.contiguous_format);  permute_107 = None
+        unsqueeze_44: "f32[1, 128, 48, 1]" = torch.ops.aten.unsqueeze.default(clone_15, -1);  clone_15 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:209 in forward, code: conv_out_layer = nn.functional.unfold(
+        constant_pad_nd_5: "f32[1, 128, 56, 1]" = torch.ops.aten.constant_pad_nd.default(unsqueeze_44, [0, 0, 4, 4], 0.0);  unsqueeze_44 = None
+        index_6: "f32[1, 128, 9, 48, 1, 1]" = torch.ops.aten.index.Tensor(constant_pad_nd_5, [None, None, unsqueeze_15, add_9]);  constant_pad_nd_5 = None
+        permute_108: "f32[1, 128, 9, 1, 48, 1]" = torch.ops.aten.permute.default(index_6, [0, 1, 2, 4, 3, 5]);  index_6 = None
+        view_197: "f32[1, 1152, 48]" = torch.ops.aten.reshape.default(permute_108, [1, 1152, 48]);  permute_108 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:216 in forward, code: conv_out_layer = conv_out_layer.transpose(1, 2).reshape(
+        permute_109: "f32[1, 48, 1152]" = torch.ops.aten.permute.default(view_197, [0, 2, 1]);  view_197 = None
+        view_198: "f32[1, 48, 128, 9]" = torch.ops.aten.reshape.default(permute_109, [1, 48, 128, 9]);  permute_109 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:219 in forward, code: conv_out_layer = torch.reshape(conv_out_layer, [-1, self.attention_head_size, self.conv_kernel_size])
+        clone_16: "f32[1, 48, 128, 9]" = torch.ops.aten.clone.default(view_198, memory_format = torch.contiguous_format);  view_198 = None
+        view_199: "f32[96, 64, 9]" = torch.ops.aten.reshape.default(clone_16, [96, 64, 9]);  clone_16 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:220 in forward, code: conv_out_layer = torch.matmul(conv_out_layer, conv_kernel_layer)
+        expand_32: "f32[96, 64, 9]" = torch.ops.aten.expand.default(view_199, [96, 64, 9]);  view_199 = None
+        expand_33: "f32[96, 9, 1]" = torch.ops.aten.expand.default(div_15, [96, 9, 1]);  div_15 = None
+        bmm_15: "f32[96, 64, 1]" = torch.ops.aten.bmm.default(expand_32, expand_33);  expand_32 = expand_33 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:221 in forward, code: conv_out_layer = torch.reshape(conv_out_layer, [-1, self.all_head_size])
+        view_203: "f32[48, 128]" = torch.ops.aten.reshape.default(bmm_15, [-1, 128]);  bmm_15 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:224 in forward, code: attention_scores = torch.matmul(query_layer, key_layer.transpose(-1, -2))
+        permute_110: "f32[1, 2, 64, 48]" = torch.ops.aten.permute.default(permute_102, [0, 1, 3, 2]);  permute_102 = None
+        expand_34: "f32[1, 2, 48, 64]" = torch.ops.aten.expand.default(permute_101, [1, 2, 48, 64]);  permute_101 = None
+        view_204: "f32[2, 48, 64]" = torch.ops.aten.reshape.default(expand_34, [2, 48, 64]);  expand_34 = None
+        expand_35: "f32[1, 2, 64, 48]" = torch.ops.aten.expand.default(permute_110, [1, 2, 64, 48]);  permute_110 = None
+        view_205: "f32[2, 64, 48]" = torch.ops.aten.reshape.default(expand_35, [2, 64, 48]);  expand_35 = None
+        bmm_16: "f32[2, 48, 48]" = torch.ops.aten.bmm.default(view_204, view_205);  view_204 = view_205 = None
+        view_206: "f32[1, 2, 48, 48]" = torch.ops.aten.reshape.default(bmm_16, [1, 2, 48, 48]);  bmm_16 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:225 in forward, code: attention_scores = attention_scores / math.sqrt(self.attention_head_size)
+        div_16: "f32[1, 2, 48, 48]" = torch.ops.aten.div.Tensor(view_206, 8.0);  view_206 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:228 in forward, code: attention_scores = attention_scores + attention_mask
+        add_70: "f32[1, 2, 48, 48]" = torch.ops.aten.add.Tensor(div_16, where);  div_16 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:231 in forward, code: attention_probs = nn.functional.softmax(attention_scores, dim=-1)
+        amax_11: "f32[1, 2, 48, 1]" = torch.ops.aten.amax.default(add_70, [-1], True)
+        sub_22: "f32[1, 2, 48, 48]" = torch.ops.aten.sub.Tensor(add_70, amax_11);  add_70 = amax_11 = None
+        exp_11: "f32[1, 2, 48, 48]" = torch.ops.aten.exp.default(sub_22);  sub_22 = None
+        sum_12: "f32[1, 2, 48, 1]" = torch.ops.aten.sum.dim_IntList(exp_11, [-1], True)
+        div_17: "f32[1, 2, 48, 48]" = torch.ops.aten.div.Tensor(exp_11, sum_12);  exp_11 = sum_12 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:237 in forward, code: context_layer = torch.matmul(attention_probs, value_layer)
+        expand_36: "f32[1, 2, 48, 48]" = torch.ops.aten.expand.default(div_17, [1, 2, 48, 48]);  div_17 = None
+        view_207: "f32[2, 48, 48]" = torch.ops.aten.reshape.default(expand_36, [2, 48, 48]);  expand_36 = None
+        expand_37: "f32[1, 2, 48, 64]" = torch.ops.aten.expand.default(permute_103, [1, 2, 48, 64]);  permute_103 = None
+        view_208: "f32[2, 48, 64]" = torch.ops.aten.reshape.default(expand_37, [2, 48, 64]);  expand_37 = None
+        bmm_17: "f32[2, 48, 64]" = torch.ops.aten.bmm.default(view_207, view_208);  view_207 = view_208 = None
+        view_209: "f32[1, 2, 48, 64]" = torch.ops.aten.reshape.default(bmm_17, [1, 2, 48, 64]);  bmm_17 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:238 in forward, code: context_layer = context_layer.permute(0, 2, 1, 3).contiguous()
+        permute_111: "f32[1, 48, 2, 64]" = torch.ops.aten.permute.default(view_209, [0, 2, 1, 3]);  view_209 = None
+        clone_17: "f32[1, 48, 2, 64]" = torch.ops.aten.clone.default(permute_111, memory_format = torch.contiguous_format);  permute_111 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:240 in forward, code: conv_out = torch.reshape(
+        view_210: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_203, [1, -1, 2, 64]);  view_203 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:243 in forward, code: context_layer = torch.cat([context_layer, conv_out], 2)
+        cat_5: "f32[1, 48, 4, 64]" = torch.ops.aten.cat.default([clone_17, view_210], 2);  clone_17 = view_210 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:249 in forward, code: context_layer = context_layer.view(*new_context_layer_shape)
+        view_211: "f32[1, 48, 256]" = torch.ops.aten.reshape.default(cat_5, [1, 48, 256]);  cat_5 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:262 in forward, code: hidden_states = self.dense(hidden_states)
+        view_212: "f32[48, 256]" = torch.ops.aten.reshape.default(view_211, [48, 256]);  view_211 = None
+        permute_112: "f32[256, 256]" = self._frozen_param333
+        addmm_40: "f32[48, 256]" = torch.ops.aten.addmm.default(arg136_1, view_212, permute_112);  arg136_1 = view_212 = permute_112 = None
+        view_213: "f32[1, 48, 256]" = torch.ops.aten.reshape.default(addmm_40, [1, 48, 256]);  addmm_40 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:264 in forward, code: hidden_states = self.LayerNorm(hidden_states + input_tensor)
+        add_71: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(view_213, add_65);  view_213 = add_65 = None
+        var_mean_11 = torch.ops.aten.var_mean.correction(add_71, [2], correction = 0, keepdim = True)
+        getitem_22: "f32[1, 48, 1]" = var_mean_11[0]
+        getitem_23: "f32[1, 48, 1]" = var_mean_11[1];  var_mean_11 = None
+        add_72: "f32[1, 48, 1]" = torch.ops.aten.add.Tensor(getitem_22, 1e-12);  getitem_22 = None
+        rsqrt_11: "f32[1, 48, 1]" = torch.ops.aten.rsqrt.default(add_72);  add_72 = None
+        sub_23: "f32[1, 48, 256]" = torch.ops.aten.sub.Tensor(add_71, getitem_23);  add_71 = getitem_23 = None
+        mul_43: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(sub_23, rsqrt_11);  sub_23 = rsqrt_11 = None
+        mul_44: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(mul_43, arg137_1);  mul_43 = arg137_1 = None
+        add_73: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(mul_44, arg138_1);  mul_44 = arg138_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:328 in forward, code: hidden_states = self.dense(hidden_states)
+        view_214: "f32[48, 256]" = torch.ops.aten.reshape.default(add_73, [48, 256])
+        permute_113: "f32[256, 1024]" = self._frozen_param334
+        addmm_41: "f32[48, 1024]" = torch.ops.aten.addmm.default(arg140_1, view_214, permute_113);  arg140_1 = view_214 = permute_113 = None
+        view_215: "f32[1, 48, 1024]" = torch.ops.aten.reshape.default(addmm_41, [1, 48, 1024]);  addmm_41 = None
+
+        # File: /workspace/work/model/deps/transformers/activations.py:89 in forward, code: return self.act(input)
+        mul_45: "f32[1, 48, 1024]" = torch.ops.aten.mul.Tensor(view_215, 0.5)
+        mul_46: "f32[1, 48, 1024]" = torch.ops.aten.mul.Tensor(view_215, 0.7071067811865476);  view_215 = None
+        erf_5: "f32[1, 48, 1024]" = torch.ops.aten.erf.default(mul_46);  mul_46 = None
+        add_74: "f32[1, 48, 1024]" = torch.ops.aten.add.Tensor(erf_5, 1);  erf_5 = None
+        mul_47: "f32[1, 48, 1024]" = torch.ops.aten.mul.Tensor(mul_45, add_74);  mul_45 = add_74 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:346 in forward, code: hidden_states = self.dense(hidden_states)
+        view_216: "f32[48, 1024]" = torch.ops.aten.reshape.default(mul_47, [48, 1024]);  mul_47 = None
+        permute_114: "f32[1024, 256]" = self._frozen_param335
+        addmm_42: "f32[48, 256]" = torch.ops.aten.addmm.default(arg142_1, view_216, permute_114);  arg142_1 = view_216 = permute_114 = None
+        view_217: "f32[1, 48, 256]" = torch.ops.aten.reshape.default(addmm_42, [1, 48, 256]);  addmm_42 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:348 in forward, code: hidden_states = self.LayerNorm(hidden_states + input_tensor)
+        add_75: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(view_217, add_73);  view_217 = add_73 = None
+        var_mean_12 = torch.ops.aten.var_mean.correction(add_75, [2], correction = 0, keepdim = True)
+        getitem_24: "f32[1, 48, 1]" = var_mean_12[0]
+        getitem_25: "f32[1, 48, 1]" = var_mean_12[1];  var_mean_12 = None
+        add_76: "f32[1, 48, 1]" = torch.ops.aten.add.Tensor(getitem_24, 1e-12);  getitem_24 = None
+        rsqrt_12: "f32[1, 48, 1]" = torch.ops.aten.rsqrt.default(add_76);  add_76 = None
+        sub_24: "f32[1, 48, 256]" = torch.ops.aten.sub.Tensor(add_75, getitem_25);  add_75 = getitem_25 = None
+        mul_48: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(sub_24, rsqrt_12);  sub_24 = rsqrt_12 = None
+        mul_49: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(mul_48, arg143_1);  mul_48 = arg143_1 = None
+        add_77: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(mul_49, arg144_1);  mul_49 = arg144_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:188 in forward, code: mixed_key_layer = self.key(hidden_states)
+        view_218: "f32[48, 256]" = torch.ops.aten.reshape.default(add_77, [48, 256])
+
+        # No stacktrace found for following nodes
+        cat_default_11: "f32[384]" = self._frozen_param408
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:191 in forward, code: mixed_key_conv_attn_layer = self.key_conv_attn_layer(hidden_states.transpose(1, 2))
+        permute_117: "f32[1, 256, 48]" = torch.ops.aten.permute.default(add_77, [0, 2, 1])
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:126 in forward, code: x = self.depthwise(hidden_states)
+        convolution_12: "f32[1, 256, 48]" = torch.ops.aten.convolution.default(permute_117, arg149_1, None, [1], [4], [1], False, [0], 256);  permute_117 = arg149_1 = None
+
+        # No stacktrace found for following nodes
+        add_tensor_5: "f32[128]" = self._frozen_param390
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:127 in forward, code: x = self.pointwise(x)
+        convolution_default_5: "f32[1, 128, 48]" = torch.ops.aten.convolution.default(convolution_12, arg150_1, add_tensor_5, [1], [0], [1], False, [0], 1);  convolution_12 = arg150_1 = add_tensor_5 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:194 in forward, code: mixed_query_layer = self.query(hidden_states)
+        permute_119: "f32[256, 128]" = self._frozen_param338
+        addmm_45: "f32[48, 128]" = torch.ops.aten.addmm.default(arg153_1, view_218, permute_119);  arg153_1 = permute_119 = None
+        view_223: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(addmm_45, [1, 48, 128]);  addmm_45 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:195 in forward, code: query_layer = mixed_query_layer.view(hidden_shape).transpose(1, 2)
+        view_224: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_223, [1, 48, -1, 64])
+        permute_120: "f32[1, 2, 48, 64]" = torch.ops.aten.permute.default(view_224, [0, 2, 1, 3]);  view_224 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:192 in forward, code: mixed_key_conv_attn_layer = mixed_key_conv_attn_layer.transpose(1, 2)
+        permute_123: "f32[1, 48, 128]" = torch.ops.aten.permute.default(convolution_default_5, [0, 2, 1]);  convolution_default_5 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:200 in forward, code: conv_attn_layer = torch.multiply(mixed_key_conv_attn_layer, mixed_query_layer)
+        mul_50: "f32[1, 48, 128]" = torch.ops.aten.mul.Tensor(permute_123, view_223);  permute_123 = view_223 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)
+        permute_124: "f32[128, 18]" = self._frozen_param339
+        view_227: "f32[48, 128]" = torch.ops.aten.reshape.default(mul_50, [48, 128]);  mul_50 = None
+        mm_6: "f32[48, 18]" = torch.ops.aten.mm.default(view_227, permute_124);  view_227 = permute_124 = None
+        view_228: "f32[1, 48, 18]" = torch.ops.aten.reshape.default(mm_6, [1, 48, 18]);  mm_6 = None
+        add_79: "f32[1, 48, 18]" = torch.ops.aten.add.Tensor(view_228, arg155_1);  view_228 = arg155_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:203 in forward, code: conv_kernel_layer = torch.reshape(conv_kernel_layer, [-1, self.conv_kernel_size, 1])
+        view_229: "f32[96, 9, 1]" = torch.ops.aten.reshape.default(add_79, [-1, 9, 1]);  add_79 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:204 in forward, code: conv_kernel_layer = torch.softmax(conv_kernel_layer, dim=1)
+        amax_12: "f32[96, 1, 1]" = torch.ops.aten.amax.default(view_229, [1], True)
+        sub_25: "f32[96, 9, 1]" = torch.ops.aten.sub.Tensor(view_229, amax_12);  view_229 = amax_12 = None
+        exp_12: "f32[96, 9, 1]" = torch.ops.aten.exp.default(sub_25);  sub_25 = None
+        sum_13: "f32[96, 1, 1]" = torch.ops.aten.sum.dim_IntList(exp_12, [1], True)
+        div_18: "f32[96, 9, 1]" = torch.ops.aten.div.Tensor(exp_12, sum_13);  exp_12 = sum_13 = None
+
+        # No stacktrace found for following nodes
+        cat_default_10: "f32[256, 384]" = self._frozen_param409
+        addmm_default_5: "f32[48, 384]" = torch.ops.aten.addmm.default(cat_default_11, view_218, cat_default_10);  cat_default_11 = view_218 = cat_default_10 = None
+        split_with_sizes_default_5 = torch.ops.aten.split_with_sizes.default(addmm_default_5, [128, 128, 128], 1);  addmm_default_5 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:206 in forward, code: conv_out_layer = self.conv_out_layer(hidden_states)
+        getitem_65: "f32[48, 128]" = split_with_sizes_default_5[0]
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:188 in forward, code: mixed_key_layer = self.key(hidden_states)
+        getitem_66: "f32[48, 128]" = split_with_sizes_default_5[1]
+        view_219: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(getitem_66, [1, 48, 128]);  getitem_66 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:197 in forward, code: key_layer = mixed_key_layer.view(hidden_shape).transpose(1, 2)
+        view_225: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_219, [1, 48, -1, 64]);  view_219 = None
+        permute_121: "f32[1, 2, 48, 64]" = torch.ops.aten.permute.default(view_225, [0, 2, 1, 3]);  view_225 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:189 in forward, code: mixed_value_layer = self.value(hidden_states)
+        getitem_67: "f32[48, 128]" = split_with_sizes_default_5[2];  split_with_sizes_default_5 = None
+        view_221: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(getitem_67, [1, 48, 128]);  getitem_67 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:198 in forward, code: value_layer = mixed_value_layer.view(hidden_shape).transpose(1, 2)
+        view_226: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_221, [1, 48, -1, 64]);  view_221 = None
+        permute_122: "f32[1, 2, 48, 64]" = torch.ops.aten.permute.default(view_226, [0, 2, 1, 3]);  view_226 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:206 in forward, code: conv_out_layer = self.conv_out_layer(hidden_states)
+        view_231: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(getitem_65, [1, 48, 128]);  getitem_65 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:208 in forward, code: conv_out_layer = conv_out_layer.transpose(1, 2).contiguous().unsqueeze(-1)
+        permute_126: "f32[1, 128, 48]" = torch.ops.aten.permute.default(view_231, [0, 2, 1]);  view_231 = None
+        clone_18: "f32[1, 128, 48]" = torch.ops.aten.clone.default(permute_126, memory_format = torch.contiguous_format);  permute_126 = None
+        unsqueeze_51: "f32[1, 128, 48, 1]" = torch.ops.aten.unsqueeze.default(clone_18, -1);  clone_18 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:209 in forward, code: conv_out_layer = nn.functional.unfold(
+        constant_pad_nd_6: "f32[1, 128, 56, 1]" = torch.ops.aten.constant_pad_nd.default(unsqueeze_51, [0, 0, 4, 4], 0.0);  unsqueeze_51 = None
+        index_7: "f32[1, 128, 9, 48, 1, 1]" = torch.ops.aten.index.Tensor(constant_pad_nd_6, [None, None, unsqueeze_15, add_9]);  constant_pad_nd_6 = None
+        permute_127: "f32[1, 128, 9, 1, 48, 1]" = torch.ops.aten.permute.default(index_7, [0, 1, 2, 4, 3, 5]);  index_7 = None
+        view_233: "f32[1, 1152, 48]" = torch.ops.aten.reshape.default(permute_127, [1, 1152, 48]);  permute_127 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:216 in forward, code: conv_out_layer = conv_out_layer.transpose(1, 2).reshape(
+        permute_128: "f32[1, 48, 1152]" = torch.ops.aten.permute.default(view_233, [0, 2, 1]);  view_233 = None
+        view_234: "f32[1, 48, 128, 9]" = torch.ops.aten.reshape.default(permute_128, [1, 48, 128, 9]);  permute_128 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:219 in forward, code: conv_out_layer = torch.reshape(conv_out_layer, [-1, self.attention_head_size, self.conv_kernel_size])
+        clone_19: "f32[1, 48, 128, 9]" = torch.ops.aten.clone.default(view_234, memory_format = torch.contiguous_format);  view_234 = None
+        view_235: "f32[96, 64, 9]" = torch.ops.aten.reshape.default(clone_19, [96, 64, 9]);  clone_19 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:220 in forward, code: conv_out_layer = torch.matmul(conv_out_layer, conv_kernel_layer)
+        expand_38: "f32[96, 64, 9]" = torch.ops.aten.expand.default(view_235, [96, 64, 9]);  view_235 = None
+        expand_39: "f32[96, 9, 1]" = torch.ops.aten.expand.default(div_18, [96, 9, 1]);  div_18 = None
+        bmm_18: "f32[96, 64, 1]" = torch.ops.aten.bmm.default(expand_38, expand_39);  expand_38 = expand_39 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:221 in forward, code: conv_out_layer = torch.reshape(conv_out_layer, [-1, self.all_head_size])
+        view_239: "f32[48, 128]" = torch.ops.aten.reshape.default(bmm_18, [-1, 128]);  bmm_18 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:224 in forward, code: attention_scores = torch.matmul(query_layer, key_layer.transpose(-1, -2))
+        permute_129: "f32[1, 2, 64, 48]" = torch.ops.aten.permute.default(permute_121, [0, 1, 3, 2]);  permute_121 = None
+        expand_40: "f32[1, 2, 48, 64]" = torch.ops.aten.expand.default(permute_120, [1, 2, 48, 64]);  permute_120 = None
+        view_240: "f32[2, 48, 64]" = torch.ops.aten.reshape.default(expand_40, [2, 48, 64]);  expand_40 = None
+        expand_41: "f32[1, 2, 64, 48]" = torch.ops.aten.expand.default(permute_129, [1, 2, 64, 48]);  permute_129 = None
+        view_241: "f32[2, 64, 48]" = torch.ops.aten.reshape.default(expand_41, [2, 64, 48]);  expand_41 = None
+        bmm_19: "f32[2, 48, 48]" = torch.ops.aten.bmm.default(view_240, view_241);  view_240 = view_241 = None
+        view_242: "f32[1, 2, 48, 48]" = torch.ops.aten.reshape.default(bmm_19, [1, 2, 48, 48]);  bmm_19 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:225 in forward, code: attention_scores = attention_scores / math.sqrt(self.attention_head_size)
+        div_19: "f32[1, 2, 48, 48]" = torch.ops.aten.div.Tensor(view_242, 8.0);  view_242 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:228 in forward, code: attention_scores = attention_scores + attention_mask
+        add_82: "f32[1, 2, 48, 48]" = torch.ops.aten.add.Tensor(div_19, where);  div_19 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:231 in forward, code: attention_probs = nn.functional.softmax(attention_scores, dim=-1)
+        amax_13: "f32[1, 2, 48, 1]" = torch.ops.aten.amax.default(add_82, [-1], True)
+        sub_26: "f32[1, 2, 48, 48]" = torch.ops.aten.sub.Tensor(add_82, amax_13);  add_82 = amax_13 = None
+        exp_13: "f32[1, 2, 48, 48]" = torch.ops.aten.exp.default(sub_26);  sub_26 = None
+        sum_14: "f32[1, 2, 48, 1]" = torch.ops.aten.sum.dim_IntList(exp_13, [-1], True)
+        div_20: "f32[1, 2, 48, 48]" = torch.ops.aten.div.Tensor(exp_13, sum_14);  exp_13 = sum_14 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:237 in forward, code: context_layer = torch.matmul(attention_probs, value_layer)
+        expand_42: "f32[1, 2, 48, 48]" = torch.ops.aten.expand.default(div_20, [1, 2, 48, 48]);  div_20 = None
+        view_243: "f32[2, 48, 48]" = torch.ops.aten.reshape.default(expand_42, [2, 48, 48]);  expand_42 = None
+        expand_43: "f32[1, 2, 48, 64]" = torch.ops.aten.expand.default(permute_122, [1, 2, 48, 64]);  permute_122 = None
+        view_244: "f32[2, 48, 64]" = torch.ops.aten.reshape.default(expand_43, [2, 48, 64]);  expand_43 = None
+        bmm_20: "f32[2, 48, 64]" = torch.ops.aten.bmm.default(view_243, view_244);  view_243 = view_244 = None
+        view_245: "f32[1, 2, 48, 64]" = torch.ops.aten.reshape.default(bmm_20, [1, 2, 48, 64]);  bmm_20 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:238 in forward, code: context_layer = context_layer.permute(0, 2, 1, 3).contiguous()
+        permute_130: "f32[1, 48, 2, 64]" = torch.ops.aten.permute.default(view_245, [0, 2, 1, 3]);  view_245 = None
+        clone_20: "f32[1, 48, 2, 64]" = torch.ops.aten.clone.default(permute_130, memory_format = torch.contiguous_format);  permute_130 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:240 in forward, code: conv_out = torch.reshape(
+        view_246: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_239, [1, -1, 2, 64]);  view_239 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:243 in forward, code: context_layer = torch.cat([context_layer, conv_out], 2)
+        cat_6: "f32[1, 48, 4, 64]" = torch.ops.aten.cat.default([clone_20, view_246], 2);  clone_20 = view_246 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:249 in forward, code: context_layer = context_layer.view(*new_context_layer_shape)
+        view_247: "f32[1, 48, 256]" = torch.ops.aten.reshape.default(cat_6, [1, 48, 256]);  cat_6 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:262 in forward, code: hidden_states = self.dense(hidden_states)
+        view_248: "f32[48, 256]" = torch.ops.aten.reshape.default(view_247, [48, 256]);  view_247 = None
+        permute_131: "f32[256, 256]" = self._frozen_param341
+        addmm_47: "f32[48, 256]" = torch.ops.aten.addmm.default(arg159_1, view_248, permute_131);  arg159_1 = view_248 = permute_131 = None
+        view_249: "f32[1, 48, 256]" = torch.ops.aten.reshape.default(addmm_47, [1, 48, 256]);  addmm_47 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:264 in forward, code: hidden_states = self.LayerNorm(hidden_states + input_tensor)
+        add_83: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(view_249, add_77);  view_249 = add_77 = None
+        var_mean_13 = torch.ops.aten.var_mean.correction(add_83, [2], correction = 0, keepdim = True)
+        getitem_26: "f32[1, 48, 1]" = var_mean_13[0]
+        getitem_27: "f32[1, 48, 1]" = var_mean_13[1];  var_mean_13 = None
+        add_84: "f32[1, 48, 1]" = torch.ops.aten.add.Tensor(getitem_26, 1e-12);  getitem_26 = None
+        rsqrt_13: "f32[1, 48, 1]" = torch.ops.aten.rsqrt.default(add_84);  add_84 = None
+        sub_27: "f32[1, 48, 256]" = torch.ops.aten.sub.Tensor(add_83, getitem_27);  add_83 = getitem_27 = None
+        mul_51: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(sub_27, rsqrt_13);  sub_27 = rsqrt_13 = None
+        mul_52: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(mul_51, arg160_1);  mul_51 = arg160_1 = None
+        add_85: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(mul_52, arg161_1);  mul_52 = arg161_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:328 in forward, code: hidden_states = self.dense(hidden_states)
+        view_250: "f32[48, 256]" = torch.ops.aten.reshape.default(add_85, [48, 256])
+        permute_132: "f32[256, 1024]" = self._frozen_param342
+        addmm_48: "f32[48, 1024]" = torch.ops.aten.addmm.default(arg163_1, view_250, permute_132);  arg163_1 = view_250 = permute_132 = None
+        view_251: "f32[1, 48, 1024]" = torch.ops.aten.reshape.default(addmm_48, [1, 48, 1024]);  addmm_48 = None
+
+        # File: /workspace/work/model/deps/transformers/activations.py:89 in forward, code: return self.act(input)
+        mul_53: "f32[1, 48, 1024]" = torch.ops.aten.mul.Tensor(view_251, 0.5)
+        mul_54: "f32[1, 48, 1024]" = torch.ops.aten.mul.Tensor(view_251, 0.7071067811865476);  view_251 = None
+        erf_6: "f32[1, 48, 1024]" = torch.ops.aten.erf.default(mul_54);  mul_54 = None
+        add_86: "f32[1, 48, 1024]" = torch.ops.aten.add.Tensor(erf_6, 1);  erf_6 = None
+        mul_55: "f32[1, 48, 1024]" = torch.ops.aten.mul.Tensor(mul_53, add_86);  mul_53 = add_86 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:346 in forward, code: hidden_states = self.dense(hidden_states)
+        view_252: "f32[48, 1024]" = torch.ops.aten.reshape.default(mul_55, [48, 1024]);  mul_55 = None
+        permute_133: "f32[1024, 256]" = self._frozen_param343
+        addmm_49: "f32[48, 256]" = torch.ops.aten.addmm.default(arg165_1, view_252, permute_133);  arg165_1 = view_252 = permute_133 = None
+        view_253: "f32[1, 48, 256]" = torch.ops.aten.reshape.default(addmm_49, [1, 48, 256]);  addmm_49 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:348 in forward, code: hidden_states = self.LayerNorm(hidden_states + input_tensor)
+        add_87: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(view_253, add_85);  view_253 = add_85 = None
+        var_mean_14 = torch.ops.aten.var_mean.correction(add_87, [2], correction = 0, keepdim = True)
+        getitem_28: "f32[1, 48, 1]" = var_mean_14[0]
+        getitem_29: "f32[1, 48, 1]" = var_mean_14[1];  var_mean_14 = None
+        add_88: "f32[1, 48, 1]" = torch.ops.aten.add.Tensor(getitem_28, 1e-12);  getitem_28 = None
+        rsqrt_14: "f32[1, 48, 1]" = torch.ops.aten.rsqrt.default(add_88);  add_88 = None
+        sub_28: "f32[1, 48, 256]" = torch.ops.aten.sub.Tensor(add_87, getitem_29);  add_87 = getitem_29 = None
+        mul_56: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(sub_28, rsqrt_14);  sub_28 = rsqrt_14 = None
+        mul_57: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(mul_56, arg166_1);  mul_56 = arg166_1 = None
+        add_89: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(mul_57, arg167_1);  mul_57 = arg167_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:188 in forward, code: mixed_key_layer = self.key(hidden_states)
+        view_254: "f32[48, 256]" = torch.ops.aten.reshape.default(add_89, [48, 256])
+
+        # No stacktrace found for following nodes
+        cat_default_9: "f32[384]" = self._frozen_param410
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:191 in forward, code: mixed_key_conv_attn_layer = self.key_conv_attn_layer(hidden_states.transpose(1, 2))
+        permute_136: "f32[1, 256, 48]" = torch.ops.aten.permute.default(add_89, [0, 2, 1])
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:126 in forward, code: x = self.depthwise(hidden_states)
+        convolution_14: "f32[1, 256, 48]" = torch.ops.aten.convolution.default(permute_136, arg172_1, None, [1], [4], [1], False, [0], 256);  permute_136 = arg172_1 = None
+
+        # No stacktrace found for following nodes
+        add_tensor_4: "f32[128]" = self._frozen_param391
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:127 in forward, code: x = self.pointwise(x)
+        convolution_default_4: "f32[1, 128, 48]" = torch.ops.aten.convolution.default(convolution_14, arg173_1, add_tensor_4, [1], [0], [1], False, [0], 1);  convolution_14 = arg173_1 = add_tensor_4 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:194 in forward, code: mixed_query_layer = self.query(hidden_states)
+        permute_138: "f32[256, 128]" = self._frozen_param346
+        addmm_52: "f32[48, 128]" = torch.ops.aten.addmm.default(arg176_1, view_254, permute_138);  arg176_1 = permute_138 = None
+        view_259: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(addmm_52, [1, 48, 128]);  addmm_52 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:195 in forward, code: query_layer = mixed_query_layer.view(hidden_shape).transpose(1, 2)
+        view_260: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_259, [1, 48, -1, 64])
+        permute_139: "f32[1, 2, 48, 64]" = torch.ops.aten.permute.default(view_260, [0, 2, 1, 3]);  view_260 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:192 in forward, code: mixed_key_conv_attn_layer = mixed_key_conv_attn_layer.transpose(1, 2)
+        permute_142: "f32[1, 48, 128]" = torch.ops.aten.permute.default(convolution_default_4, [0, 2, 1]);  convolution_default_4 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:200 in forward, code: conv_attn_layer = torch.multiply(mixed_key_conv_attn_layer, mixed_query_layer)
+        mul_58: "f32[1, 48, 128]" = torch.ops.aten.mul.Tensor(permute_142, view_259);  permute_142 = view_259 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)
+        permute_143: "f32[128, 18]" = self._frozen_param347
+        view_263: "f32[48, 128]" = torch.ops.aten.reshape.default(mul_58, [48, 128]);  mul_58 = None
+        mm_7: "f32[48, 18]" = torch.ops.aten.mm.default(view_263, permute_143);  view_263 = permute_143 = None
+        view_264: "f32[1, 48, 18]" = torch.ops.aten.reshape.default(mm_7, [1, 48, 18]);  mm_7 = None
+        add_91: "f32[1, 48, 18]" = torch.ops.aten.add.Tensor(view_264, arg178_1);  view_264 = arg178_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:203 in forward, code: conv_kernel_layer = torch.reshape(conv_kernel_layer, [-1, self.conv_kernel_size, 1])
+        view_265: "f32[96, 9, 1]" = torch.ops.aten.reshape.default(add_91, [-1, 9, 1]);  add_91 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:204 in forward, code: conv_kernel_layer = torch.softmax(conv_kernel_layer, dim=1)
+        amax_14: "f32[96, 1, 1]" = torch.ops.aten.amax.default(view_265, [1], True)
+        sub_29: "f32[96, 9, 1]" = torch.ops.aten.sub.Tensor(view_265, amax_14);  view_265 = amax_14 = None
+        exp_14: "f32[96, 9, 1]" = torch.ops.aten.exp.default(sub_29);  sub_29 = None
+        sum_15: "f32[96, 1, 1]" = torch.ops.aten.sum.dim_IntList(exp_14, [1], True)
+        div_21: "f32[96, 9, 1]" = torch.ops.aten.div.Tensor(exp_14, sum_15);  exp_14 = sum_15 = None
+
+        # No stacktrace found for following nodes
+        cat_default_8: "f32[256, 384]" = self._frozen_param411
+        addmm_default_4: "f32[48, 384]" = torch.ops.aten.addmm.default(cat_default_9, view_254, cat_default_8);  cat_default_9 = view_254 = cat_default_8 = None
+        split_with_sizes_default_4 = torch.ops.aten.split_with_sizes.default(addmm_default_4, [128, 128, 128], 1);  addmm_default_4 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:206 in forward, code: conv_out_layer = self.conv_out_layer(hidden_states)
+        getitem_62: "f32[48, 128]" = split_with_sizes_default_4[0]
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:188 in forward, code: mixed_key_layer = self.key(hidden_states)
+        getitem_63: "f32[48, 128]" = split_with_sizes_default_4[1]
+        view_255: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(getitem_63, [1, 48, 128]);  getitem_63 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:197 in forward, code: key_layer = mixed_key_layer.view(hidden_shape).transpose(1, 2)
+        view_261: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_255, [1, 48, -1, 64]);  view_255 = None
+        permute_140: "f32[1, 2, 48, 64]" = torch.ops.aten.permute.default(view_261, [0, 2, 1, 3]);  view_261 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:189 in forward, code: mixed_value_layer = self.value(hidden_states)
+        getitem_64: "f32[48, 128]" = split_with_sizes_default_4[2];  split_with_sizes_default_4 = None
+        view_257: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(getitem_64, [1, 48, 128]);  getitem_64 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:198 in forward, code: value_layer = mixed_value_layer.view(hidden_shape).transpose(1, 2)
+        view_262: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_257, [1, 48, -1, 64]);  view_257 = None
+        permute_141: "f32[1, 2, 48, 64]" = torch.ops.aten.permute.default(view_262, [0, 2, 1, 3]);  view_262 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:206 in forward, code: conv_out_layer = self.conv_out_layer(hidden_states)
+        view_267: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(getitem_62, [1, 48, 128]);  getitem_62 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:208 in forward, code: conv_out_layer = conv_out_layer.transpose(1, 2).contiguous().unsqueeze(-1)
+        permute_145: "f32[1, 128, 48]" = torch.ops.aten.permute.default(view_267, [0, 2, 1]);  view_267 = None
+        clone_21: "f32[1, 128, 48]" = torch.ops.aten.clone.default(permute_145, memory_format = torch.contiguous_format);  permute_145 = None
+        unsqueeze_58: "f32[1, 128, 48, 1]" = torch.ops.aten.unsqueeze.default(clone_21, -1);  clone_21 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:209 in forward, code: conv_out_layer = nn.functional.unfold(
+        constant_pad_nd_7: "f32[1, 128, 56, 1]" = torch.ops.aten.constant_pad_nd.default(unsqueeze_58, [0, 0, 4, 4], 0.0);  unsqueeze_58 = None
+        index_8: "f32[1, 128, 9, 48, 1, 1]" = torch.ops.aten.index.Tensor(constant_pad_nd_7, [None, None, unsqueeze_15, add_9]);  constant_pad_nd_7 = None
+        permute_146: "f32[1, 128, 9, 1, 48, 1]" = torch.ops.aten.permute.default(index_8, [0, 1, 2, 4, 3, 5]);  index_8 = None
+        view_269: "f32[1, 1152, 48]" = torch.ops.aten.reshape.default(permute_146, [1, 1152, 48]);  permute_146 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:216 in forward, code: conv_out_layer = conv_out_layer.transpose(1, 2).reshape(
+        permute_147: "f32[1, 48, 1152]" = torch.ops.aten.permute.default(view_269, [0, 2, 1]);  view_269 = None
+        view_270: "f32[1, 48, 128, 9]" = torch.ops.aten.reshape.default(permute_147, [1, 48, 128, 9]);  permute_147 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:219 in forward, code: conv_out_layer = torch.reshape(conv_out_layer, [-1, self.attention_head_size, self.conv_kernel_size])
+        clone_22: "f32[1, 48, 128, 9]" = torch.ops.aten.clone.default(view_270, memory_format = torch.contiguous_format);  view_270 = None
+        view_271: "f32[96, 64, 9]" = torch.ops.aten.reshape.default(clone_22, [96, 64, 9]);  clone_22 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:220 in forward, code: conv_out_layer = torch.matmul(conv_out_layer, conv_kernel_layer)
+        expand_44: "f32[96, 64, 9]" = torch.ops.aten.expand.default(view_271, [96, 64, 9]);  view_271 = None
+        expand_45: "f32[96, 9, 1]" = torch.ops.aten.expand.default(div_21, [96, 9, 1]);  div_21 = None
+        bmm_21: "f32[96, 64, 1]" = torch.ops.aten.bmm.default(expand_44, expand_45);  expand_44 = expand_45 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:221 in forward, code: conv_out_layer = torch.reshape(conv_out_layer, [-1, self.all_head_size])
+        view_275: "f32[48, 128]" = torch.ops.aten.reshape.default(bmm_21, [-1, 128]);  bmm_21 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:224 in forward, code: attention_scores = torch.matmul(query_layer, key_layer.transpose(-1, -2))
+        permute_148: "f32[1, 2, 64, 48]" = torch.ops.aten.permute.default(permute_140, [0, 1, 3, 2]);  permute_140 = None
+        expand_46: "f32[1, 2, 48, 64]" = torch.ops.aten.expand.default(permute_139, [1, 2, 48, 64]);  permute_139 = None
+        view_276: "f32[2, 48, 64]" = torch.ops.aten.reshape.default(expand_46, [2, 48, 64]);  expand_46 = None
+        expand_47: "f32[1, 2, 64, 48]" = torch.ops.aten.expand.default(permute_148, [1, 2, 64, 48]);  permute_148 = None
+        view_277: "f32[2, 64, 48]" = torch.ops.aten.reshape.default(expand_47, [2, 64, 48]);  expand_47 = None
+        bmm_22: "f32[2, 48, 48]" = torch.ops.aten.bmm.default(view_276, view_277);  view_276 = view_277 = None
+        view_278: "f32[1, 2, 48, 48]" = torch.ops.aten.reshape.default(bmm_22, [1, 2, 48, 48]);  bmm_22 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:225 in forward, code: attention_scores = attention_scores / math.sqrt(self.attention_head_size)
+        div_22: "f32[1, 2, 48, 48]" = torch.ops.aten.div.Tensor(view_278, 8.0);  view_278 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:228 in forward, code: attention_scores = attention_scores + attention_mask
+        add_94: "f32[1, 2, 48, 48]" = torch.ops.aten.add.Tensor(div_22, where);  div_22 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:231 in forward, code: attention_probs = nn.functional.softmax(attention_scores, dim=-1)
+        amax_15: "f32[1, 2, 48, 1]" = torch.ops.aten.amax.default(add_94, [-1], True)
+        sub_30: "f32[1, 2, 48, 48]" = torch.ops.aten.sub.Tensor(add_94, amax_15);  add_94 = amax_15 = None
+        exp_15: "f32[1, 2, 48, 48]" = torch.ops.aten.exp.default(sub_30);  sub_30 = None
+        sum_16: "f32[1, 2, 48, 1]" = torch.ops.aten.sum.dim_IntList(exp_15, [-1], True)
+        div_23: "f32[1, 2, 48, 48]" = torch.ops.aten.div.Tensor(exp_15, sum_16);  exp_15 = sum_16 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:237 in forward, code: context_layer = torch.matmul(attention_probs, value_layer)
+        expand_48: "f32[1, 2, 48, 48]" = torch.ops.aten.expand.default(div_23, [1, 2, 48, 48]);  div_23 = None
+        view_279: "f32[2, 48, 48]" = torch.ops.aten.reshape.default(expand_48, [2, 48, 48]);  expand_48 = None
+        expand_49: "f32[1, 2, 48, 64]" = torch.ops.aten.expand.default(permute_141, [1, 2, 48, 64]);  permute_141 = None
+        view_280: "f32[2, 48, 64]" = torch.ops.aten.reshape.default(expand_49, [2, 48, 64]);  expand_49 = None
+        bmm_23: "f32[2, 48, 64]" = torch.ops.aten.bmm.default(view_279, view_280);  view_279 = view_280 = None
+        view_281: "f32[1, 2, 48, 64]" = torch.ops.aten.reshape.default(bmm_23, [1, 2, 48, 64]);  bmm_23 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:238 in forward, code: context_layer = context_layer.permute(0, 2, 1, 3).contiguous()
+        permute_149: "f32[1, 48, 2, 64]" = torch.ops.aten.permute.default(view_281, [0, 2, 1, 3]);  view_281 = None
+        clone_23: "f32[1, 48, 2, 64]" = torch.ops.aten.clone.default(permute_149, memory_format = torch.contiguous_format);  permute_149 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:240 in forward, code: conv_out = torch.reshape(
+        view_282: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_275, [1, -1, 2, 64]);  view_275 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:243 in forward, code: context_layer = torch.cat([context_layer, conv_out], 2)
+        cat_7: "f32[1, 48, 4, 64]" = torch.ops.aten.cat.default([clone_23, view_282], 2);  clone_23 = view_282 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:249 in forward, code: context_layer = context_layer.view(*new_context_layer_shape)
+        view_283: "f32[1, 48, 256]" = torch.ops.aten.reshape.default(cat_7, [1, 48, 256]);  cat_7 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:262 in forward, code: hidden_states = self.dense(hidden_states)
+        view_284: "f32[48, 256]" = torch.ops.aten.reshape.default(view_283, [48, 256]);  view_283 = None
+        permute_150: "f32[256, 256]" = self._frozen_param349
+        addmm_54: "f32[48, 256]" = torch.ops.aten.addmm.default(arg182_1, view_284, permute_150);  arg182_1 = view_284 = permute_150 = None
+        view_285: "f32[1, 48, 256]" = torch.ops.aten.reshape.default(addmm_54, [1, 48, 256]);  addmm_54 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:264 in forward, code: hidden_states = self.LayerNorm(hidden_states + input_tensor)
+        add_95: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(view_285, add_89);  view_285 = add_89 = None
+        var_mean_15 = torch.ops.aten.var_mean.correction(add_95, [2], correction = 0, keepdim = True)
+        getitem_30: "f32[1, 48, 1]" = var_mean_15[0]
+        getitem_31: "f32[1, 48, 1]" = var_mean_15[1];  var_mean_15 = None
+        add_96: "f32[1, 48, 1]" = torch.ops.aten.add.Tensor(getitem_30, 1e-12);  getitem_30 = None
+        rsqrt_15: "f32[1, 48, 1]" = torch.ops.aten.rsqrt.default(add_96);  add_96 = None
+        sub_31: "f32[1, 48, 256]" = torch.ops.aten.sub.Tensor(add_95, getitem_31);  add_95 = getitem_31 = None
+        mul_59: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(sub_31, rsqrt_15);  sub_31 = rsqrt_15 = None
+        mul_60: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(mul_59, arg183_1);  mul_59 = arg183_1 = None
+        add_97: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(mul_60, arg184_1);  mul_60 = arg184_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:328 in forward, code: hidden_states = self.dense(hidden_states)
+        view_286: "f32[48, 256]" = torch.ops.aten.reshape.default(add_97, [48, 256])
+        permute_151: "f32[256, 1024]" = self._frozen_param350
+        addmm_55: "f32[48, 1024]" = torch.ops.aten.addmm.default(arg186_1, view_286, permute_151);  arg186_1 = view_286 = permute_151 = None
+        view_287: "f32[1, 48, 1024]" = torch.ops.aten.reshape.default(addmm_55, [1, 48, 1024]);  addmm_55 = None
+
+        # File: /workspace/work/model/deps/transformers/activations.py:89 in forward, code: return self.act(input)
+        mul_61: "f32[1, 48, 1024]" = torch.ops.aten.mul.Tensor(view_287, 0.5)
+        mul_62: "f32[1, 48, 1024]" = torch.ops.aten.mul.Tensor(view_287, 0.7071067811865476);  view_287 = None
+        erf_7: "f32[1, 48, 1024]" = torch.ops.aten.erf.default(mul_62);  mul_62 = None
+        add_98: "f32[1, 48, 1024]" = torch.ops.aten.add.Tensor(erf_7, 1);  erf_7 = None
+        mul_63: "f32[1, 48, 1024]" = torch.ops.aten.mul.Tensor(mul_61, add_98);  mul_61 = add_98 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:346 in forward, code: hidden_states = self.dense(hidden_states)
+        view_288: "f32[48, 1024]" = torch.ops.aten.reshape.default(mul_63, [48, 1024]);  mul_63 = None
+        permute_152: "f32[1024, 256]" = self._frozen_param351
+        addmm_56: "f32[48, 256]" = torch.ops.aten.addmm.default(arg188_1, view_288, permute_152);  arg188_1 = view_288 = permute_152 = None
+        view_289: "f32[1, 48, 256]" = torch.ops.aten.reshape.default(addmm_56, [1, 48, 256]);  addmm_56 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:348 in forward, code: hidden_states = self.LayerNorm(hidden_states + input_tensor)
+        add_99: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(view_289, add_97);  view_289 = add_97 = None
+        var_mean_16 = torch.ops.aten.var_mean.correction(add_99, [2], correction = 0, keepdim = True)
+        getitem_32: "f32[1, 48, 1]" = var_mean_16[0]
+        getitem_33: "f32[1, 48, 1]" = var_mean_16[1];  var_mean_16 = None
+        add_100: "f32[1, 48, 1]" = torch.ops.aten.add.Tensor(getitem_32, 1e-12);  getitem_32 = None
+        rsqrt_16: "f32[1, 48, 1]" = torch.ops.aten.rsqrt.default(add_100);  add_100 = None
+        sub_32: "f32[1, 48, 256]" = torch.ops.aten.sub.Tensor(add_99, getitem_33);  add_99 = getitem_33 = None
+        mul_64: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(sub_32, rsqrt_16);  sub_32 = rsqrt_16 = None
+        mul_65: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(mul_64, arg189_1);  mul_64 = arg189_1 = None
+        add_101: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(mul_65, arg190_1);  mul_65 = arg190_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:188 in forward, code: mixed_key_layer = self.key(hidden_states)
+        view_290: "f32[48, 256]" = torch.ops.aten.reshape.default(add_101, [48, 256])
+
+        # No stacktrace found for following nodes
+        cat_default_7: "f32[384]" = self._frozen_param412
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:191 in forward, code: mixed_key_conv_attn_layer = self.key_conv_attn_layer(hidden_states.transpose(1, 2))
+        permute_155: "f32[1, 256, 48]" = torch.ops.aten.permute.default(add_101, [0, 2, 1])
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:126 in forward, code: x = self.depthwise(hidden_states)
+        convolution_16: "f32[1, 256, 48]" = torch.ops.aten.convolution.default(permute_155, arg195_1, None, [1], [4], [1], False, [0], 256);  permute_155 = arg195_1 = None
+
+        # No stacktrace found for following nodes
+        add_tensor_3: "f32[128]" = self._frozen_param392
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:127 in forward, code: x = self.pointwise(x)
+        convolution_default_3: "f32[1, 128, 48]" = torch.ops.aten.convolution.default(convolution_16, arg196_1, add_tensor_3, [1], [0], [1], False, [0], 1);  convolution_16 = arg196_1 = add_tensor_3 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:194 in forward, code: mixed_query_layer = self.query(hidden_states)
+        permute_157: "f32[256, 128]" = self._frozen_param354
+        addmm_59: "f32[48, 128]" = torch.ops.aten.addmm.default(arg199_1, view_290, permute_157);  arg199_1 = permute_157 = None
+        view_295: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(addmm_59, [1, 48, 128]);  addmm_59 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:195 in forward, code: query_layer = mixed_query_layer.view(hidden_shape).transpose(1, 2)
+        view_296: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_295, [1, 48, -1, 64])
+        permute_158: "f32[1, 2, 48, 64]" = torch.ops.aten.permute.default(view_296, [0, 2, 1, 3]);  view_296 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:192 in forward, code: mixed_key_conv_attn_layer = mixed_key_conv_attn_layer.transpose(1, 2)
+        permute_161: "f32[1, 48, 128]" = torch.ops.aten.permute.default(convolution_default_3, [0, 2, 1]);  convolution_default_3 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:200 in forward, code: conv_attn_layer = torch.multiply(mixed_key_conv_attn_layer, mixed_query_layer)
+        mul_66: "f32[1, 48, 128]" = torch.ops.aten.mul.Tensor(permute_161, view_295);  permute_161 = view_295 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)
+        permute_162: "f32[128, 18]" = self._frozen_param355
+        view_299: "f32[48, 128]" = torch.ops.aten.reshape.default(mul_66, [48, 128]);  mul_66 = None
+        mm_8: "f32[48, 18]" = torch.ops.aten.mm.default(view_299, permute_162);  view_299 = permute_162 = None
+        view_300: "f32[1, 48, 18]" = torch.ops.aten.reshape.default(mm_8, [1, 48, 18]);  mm_8 = None
+        add_103: "f32[1, 48, 18]" = torch.ops.aten.add.Tensor(view_300, arg201_1);  view_300 = arg201_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:203 in forward, code: conv_kernel_layer = torch.reshape(conv_kernel_layer, [-1, self.conv_kernel_size, 1])
+        view_301: "f32[96, 9, 1]" = torch.ops.aten.reshape.default(add_103, [-1, 9, 1]);  add_103 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:204 in forward, code: conv_kernel_layer = torch.softmax(conv_kernel_layer, dim=1)
+        amax_16: "f32[96, 1, 1]" = torch.ops.aten.amax.default(view_301, [1], True)
+        sub_33: "f32[96, 9, 1]" = torch.ops.aten.sub.Tensor(view_301, amax_16);  view_301 = amax_16 = None
+        exp_16: "f32[96, 9, 1]" = torch.ops.aten.exp.default(sub_33);  sub_33 = None
+        sum_17: "f32[96, 1, 1]" = torch.ops.aten.sum.dim_IntList(exp_16, [1], True)
+        div_24: "f32[96, 9, 1]" = torch.ops.aten.div.Tensor(exp_16, sum_17);  exp_16 = sum_17 = None
+
+        # No stacktrace found for following nodes
+        cat_default_6: "f32[256, 384]" = self._frozen_param413
+        addmm_default_3: "f32[48, 384]" = torch.ops.aten.addmm.default(cat_default_7, view_290, cat_default_6);  cat_default_7 = view_290 = cat_default_6 = None
+        split_with_sizes_default_3 = torch.ops.aten.split_with_sizes.default(addmm_default_3, [128, 128, 128], 1);  addmm_default_3 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:206 in forward, code: conv_out_layer = self.conv_out_layer(hidden_states)
+        getitem_59: "f32[48, 128]" = split_with_sizes_default_3[0]
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:188 in forward, code: mixed_key_layer = self.key(hidden_states)
+        getitem_60: "f32[48, 128]" = split_with_sizes_default_3[1]
+        view_291: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(getitem_60, [1, 48, 128]);  getitem_60 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:197 in forward, code: key_layer = mixed_key_layer.view(hidden_shape).transpose(1, 2)
+        view_297: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_291, [1, 48, -1, 64]);  view_291 = None
+        permute_159: "f32[1, 2, 48, 64]" = torch.ops.aten.permute.default(view_297, [0, 2, 1, 3]);  view_297 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:189 in forward, code: mixed_value_layer = self.value(hidden_states)
+        getitem_61: "f32[48, 128]" = split_with_sizes_default_3[2];  split_with_sizes_default_3 = None
+        view_293: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(getitem_61, [1, 48, 128]);  getitem_61 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:198 in forward, code: value_layer = mixed_value_layer.view(hidden_shape).transpose(1, 2)
+        view_298: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_293, [1, 48, -1, 64]);  view_293 = None
+        permute_160: "f32[1, 2, 48, 64]" = torch.ops.aten.permute.default(view_298, [0, 2, 1, 3]);  view_298 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:206 in forward, code: conv_out_layer = self.conv_out_layer(hidden_states)
+        view_303: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(getitem_59, [1, 48, 128]);  getitem_59 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:208 in forward, code: conv_out_layer = conv_out_layer.transpose(1, 2).contiguous().unsqueeze(-1)
+        permute_164: "f32[1, 128, 48]" = torch.ops.aten.permute.default(view_303, [0, 2, 1]);  view_303 = None
+        clone_24: "f32[1, 128, 48]" = torch.ops.aten.clone.default(permute_164, memory_format = torch.contiguous_format);  permute_164 = None
+        unsqueeze_65: "f32[1, 128, 48, 1]" = torch.ops.aten.unsqueeze.default(clone_24, -1);  clone_24 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:209 in forward, code: conv_out_layer = nn.functional.unfold(
+        constant_pad_nd_8: "f32[1, 128, 56, 1]" = torch.ops.aten.constant_pad_nd.default(unsqueeze_65, [0, 0, 4, 4], 0.0);  unsqueeze_65 = None
+        index_9: "f32[1, 128, 9, 48, 1, 1]" = torch.ops.aten.index.Tensor(constant_pad_nd_8, [None, None, unsqueeze_15, add_9]);  constant_pad_nd_8 = None
+        permute_165: "f32[1, 128, 9, 1, 48, 1]" = torch.ops.aten.permute.default(index_9, [0, 1, 2, 4, 3, 5]);  index_9 = None
+        view_305: "f32[1, 1152, 48]" = torch.ops.aten.reshape.default(permute_165, [1, 1152, 48]);  permute_165 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:216 in forward, code: conv_out_layer = conv_out_layer.transpose(1, 2).reshape(
+        permute_166: "f32[1, 48, 1152]" = torch.ops.aten.permute.default(view_305, [0, 2, 1]);  view_305 = None
+        view_306: "f32[1, 48, 128, 9]" = torch.ops.aten.reshape.default(permute_166, [1, 48, 128, 9]);  permute_166 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:219 in forward, code: conv_out_layer = torch.reshape(conv_out_layer, [-1, self.attention_head_size, self.conv_kernel_size])
+        clone_25: "f32[1, 48, 128, 9]" = torch.ops.aten.clone.default(view_306, memory_format = torch.contiguous_format);  view_306 = None
+        view_307: "f32[96, 64, 9]" = torch.ops.aten.reshape.default(clone_25, [96, 64, 9]);  clone_25 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:220 in forward, code: conv_out_layer = torch.matmul(conv_out_layer, conv_kernel_layer)
+        expand_50: "f32[96, 64, 9]" = torch.ops.aten.expand.default(view_307, [96, 64, 9]);  view_307 = None
+        expand_51: "f32[96, 9, 1]" = torch.ops.aten.expand.default(div_24, [96, 9, 1]);  div_24 = None
+        bmm_24: "f32[96, 64, 1]" = torch.ops.aten.bmm.default(expand_50, expand_51);  expand_50 = expand_51 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:221 in forward, code: conv_out_layer = torch.reshape(conv_out_layer, [-1, self.all_head_size])
+        view_311: "f32[48, 128]" = torch.ops.aten.reshape.default(bmm_24, [-1, 128]);  bmm_24 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:224 in forward, code: attention_scores = torch.matmul(query_layer, key_layer.transpose(-1, -2))
+        permute_167: "f32[1, 2, 64, 48]" = torch.ops.aten.permute.default(permute_159, [0, 1, 3, 2]);  permute_159 = None
+        expand_52: "f32[1, 2, 48, 64]" = torch.ops.aten.expand.default(permute_158, [1, 2, 48, 64]);  permute_158 = None
+        view_312: "f32[2, 48, 64]" = torch.ops.aten.reshape.default(expand_52, [2, 48, 64]);  expand_52 = None
+        expand_53: "f32[1, 2, 64, 48]" = torch.ops.aten.expand.default(permute_167, [1, 2, 64, 48]);  permute_167 = None
+        view_313: "f32[2, 64, 48]" = torch.ops.aten.reshape.default(expand_53, [2, 64, 48]);  expand_53 = None
+        bmm_25: "f32[2, 48, 48]" = torch.ops.aten.bmm.default(view_312, view_313);  view_312 = view_313 = None
+        view_314: "f32[1, 2, 48, 48]" = torch.ops.aten.reshape.default(bmm_25, [1, 2, 48, 48]);  bmm_25 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:225 in forward, code: attention_scores = attention_scores / math.sqrt(self.attention_head_size)
+        div_25: "f32[1, 2, 48, 48]" = torch.ops.aten.div.Tensor(view_314, 8.0);  view_314 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:228 in forward, code: attention_scores = attention_scores + attention_mask
+        add_106: "f32[1, 2, 48, 48]" = torch.ops.aten.add.Tensor(div_25, where);  div_25 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:231 in forward, code: attention_probs = nn.functional.softmax(attention_scores, dim=-1)
+        amax_17: "f32[1, 2, 48, 1]" = torch.ops.aten.amax.default(add_106, [-1], True)
+        sub_34: "f32[1, 2, 48, 48]" = torch.ops.aten.sub.Tensor(add_106, amax_17);  add_106 = amax_17 = None
+        exp_17: "f32[1, 2, 48, 48]" = torch.ops.aten.exp.default(sub_34);  sub_34 = None
+        sum_18: "f32[1, 2, 48, 1]" = torch.ops.aten.sum.dim_IntList(exp_17, [-1], True)
+        div_26: "f32[1, 2, 48, 48]" = torch.ops.aten.div.Tensor(exp_17, sum_18);  exp_17 = sum_18 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:237 in forward, code: context_layer = torch.matmul(attention_probs, value_layer)
+        expand_54: "f32[1, 2, 48, 48]" = torch.ops.aten.expand.default(div_26, [1, 2, 48, 48]);  div_26 = None
+        view_315: "f32[2, 48, 48]" = torch.ops.aten.reshape.default(expand_54, [2, 48, 48]);  expand_54 = None
+        expand_55: "f32[1, 2, 48, 64]" = torch.ops.aten.expand.default(permute_160, [1, 2, 48, 64]);  permute_160 = None
+        view_316: "f32[2, 48, 64]" = torch.ops.aten.reshape.default(expand_55, [2, 48, 64]);  expand_55 = None
+        bmm_26: "f32[2, 48, 64]" = torch.ops.aten.bmm.default(view_315, view_316);  view_315 = view_316 = None
+        view_317: "f32[1, 2, 48, 64]" = torch.ops.aten.reshape.default(bmm_26, [1, 2, 48, 64]);  bmm_26 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:238 in forward, code: context_layer = context_layer.permute(0, 2, 1, 3).contiguous()
+        permute_168: "f32[1, 48, 2, 64]" = torch.ops.aten.permute.default(view_317, [0, 2, 1, 3]);  view_317 = None
+        clone_26: "f32[1, 48, 2, 64]" = torch.ops.aten.clone.default(permute_168, memory_format = torch.contiguous_format);  permute_168 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:240 in forward, code: conv_out = torch.reshape(
+        view_318: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_311, [1, -1, 2, 64]);  view_311 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:243 in forward, code: context_layer = torch.cat([context_layer, conv_out], 2)
+        cat_8: "f32[1, 48, 4, 64]" = torch.ops.aten.cat.default([clone_26, view_318], 2);  clone_26 = view_318 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:249 in forward, code: context_layer = context_layer.view(*new_context_layer_shape)
+        view_319: "f32[1, 48, 256]" = torch.ops.aten.reshape.default(cat_8, [1, 48, 256]);  cat_8 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:262 in forward, code: hidden_states = self.dense(hidden_states)
+        view_320: "f32[48, 256]" = torch.ops.aten.reshape.default(view_319, [48, 256]);  view_319 = None
+        permute_169: "f32[256, 256]" = self._frozen_param357
+        addmm_61: "f32[48, 256]" = torch.ops.aten.addmm.default(arg205_1, view_320, permute_169);  arg205_1 = view_320 = permute_169 = None
+        view_321: "f32[1, 48, 256]" = torch.ops.aten.reshape.default(addmm_61, [1, 48, 256]);  addmm_61 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:264 in forward, code: hidden_states = self.LayerNorm(hidden_states + input_tensor)
+        add_107: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(view_321, add_101);  view_321 = add_101 = None
+        var_mean_17 = torch.ops.aten.var_mean.correction(add_107, [2], correction = 0, keepdim = True)
+        getitem_34: "f32[1, 48, 1]" = var_mean_17[0]
+        getitem_35: "f32[1, 48, 1]" = var_mean_17[1];  var_mean_17 = None
+        add_108: "f32[1, 48, 1]" = torch.ops.aten.add.Tensor(getitem_34, 1e-12);  getitem_34 = None
+        rsqrt_17: "f32[1, 48, 1]" = torch.ops.aten.rsqrt.default(add_108);  add_108 = None
+        sub_35: "f32[1, 48, 256]" = torch.ops.aten.sub.Tensor(add_107, getitem_35);  add_107 = getitem_35 = None
+        mul_67: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(sub_35, rsqrt_17);  sub_35 = rsqrt_17 = None
+        mul_68: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(mul_67, arg206_1);  mul_67 = arg206_1 = None
+        add_109: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(mul_68, arg207_1);  mul_68 = arg207_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:328 in forward, code: hidden_states = self.dense(hidden_states)
+        view_322: "f32[48, 256]" = torch.ops.aten.reshape.default(add_109, [48, 256])
+        permute_170: "f32[256, 1024]" = self._frozen_param358
+        addmm_62: "f32[48, 1024]" = torch.ops.aten.addmm.default(arg209_1, view_322, permute_170);  arg209_1 = view_322 = permute_170 = None
+        view_323: "f32[1, 48, 1024]" = torch.ops.aten.reshape.default(addmm_62, [1, 48, 1024]);  addmm_62 = None
+
+        # File: /workspace/work/model/deps/transformers/activations.py:89 in forward, code: return self.act(input)
+        mul_69: "f32[1, 48, 1024]" = torch.ops.aten.mul.Tensor(view_323, 0.5)
+        mul_70: "f32[1, 48, 1024]" = torch.ops.aten.mul.Tensor(view_323, 0.7071067811865476);  view_323 = None
+        erf_8: "f32[1, 48, 1024]" = torch.ops.aten.erf.default(mul_70);  mul_70 = None
+        add_110: "f32[1, 48, 1024]" = torch.ops.aten.add.Tensor(erf_8, 1);  erf_8 = None
+        mul_71: "f32[1, 48, 1024]" = torch.ops.aten.mul.Tensor(mul_69, add_110);  mul_69 = add_110 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:346 in forward, code: hidden_states = self.dense(hidden_states)
+        view_324: "f32[48, 1024]" = torch.ops.aten.reshape.default(mul_71, [48, 1024]);  mul_71 = None
+        permute_171: "f32[1024, 256]" = self._frozen_param359
+        addmm_63: "f32[48, 256]" = torch.ops.aten.addmm.default(arg211_1, view_324, permute_171);  arg211_1 = view_324 = permute_171 = None
+        view_325: "f32[1, 48, 256]" = torch.ops.aten.reshape.default(addmm_63, [1, 48, 256]);  addmm_63 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:348 in forward, code: hidden_states = self.LayerNorm(hidden_states + input_tensor)
+        add_111: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(view_325, add_109);  view_325 = add_109 = None
+        var_mean_18 = torch.ops.aten.var_mean.correction(add_111, [2], correction = 0, keepdim = True)
+        getitem_36: "f32[1, 48, 1]" = var_mean_18[0]
+        getitem_37: "f32[1, 48, 1]" = var_mean_18[1];  var_mean_18 = None
+        add_112: "f32[1, 48, 1]" = torch.ops.aten.add.Tensor(getitem_36, 1e-12);  getitem_36 = None
+        rsqrt_18: "f32[1, 48, 1]" = torch.ops.aten.rsqrt.default(add_112);  add_112 = None
+        sub_36: "f32[1, 48, 256]" = torch.ops.aten.sub.Tensor(add_111, getitem_37);  add_111 = getitem_37 = None
+        mul_72: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(sub_36, rsqrt_18);  sub_36 = rsqrt_18 = None
+        mul_73: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(mul_72, arg212_1);  mul_72 = arg212_1 = None
+        add_113: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(mul_73, arg213_1);  mul_73 = arg213_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:188 in forward, code: mixed_key_layer = self.key(hidden_states)
+        view_326: "f32[48, 256]" = torch.ops.aten.reshape.default(add_113, [48, 256])
+
+        # No stacktrace found for following nodes
+        cat_default_5: "f32[384]" = self._frozen_param414
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:191 in forward, code: mixed_key_conv_attn_layer = self.key_conv_attn_layer(hidden_states.transpose(1, 2))
+        permute_174: "f32[1, 256, 48]" = torch.ops.aten.permute.default(add_113, [0, 2, 1])
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:126 in forward, code: x = self.depthwise(hidden_states)
+        convolution_18: "f32[1, 256, 48]" = torch.ops.aten.convolution.default(permute_174, arg218_1, None, [1], [4], [1], False, [0], 256);  permute_174 = arg218_1 = None
+
+        # No stacktrace found for following nodes
+        add_tensor_2: "f32[128]" = self._frozen_param393
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:127 in forward, code: x = self.pointwise(x)
+        convolution_default_2: "f32[1, 128, 48]" = torch.ops.aten.convolution.default(convolution_18, arg219_1, add_tensor_2, [1], [0], [1], False, [0], 1);  convolution_18 = arg219_1 = add_tensor_2 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:194 in forward, code: mixed_query_layer = self.query(hidden_states)
+        permute_176: "f32[256, 128]" = self._frozen_param362
+        addmm_66: "f32[48, 128]" = torch.ops.aten.addmm.default(arg222_1, view_326, permute_176);  arg222_1 = permute_176 = None
+        view_331: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(addmm_66, [1, 48, 128]);  addmm_66 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:195 in forward, code: query_layer = mixed_query_layer.view(hidden_shape).transpose(1, 2)
+        view_332: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_331, [1, 48, -1, 64])
+        permute_177: "f32[1, 2, 48, 64]" = torch.ops.aten.permute.default(view_332, [0, 2, 1, 3]);  view_332 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:192 in forward, code: mixed_key_conv_attn_layer = mixed_key_conv_attn_layer.transpose(1, 2)
+        permute_180: "f32[1, 48, 128]" = torch.ops.aten.permute.default(convolution_default_2, [0, 2, 1]);  convolution_default_2 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:200 in forward, code: conv_attn_layer = torch.multiply(mixed_key_conv_attn_layer, mixed_query_layer)
+        mul_74: "f32[1, 48, 128]" = torch.ops.aten.mul.Tensor(permute_180, view_331);  permute_180 = view_331 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)
+        permute_181: "f32[128, 18]" = self._frozen_param363
+        view_335: "f32[48, 128]" = torch.ops.aten.reshape.default(mul_74, [48, 128]);  mul_74 = None
+        mm_9: "f32[48, 18]" = torch.ops.aten.mm.default(view_335, permute_181);  view_335 = permute_181 = None
+        view_336: "f32[1, 48, 18]" = torch.ops.aten.reshape.default(mm_9, [1, 48, 18]);  mm_9 = None
+        add_115: "f32[1, 48, 18]" = torch.ops.aten.add.Tensor(view_336, arg224_1);  view_336 = arg224_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:203 in forward, code: conv_kernel_layer = torch.reshape(conv_kernel_layer, [-1, self.conv_kernel_size, 1])
+        view_337: "f32[96, 9, 1]" = torch.ops.aten.reshape.default(add_115, [-1, 9, 1]);  add_115 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:204 in forward, code: conv_kernel_layer = torch.softmax(conv_kernel_layer, dim=1)
+        amax_18: "f32[96, 1, 1]" = torch.ops.aten.amax.default(view_337, [1], True)
+        sub_37: "f32[96, 9, 1]" = torch.ops.aten.sub.Tensor(view_337, amax_18);  view_337 = amax_18 = None
+        exp_18: "f32[96, 9, 1]" = torch.ops.aten.exp.default(sub_37);  sub_37 = None
+        sum_19: "f32[96, 1, 1]" = torch.ops.aten.sum.dim_IntList(exp_18, [1], True)
+        div_27: "f32[96, 9, 1]" = torch.ops.aten.div.Tensor(exp_18, sum_19);  exp_18 = sum_19 = None
+
+        # No stacktrace found for following nodes
+        cat_default_4: "f32[256, 384]" = self._frozen_param415
+        addmm_default_2: "f32[48, 384]" = torch.ops.aten.addmm.default(cat_default_5, view_326, cat_default_4);  cat_default_5 = view_326 = cat_default_4 = None
+        split_with_sizes_default_2 = torch.ops.aten.split_with_sizes.default(addmm_default_2, [128, 128, 128], 1);  addmm_default_2 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:206 in forward, code: conv_out_layer = self.conv_out_layer(hidden_states)
+        getitem_56: "f32[48, 128]" = split_with_sizes_default_2[0]
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:188 in forward, code: mixed_key_layer = self.key(hidden_states)
+        getitem_57: "f32[48, 128]" = split_with_sizes_default_2[1]
+        view_327: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(getitem_57, [1, 48, 128]);  getitem_57 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:197 in forward, code: key_layer = mixed_key_layer.view(hidden_shape).transpose(1, 2)
+        view_333: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_327, [1, 48, -1, 64]);  view_327 = None
+        permute_178: "f32[1, 2, 48, 64]" = torch.ops.aten.permute.default(view_333, [0, 2, 1, 3]);  view_333 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:189 in forward, code: mixed_value_layer = self.value(hidden_states)
+        getitem_58: "f32[48, 128]" = split_with_sizes_default_2[2];  split_with_sizes_default_2 = None
+        view_329: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(getitem_58, [1, 48, 128]);  getitem_58 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:198 in forward, code: value_layer = mixed_value_layer.view(hidden_shape).transpose(1, 2)
+        view_334: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_329, [1, 48, -1, 64]);  view_329 = None
+        permute_179: "f32[1, 2, 48, 64]" = torch.ops.aten.permute.default(view_334, [0, 2, 1, 3]);  view_334 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:206 in forward, code: conv_out_layer = self.conv_out_layer(hidden_states)
+        view_339: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(getitem_56, [1, 48, 128]);  getitem_56 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:208 in forward, code: conv_out_layer = conv_out_layer.transpose(1, 2).contiguous().unsqueeze(-1)
+        permute_183: "f32[1, 128, 48]" = torch.ops.aten.permute.default(view_339, [0, 2, 1]);  view_339 = None
+        clone_27: "f32[1, 128, 48]" = torch.ops.aten.clone.default(permute_183, memory_format = torch.contiguous_format);  permute_183 = None
+        unsqueeze_72: "f32[1, 128, 48, 1]" = torch.ops.aten.unsqueeze.default(clone_27, -1);  clone_27 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:209 in forward, code: conv_out_layer = nn.functional.unfold(
+        constant_pad_nd_9: "f32[1, 128, 56, 1]" = torch.ops.aten.constant_pad_nd.default(unsqueeze_72, [0, 0, 4, 4], 0.0);  unsqueeze_72 = None
+        index_10: "f32[1, 128, 9, 48, 1, 1]" = torch.ops.aten.index.Tensor(constant_pad_nd_9, [None, None, unsqueeze_15, add_9]);  constant_pad_nd_9 = None
+        permute_184: "f32[1, 128, 9, 1, 48, 1]" = torch.ops.aten.permute.default(index_10, [0, 1, 2, 4, 3, 5]);  index_10 = None
+        view_341: "f32[1, 1152, 48]" = torch.ops.aten.reshape.default(permute_184, [1, 1152, 48]);  permute_184 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:216 in forward, code: conv_out_layer = conv_out_layer.transpose(1, 2).reshape(
+        permute_185: "f32[1, 48, 1152]" = torch.ops.aten.permute.default(view_341, [0, 2, 1]);  view_341 = None
+        view_342: "f32[1, 48, 128, 9]" = torch.ops.aten.reshape.default(permute_185, [1, 48, 128, 9]);  permute_185 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:219 in forward, code: conv_out_layer = torch.reshape(conv_out_layer, [-1, self.attention_head_size, self.conv_kernel_size])
+        clone_28: "f32[1, 48, 128, 9]" = torch.ops.aten.clone.default(view_342, memory_format = torch.contiguous_format);  view_342 = None
+        view_343: "f32[96, 64, 9]" = torch.ops.aten.reshape.default(clone_28, [96, 64, 9]);  clone_28 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:220 in forward, code: conv_out_layer = torch.matmul(conv_out_layer, conv_kernel_layer)
+        expand_56: "f32[96, 64, 9]" = torch.ops.aten.expand.default(view_343, [96, 64, 9]);  view_343 = None
+        expand_57: "f32[96, 9, 1]" = torch.ops.aten.expand.default(div_27, [96, 9, 1]);  div_27 = None
+        bmm_27: "f32[96, 64, 1]" = torch.ops.aten.bmm.default(expand_56, expand_57);  expand_56 = expand_57 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:221 in forward, code: conv_out_layer = torch.reshape(conv_out_layer, [-1, self.all_head_size])
+        view_347: "f32[48, 128]" = torch.ops.aten.reshape.default(bmm_27, [-1, 128]);  bmm_27 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:224 in forward, code: attention_scores = torch.matmul(query_layer, key_layer.transpose(-1, -2))
+        permute_186: "f32[1, 2, 64, 48]" = torch.ops.aten.permute.default(permute_178, [0, 1, 3, 2]);  permute_178 = None
+        expand_58: "f32[1, 2, 48, 64]" = torch.ops.aten.expand.default(permute_177, [1, 2, 48, 64]);  permute_177 = None
+        view_348: "f32[2, 48, 64]" = torch.ops.aten.reshape.default(expand_58, [2, 48, 64]);  expand_58 = None
+        expand_59: "f32[1, 2, 64, 48]" = torch.ops.aten.expand.default(permute_186, [1, 2, 64, 48]);  permute_186 = None
+        view_349: "f32[2, 64, 48]" = torch.ops.aten.reshape.default(expand_59, [2, 64, 48]);  expand_59 = None
+        bmm_28: "f32[2, 48, 48]" = torch.ops.aten.bmm.default(view_348, view_349);  view_348 = view_349 = None
+        view_350: "f32[1, 2, 48, 48]" = torch.ops.aten.reshape.default(bmm_28, [1, 2, 48, 48]);  bmm_28 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:225 in forward, code: attention_scores = attention_scores / math.sqrt(self.attention_head_size)
+        div_28: "f32[1, 2, 48, 48]" = torch.ops.aten.div.Tensor(view_350, 8.0);  view_350 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:228 in forward, code: attention_scores = attention_scores + attention_mask
+        add_118: "f32[1, 2, 48, 48]" = torch.ops.aten.add.Tensor(div_28, where);  div_28 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:231 in forward, code: attention_probs = nn.functional.softmax(attention_scores, dim=-1)
+        amax_19: "f32[1, 2, 48, 1]" = torch.ops.aten.amax.default(add_118, [-1], True)
+        sub_38: "f32[1, 2, 48, 48]" = torch.ops.aten.sub.Tensor(add_118, amax_19);  add_118 = amax_19 = None
+        exp_19: "f32[1, 2, 48, 48]" = torch.ops.aten.exp.default(sub_38);  sub_38 = None
+        sum_20: "f32[1, 2, 48, 1]" = torch.ops.aten.sum.dim_IntList(exp_19, [-1], True)
+        div_29: "f32[1, 2, 48, 48]" = torch.ops.aten.div.Tensor(exp_19, sum_20);  exp_19 = sum_20 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:237 in forward, code: context_layer = torch.matmul(attention_probs, value_layer)
+        expand_60: "f32[1, 2, 48, 48]" = torch.ops.aten.expand.default(div_29, [1, 2, 48, 48]);  div_29 = None
+        view_351: "f32[2, 48, 48]" = torch.ops.aten.reshape.default(expand_60, [2, 48, 48]);  expand_60 = None
+        expand_61: "f32[1, 2, 48, 64]" = torch.ops.aten.expand.default(permute_179, [1, 2, 48, 64]);  permute_179 = None
+        view_352: "f32[2, 48, 64]" = torch.ops.aten.reshape.default(expand_61, [2, 48, 64]);  expand_61 = None
+        bmm_29: "f32[2, 48, 64]" = torch.ops.aten.bmm.default(view_351, view_352);  view_351 = view_352 = None
+        view_353: "f32[1, 2, 48, 64]" = torch.ops.aten.reshape.default(bmm_29, [1, 2, 48, 64]);  bmm_29 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:238 in forward, code: context_layer = context_layer.permute(0, 2, 1, 3).contiguous()
+        permute_187: "f32[1, 48, 2, 64]" = torch.ops.aten.permute.default(view_353, [0, 2, 1, 3]);  view_353 = None
+        clone_29: "f32[1, 48, 2, 64]" = torch.ops.aten.clone.default(permute_187, memory_format = torch.contiguous_format);  permute_187 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:240 in forward, code: conv_out = torch.reshape(
+        view_354: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_347, [1, -1, 2, 64]);  view_347 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:243 in forward, code: context_layer = torch.cat([context_layer, conv_out], 2)
+        cat_9: "f32[1, 48, 4, 64]" = torch.ops.aten.cat.default([clone_29, view_354], 2);  clone_29 = view_354 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:249 in forward, code: context_layer = context_layer.view(*new_context_layer_shape)
+        view_355: "f32[1, 48, 256]" = torch.ops.aten.reshape.default(cat_9, [1, 48, 256]);  cat_9 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:262 in forward, code: hidden_states = self.dense(hidden_states)
+        view_356: "f32[48, 256]" = torch.ops.aten.reshape.default(view_355, [48, 256]);  view_355 = None
+        permute_188: "f32[256, 256]" = self._frozen_param365
+        addmm_68: "f32[48, 256]" = torch.ops.aten.addmm.default(arg228_1, view_356, permute_188);  arg228_1 = view_356 = permute_188 = None
+        view_357: "f32[1, 48, 256]" = torch.ops.aten.reshape.default(addmm_68, [1, 48, 256]);  addmm_68 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:264 in forward, code: hidden_states = self.LayerNorm(hidden_states + input_tensor)
+        add_119: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(view_357, add_113);  view_357 = add_113 = None
+        var_mean_19 = torch.ops.aten.var_mean.correction(add_119, [2], correction = 0, keepdim = True)
+        getitem_38: "f32[1, 48, 1]" = var_mean_19[0]
+        getitem_39: "f32[1, 48, 1]" = var_mean_19[1];  var_mean_19 = None
+        add_120: "f32[1, 48, 1]" = torch.ops.aten.add.Tensor(getitem_38, 1e-12);  getitem_38 = None
+        rsqrt_19: "f32[1, 48, 1]" = torch.ops.aten.rsqrt.default(add_120);  add_120 = None
+        sub_39: "f32[1, 48, 256]" = torch.ops.aten.sub.Tensor(add_119, getitem_39);  add_119 = getitem_39 = None
+        mul_75: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(sub_39, rsqrt_19);  sub_39 = rsqrt_19 = None
+        mul_76: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(mul_75, arg229_1);  mul_75 = arg229_1 = None
+        add_121: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(mul_76, arg230_1);  mul_76 = arg230_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:328 in forward, code: hidden_states = self.dense(hidden_states)
+        view_358: "f32[48, 256]" = torch.ops.aten.reshape.default(add_121, [48, 256])
+        permute_189: "f32[256, 1024]" = self._frozen_param366
+        addmm_69: "f32[48, 1024]" = torch.ops.aten.addmm.default(arg232_1, view_358, permute_189);  arg232_1 = view_358 = permute_189 = None
+        view_359: "f32[1, 48, 1024]" = torch.ops.aten.reshape.default(addmm_69, [1, 48, 1024]);  addmm_69 = None
+
+        # File: /workspace/work/model/deps/transformers/activations.py:89 in forward, code: return self.act(input)
+        mul_77: "f32[1, 48, 1024]" = torch.ops.aten.mul.Tensor(view_359, 0.5)
+        mul_78: "f32[1, 48, 1024]" = torch.ops.aten.mul.Tensor(view_359, 0.7071067811865476);  view_359 = None
+        erf_9: "f32[1, 48, 1024]" = torch.ops.aten.erf.default(mul_78);  mul_78 = None
+        add_122: "f32[1, 48, 1024]" = torch.ops.aten.add.Tensor(erf_9, 1);  erf_9 = None
+        mul_79: "f32[1, 48, 1024]" = torch.ops.aten.mul.Tensor(mul_77, add_122);  mul_77 = add_122 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:346 in forward, code: hidden_states = self.dense(hidden_states)
+        view_360: "f32[48, 1024]" = torch.ops.aten.reshape.default(mul_79, [48, 1024]);  mul_79 = None
+        permute_190: "f32[1024, 256]" = self._frozen_param367
+        addmm_70: "f32[48, 256]" = torch.ops.aten.addmm.default(arg234_1, view_360, permute_190);  arg234_1 = view_360 = permute_190 = None
+        view_361: "f32[1, 48, 256]" = torch.ops.aten.reshape.default(addmm_70, [1, 48, 256]);  addmm_70 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:348 in forward, code: hidden_states = self.LayerNorm(hidden_states + input_tensor)
+        add_123: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(view_361, add_121);  view_361 = add_121 = None
+        var_mean_20 = torch.ops.aten.var_mean.correction(add_123, [2], correction = 0, keepdim = True)
+        getitem_40: "f32[1, 48, 1]" = var_mean_20[0]
+        getitem_41: "f32[1, 48, 1]" = var_mean_20[1];  var_mean_20 = None
+        add_124: "f32[1, 48, 1]" = torch.ops.aten.add.Tensor(getitem_40, 1e-12);  getitem_40 = None
+        rsqrt_20: "f32[1, 48, 1]" = torch.ops.aten.rsqrt.default(add_124);  add_124 = None
+        sub_40: "f32[1, 48, 256]" = torch.ops.aten.sub.Tensor(add_123, getitem_41);  add_123 = getitem_41 = None
+        mul_80: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(sub_40, rsqrt_20);  sub_40 = rsqrt_20 = None
+        mul_81: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(mul_80, arg235_1);  mul_80 = arg235_1 = None
+        add_125: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(mul_81, arg236_1);  mul_81 = arg236_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:188 in forward, code: mixed_key_layer = self.key(hidden_states)
+        view_362: "f32[48, 256]" = torch.ops.aten.reshape.default(add_125, [48, 256])
+
+        # No stacktrace found for following nodes
+        cat_default_3: "f32[384]" = self._frozen_param416
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:191 in forward, code: mixed_key_conv_attn_layer = self.key_conv_attn_layer(hidden_states.transpose(1, 2))
+        permute_193: "f32[1, 256, 48]" = torch.ops.aten.permute.default(add_125, [0, 2, 1])
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:126 in forward, code: x = self.depthwise(hidden_states)
+        convolution_20: "f32[1, 256, 48]" = torch.ops.aten.convolution.default(permute_193, arg241_1, None, [1], [4], [1], False, [0], 256);  permute_193 = arg241_1 = None
+
+        # No stacktrace found for following nodes
+        add_tensor_1: "f32[128]" = self._frozen_param394
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:127 in forward, code: x = self.pointwise(x)
+        convolution_default_1: "f32[1, 128, 48]" = torch.ops.aten.convolution.default(convolution_20, arg242_1, add_tensor_1, [1], [0], [1], False, [0], 1);  convolution_20 = arg242_1 = add_tensor_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:194 in forward, code: mixed_query_layer = self.query(hidden_states)
+        permute_195: "f32[256, 128]" = self._frozen_param370
+        addmm_73: "f32[48, 128]" = torch.ops.aten.addmm.default(arg245_1, view_362, permute_195);  arg245_1 = permute_195 = None
+        view_367: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(addmm_73, [1, 48, 128]);  addmm_73 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:195 in forward, code: query_layer = mixed_query_layer.view(hidden_shape).transpose(1, 2)
+        view_368: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_367, [1, 48, -1, 64])
+        permute_196: "f32[1, 2, 48, 64]" = torch.ops.aten.permute.default(view_368, [0, 2, 1, 3]);  view_368 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:192 in forward, code: mixed_key_conv_attn_layer = mixed_key_conv_attn_layer.transpose(1, 2)
+        permute_199: "f32[1, 48, 128]" = torch.ops.aten.permute.default(convolution_default_1, [0, 2, 1]);  convolution_default_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:200 in forward, code: conv_attn_layer = torch.multiply(mixed_key_conv_attn_layer, mixed_query_layer)
+        mul_82: "f32[1, 48, 128]" = torch.ops.aten.mul.Tensor(permute_199, view_367);  permute_199 = view_367 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)
+        permute_200: "f32[128, 18]" = self._frozen_param371
+        view_371: "f32[48, 128]" = torch.ops.aten.reshape.default(mul_82, [48, 128]);  mul_82 = None
+        mm_10: "f32[48, 18]" = torch.ops.aten.mm.default(view_371, permute_200);  view_371 = permute_200 = None
+        view_372: "f32[1, 48, 18]" = torch.ops.aten.reshape.default(mm_10, [1, 48, 18]);  mm_10 = None
+        add_127: "f32[1, 48, 18]" = torch.ops.aten.add.Tensor(view_372, arg247_1);  view_372 = arg247_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:203 in forward, code: conv_kernel_layer = torch.reshape(conv_kernel_layer, [-1, self.conv_kernel_size, 1])
+        view_373: "f32[96, 9, 1]" = torch.ops.aten.reshape.default(add_127, [-1, 9, 1]);  add_127 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:204 in forward, code: conv_kernel_layer = torch.softmax(conv_kernel_layer, dim=1)
+        amax_20: "f32[96, 1, 1]" = torch.ops.aten.amax.default(view_373, [1], True)
+        sub_41: "f32[96, 9, 1]" = torch.ops.aten.sub.Tensor(view_373, amax_20);  view_373 = amax_20 = None
+        exp_20: "f32[96, 9, 1]" = torch.ops.aten.exp.default(sub_41);  sub_41 = None
+        sum_21: "f32[96, 1, 1]" = torch.ops.aten.sum.dim_IntList(exp_20, [1], True)
+        div_30: "f32[96, 9, 1]" = torch.ops.aten.div.Tensor(exp_20, sum_21);  exp_20 = sum_21 = None
+
+        # No stacktrace found for following nodes
+        cat_default_2: "f32[256, 384]" = self._frozen_param417
+        addmm_default_1: "f32[48, 384]" = torch.ops.aten.addmm.default(cat_default_3, view_362, cat_default_2);  cat_default_3 = view_362 = cat_default_2 = None
+        split_with_sizes_default_1 = torch.ops.aten.split_with_sizes.default(addmm_default_1, [128, 128, 128], 1);  addmm_default_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:206 in forward, code: conv_out_layer = self.conv_out_layer(hidden_states)
+        getitem_53: "f32[48, 128]" = split_with_sizes_default_1[0]
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:188 in forward, code: mixed_key_layer = self.key(hidden_states)
+        getitem_54: "f32[48, 128]" = split_with_sizes_default_1[1]
+        view_363: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(getitem_54, [1, 48, 128]);  getitem_54 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:197 in forward, code: key_layer = mixed_key_layer.view(hidden_shape).transpose(1, 2)
+        view_369: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_363, [1, 48, -1, 64]);  view_363 = None
+        permute_197: "f32[1, 2, 48, 64]" = torch.ops.aten.permute.default(view_369, [0, 2, 1, 3]);  view_369 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:189 in forward, code: mixed_value_layer = self.value(hidden_states)
+        getitem_55: "f32[48, 128]" = split_with_sizes_default_1[2];  split_with_sizes_default_1 = None
+        view_365: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(getitem_55, [1, 48, 128]);  getitem_55 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:198 in forward, code: value_layer = mixed_value_layer.view(hidden_shape).transpose(1, 2)
+        view_370: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_365, [1, 48, -1, 64]);  view_365 = None
+        permute_198: "f32[1, 2, 48, 64]" = torch.ops.aten.permute.default(view_370, [0, 2, 1, 3]);  view_370 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:206 in forward, code: conv_out_layer = self.conv_out_layer(hidden_states)
+        view_375: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(getitem_53, [1, 48, 128]);  getitem_53 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:208 in forward, code: conv_out_layer = conv_out_layer.transpose(1, 2).contiguous().unsqueeze(-1)
+        permute_202: "f32[1, 128, 48]" = torch.ops.aten.permute.default(view_375, [0, 2, 1]);  view_375 = None
+        clone_30: "f32[1, 128, 48]" = torch.ops.aten.clone.default(permute_202, memory_format = torch.contiguous_format);  permute_202 = None
+        unsqueeze_79: "f32[1, 128, 48, 1]" = torch.ops.aten.unsqueeze.default(clone_30, -1);  clone_30 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:209 in forward, code: conv_out_layer = nn.functional.unfold(
+        constant_pad_nd_10: "f32[1, 128, 56, 1]" = torch.ops.aten.constant_pad_nd.default(unsqueeze_79, [0, 0, 4, 4], 0.0);  unsqueeze_79 = None
+        index_11: "f32[1, 128, 9, 48, 1, 1]" = torch.ops.aten.index.Tensor(constant_pad_nd_10, [None, None, unsqueeze_15, add_9]);  constant_pad_nd_10 = None
+        permute_203: "f32[1, 128, 9, 1, 48, 1]" = torch.ops.aten.permute.default(index_11, [0, 1, 2, 4, 3, 5]);  index_11 = None
+        view_377: "f32[1, 1152, 48]" = torch.ops.aten.reshape.default(permute_203, [1, 1152, 48]);  permute_203 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:216 in forward, code: conv_out_layer = conv_out_layer.transpose(1, 2).reshape(
+        permute_204: "f32[1, 48, 1152]" = torch.ops.aten.permute.default(view_377, [0, 2, 1]);  view_377 = None
+        view_378: "f32[1, 48, 128, 9]" = torch.ops.aten.reshape.default(permute_204, [1, 48, 128, 9]);  permute_204 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:219 in forward, code: conv_out_layer = torch.reshape(conv_out_layer, [-1, self.attention_head_size, self.conv_kernel_size])
+        clone_31: "f32[1, 48, 128, 9]" = torch.ops.aten.clone.default(view_378, memory_format = torch.contiguous_format);  view_378 = None
+        view_379: "f32[96, 64, 9]" = torch.ops.aten.reshape.default(clone_31, [96, 64, 9]);  clone_31 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:220 in forward, code: conv_out_layer = torch.matmul(conv_out_layer, conv_kernel_layer)
+        expand_62: "f32[96, 64, 9]" = torch.ops.aten.expand.default(view_379, [96, 64, 9]);  view_379 = None
+        expand_63: "f32[96, 9, 1]" = torch.ops.aten.expand.default(div_30, [96, 9, 1]);  div_30 = None
+        bmm_30: "f32[96, 64, 1]" = torch.ops.aten.bmm.default(expand_62, expand_63);  expand_62 = expand_63 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:221 in forward, code: conv_out_layer = torch.reshape(conv_out_layer, [-1, self.all_head_size])
+        view_383: "f32[48, 128]" = torch.ops.aten.reshape.default(bmm_30, [-1, 128]);  bmm_30 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:224 in forward, code: attention_scores = torch.matmul(query_layer, key_layer.transpose(-1, -2))
+        permute_205: "f32[1, 2, 64, 48]" = torch.ops.aten.permute.default(permute_197, [0, 1, 3, 2]);  permute_197 = None
+        expand_64: "f32[1, 2, 48, 64]" = torch.ops.aten.expand.default(permute_196, [1, 2, 48, 64]);  permute_196 = None
+        view_384: "f32[2, 48, 64]" = torch.ops.aten.reshape.default(expand_64, [2, 48, 64]);  expand_64 = None
+        expand_65: "f32[1, 2, 64, 48]" = torch.ops.aten.expand.default(permute_205, [1, 2, 64, 48]);  permute_205 = None
+        view_385: "f32[2, 64, 48]" = torch.ops.aten.reshape.default(expand_65, [2, 64, 48]);  expand_65 = None
+        bmm_31: "f32[2, 48, 48]" = torch.ops.aten.bmm.default(view_384, view_385);  view_384 = view_385 = None
+        view_386: "f32[1, 2, 48, 48]" = torch.ops.aten.reshape.default(bmm_31, [1, 2, 48, 48]);  bmm_31 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:225 in forward, code: attention_scores = attention_scores / math.sqrt(self.attention_head_size)
+        div_31: "f32[1, 2, 48, 48]" = torch.ops.aten.div.Tensor(view_386, 8.0);  view_386 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:228 in forward, code: attention_scores = attention_scores + attention_mask
+        add_130: "f32[1, 2, 48, 48]" = torch.ops.aten.add.Tensor(div_31, where);  div_31 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:231 in forward, code: attention_probs = nn.functional.softmax(attention_scores, dim=-1)
+        amax_21: "f32[1, 2, 48, 1]" = torch.ops.aten.amax.default(add_130, [-1], True)
+        sub_42: "f32[1, 2, 48, 48]" = torch.ops.aten.sub.Tensor(add_130, amax_21);  add_130 = amax_21 = None
+        exp_21: "f32[1, 2, 48, 48]" = torch.ops.aten.exp.default(sub_42);  sub_42 = None
+        sum_22: "f32[1, 2, 48, 1]" = torch.ops.aten.sum.dim_IntList(exp_21, [-1], True)
+        div_32: "f32[1, 2, 48, 48]" = torch.ops.aten.div.Tensor(exp_21, sum_22);  exp_21 = sum_22 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:237 in forward, code: context_layer = torch.matmul(attention_probs, value_layer)
+        expand_66: "f32[1, 2, 48, 48]" = torch.ops.aten.expand.default(div_32, [1, 2, 48, 48]);  div_32 = None
+        view_387: "f32[2, 48, 48]" = torch.ops.aten.reshape.default(expand_66, [2, 48, 48]);  expand_66 = None
+        expand_67: "f32[1, 2, 48, 64]" = torch.ops.aten.expand.default(permute_198, [1, 2, 48, 64]);  permute_198 = None
+        view_388: "f32[2, 48, 64]" = torch.ops.aten.reshape.default(expand_67, [2, 48, 64]);  expand_67 = None
+        bmm_32: "f32[2, 48, 64]" = torch.ops.aten.bmm.default(view_387, view_388);  view_387 = view_388 = None
+        view_389: "f32[1, 2, 48, 64]" = torch.ops.aten.reshape.default(bmm_32, [1, 2, 48, 64]);  bmm_32 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:238 in forward, code: context_layer = context_layer.permute(0, 2, 1, 3).contiguous()
+        permute_206: "f32[1, 48, 2, 64]" = torch.ops.aten.permute.default(view_389, [0, 2, 1, 3]);  view_389 = None
+        clone_32: "f32[1, 48, 2, 64]" = torch.ops.aten.clone.default(permute_206, memory_format = torch.contiguous_format);  permute_206 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:240 in forward, code: conv_out = torch.reshape(
+        view_390: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_383, [1, -1, 2, 64]);  view_383 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:243 in forward, code: context_layer = torch.cat([context_layer, conv_out], 2)
+        cat_10: "f32[1, 48, 4, 64]" = torch.ops.aten.cat.default([clone_32, view_390], 2);  clone_32 = view_390 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:249 in forward, code: context_layer = context_layer.view(*new_context_layer_shape)
+        view_391: "f32[1, 48, 256]" = torch.ops.aten.reshape.default(cat_10, [1, 48, 256]);  cat_10 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:262 in forward, code: hidden_states = self.dense(hidden_states)
+        view_392: "f32[48, 256]" = torch.ops.aten.reshape.default(view_391, [48, 256]);  view_391 = None
+        permute_207: "f32[256, 256]" = self._frozen_param373
+        addmm_75: "f32[48, 256]" = torch.ops.aten.addmm.default(arg251_1, view_392, permute_207);  arg251_1 = view_392 = permute_207 = None
+        view_393: "f32[1, 48, 256]" = torch.ops.aten.reshape.default(addmm_75, [1, 48, 256]);  addmm_75 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:264 in forward, code: hidden_states = self.LayerNorm(hidden_states + input_tensor)
+        add_131: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(view_393, add_125);  view_393 = add_125 = None
+        var_mean_21 = torch.ops.aten.var_mean.correction(add_131, [2], correction = 0, keepdim = True)
+        getitem_42: "f32[1, 48, 1]" = var_mean_21[0]
+        getitem_43: "f32[1, 48, 1]" = var_mean_21[1];  var_mean_21 = None
+        add_132: "f32[1, 48, 1]" = torch.ops.aten.add.Tensor(getitem_42, 1e-12);  getitem_42 = None
+        rsqrt_21: "f32[1, 48, 1]" = torch.ops.aten.rsqrt.default(add_132);  add_132 = None
+        sub_43: "f32[1, 48, 256]" = torch.ops.aten.sub.Tensor(add_131, getitem_43);  add_131 = getitem_43 = None
+        mul_83: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(sub_43, rsqrt_21);  sub_43 = rsqrt_21 = None
+        mul_84: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(mul_83, arg252_1);  mul_83 = arg252_1 = None
+        add_133: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(mul_84, arg253_1);  mul_84 = arg253_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:328 in forward, code: hidden_states = self.dense(hidden_states)
+        view_394: "f32[48, 256]" = torch.ops.aten.reshape.default(add_133, [48, 256])
+        permute_208: "f32[256, 1024]" = self._frozen_param374
+        addmm_76: "f32[48, 1024]" = torch.ops.aten.addmm.default(arg255_1, view_394, permute_208);  arg255_1 = view_394 = permute_208 = None
+        view_395: "f32[1, 48, 1024]" = torch.ops.aten.reshape.default(addmm_76, [1, 48, 1024]);  addmm_76 = None
+
+        # File: /workspace/work/model/deps/transformers/activations.py:89 in forward, code: return self.act(input)
+        mul_85: "f32[1, 48, 1024]" = torch.ops.aten.mul.Tensor(view_395, 0.5)
+        mul_86: "f32[1, 48, 1024]" = torch.ops.aten.mul.Tensor(view_395, 0.7071067811865476);  view_395 = None
+        erf_10: "f32[1, 48, 1024]" = torch.ops.aten.erf.default(mul_86);  mul_86 = None
+        add_134: "f32[1, 48, 1024]" = torch.ops.aten.add.Tensor(erf_10, 1);  erf_10 = None
+        mul_87: "f32[1, 48, 1024]" = torch.ops.aten.mul.Tensor(mul_85, add_134);  mul_85 = add_134 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:346 in forward, code: hidden_states = self.dense(hidden_states)
+        view_396: "f32[48, 1024]" = torch.ops.aten.reshape.default(mul_87, [48, 1024]);  mul_87 = None
+        permute_209: "f32[1024, 256]" = self._frozen_param375
+        addmm_77: "f32[48, 256]" = torch.ops.aten.addmm.default(arg257_1, view_396, permute_209);  arg257_1 = view_396 = permute_209 = None
+        view_397: "f32[1, 48, 256]" = torch.ops.aten.reshape.default(addmm_77, [1, 48, 256]);  addmm_77 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:348 in forward, code: hidden_states = self.LayerNorm(hidden_states + input_tensor)
+        add_135: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(view_397, add_133);  view_397 = add_133 = None
+        var_mean_22 = torch.ops.aten.var_mean.correction(add_135, [2], correction = 0, keepdim = True)
+        getitem_44: "f32[1, 48, 1]" = var_mean_22[0]
+        getitem_45: "f32[1, 48, 1]" = var_mean_22[1];  var_mean_22 = None
+        add_136: "f32[1, 48, 1]" = torch.ops.aten.add.Tensor(getitem_44, 1e-12);  getitem_44 = None
+        rsqrt_22: "f32[1, 48, 1]" = torch.ops.aten.rsqrt.default(add_136);  add_136 = None
+        sub_44: "f32[1, 48, 256]" = torch.ops.aten.sub.Tensor(add_135, getitem_45);  add_135 = getitem_45 = None
+        mul_88: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(sub_44, rsqrt_22);  sub_44 = rsqrt_22 = None
+        mul_89: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(mul_88, arg258_1);  mul_88 = arg258_1 = None
+        add_137: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(mul_89, arg259_1);  mul_89 = arg259_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:188 in forward, code: mixed_key_layer = self.key(hidden_states)
+        view_398: "f32[48, 256]" = torch.ops.aten.reshape.default(add_137, [48, 256])
+
+        # No stacktrace found for following nodes
+        cat_default_1: "f32[384]" = self._frozen_param418
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:191 in forward, code: mixed_key_conv_attn_layer = self.key_conv_attn_layer(hidden_states.transpose(1, 2))
+        permute_212: "f32[1, 256, 48]" = torch.ops.aten.permute.default(add_137, [0, 2, 1])
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:126 in forward, code: x = self.depthwise(hidden_states)
+        convolution_22: "f32[1, 256, 48]" = torch.ops.aten.convolution.default(permute_212, arg264_1, None, [1], [4], [1], False, [0], 256);  permute_212 = arg264_1 = None
+
+        # No stacktrace found for following nodes
+        add_tensor: "f32[128]" = self._frozen_param395
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:127 in forward, code: x = self.pointwise(x)
+        convolution_default: "f32[1, 128, 48]" = torch.ops.aten.convolution.default(convolution_22, arg265_1, add_tensor, [1], [0], [1], False, [0], 1);  convolution_22 = arg265_1 = add_tensor = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:194 in forward, code: mixed_query_layer = self.query(hidden_states)
+        permute_214: "f32[256, 128]" = self._frozen_param378
+        addmm_80: "f32[48, 128]" = torch.ops.aten.addmm.default(arg268_1, view_398, permute_214);  arg268_1 = permute_214 = None
+        view_403: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(addmm_80, [1, 48, 128]);  addmm_80 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:195 in forward, code: query_layer = mixed_query_layer.view(hidden_shape).transpose(1, 2)
+        view_404: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_403, [1, 48, -1, 64])
+        permute_215: "f32[1, 2, 48, 64]" = torch.ops.aten.permute.default(view_404, [0, 2, 1, 3]);  view_404 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:192 in forward, code: mixed_key_conv_attn_layer = mixed_key_conv_attn_layer.transpose(1, 2)
+        permute_218: "f32[1, 48, 128]" = torch.ops.aten.permute.default(convolution_default, [0, 2, 1]);  convolution_default = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:200 in forward, code: conv_attn_layer = torch.multiply(mixed_key_conv_attn_layer, mixed_query_layer)
+        mul_90: "f32[1, 48, 128]" = torch.ops.aten.mul.Tensor(permute_218, view_403);  permute_218 = view_403 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:202 in forward, code: conv_kernel_layer = self.conv_kernel_layer(conv_attn_layer)
+        permute_219: "f32[128, 18]" = self._frozen_param379
+        view_407: "f32[48, 128]" = torch.ops.aten.reshape.default(mul_90, [48, 128]);  mul_90 = None
+        mm_11: "f32[48, 18]" = torch.ops.aten.mm.default(view_407, permute_219);  view_407 = permute_219 = None
+        view_408: "f32[1, 48, 18]" = torch.ops.aten.reshape.default(mm_11, [1, 48, 18]);  mm_11 = None
+        add_139: "f32[1, 48, 18]" = torch.ops.aten.add.Tensor(view_408, arg270_1);  view_408 = arg270_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:203 in forward, code: conv_kernel_layer = torch.reshape(conv_kernel_layer, [-1, self.conv_kernel_size, 1])
+        view_409: "f32[96, 9, 1]" = torch.ops.aten.reshape.default(add_139, [-1, 9, 1]);  add_139 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:204 in forward, code: conv_kernel_layer = torch.softmax(conv_kernel_layer, dim=1)
+        amax_22: "f32[96, 1, 1]" = torch.ops.aten.amax.default(view_409, [1], True)
+        sub_45: "f32[96, 9, 1]" = torch.ops.aten.sub.Tensor(view_409, amax_22);  view_409 = amax_22 = None
+        exp_22: "f32[96, 9, 1]" = torch.ops.aten.exp.default(sub_45);  sub_45 = None
+        sum_23: "f32[96, 1, 1]" = torch.ops.aten.sum.dim_IntList(exp_22, [1], True)
+        div_33: "f32[96, 9, 1]" = torch.ops.aten.div.Tensor(exp_22, sum_23);  exp_22 = sum_23 = None
+
+        # No stacktrace found for following nodes
+        cat_default: "f32[256, 384]" = self._frozen_param419
+        addmm_default: "f32[48, 384]" = torch.ops.aten.addmm.default(cat_default_1, view_398, cat_default);  cat_default_1 = view_398 = cat_default = None
+        split_with_sizes_default = torch.ops.aten.split_with_sizes.default(addmm_default, [128, 128, 128], 1);  addmm_default = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:206 in forward, code: conv_out_layer = self.conv_out_layer(hidden_states)
+        getitem_50: "f32[48, 128]" = split_with_sizes_default[0]
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:188 in forward, code: mixed_key_layer = self.key(hidden_states)
+        getitem_51: "f32[48, 128]" = split_with_sizes_default[1]
+        view_399: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(getitem_51, [1, 48, 128]);  getitem_51 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:197 in forward, code: key_layer = mixed_key_layer.view(hidden_shape).transpose(1, 2)
+        view_405: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_399, [1, 48, -1, 64]);  view_399 = None
+        permute_216: "f32[1, 2, 48, 64]" = torch.ops.aten.permute.default(view_405, [0, 2, 1, 3]);  view_405 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:189 in forward, code: mixed_value_layer = self.value(hidden_states)
+        getitem_52: "f32[48, 128]" = split_with_sizes_default[2];  split_with_sizes_default = None
+        view_401: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(getitem_52, [1, 48, 128]);  getitem_52 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:198 in forward, code: value_layer = mixed_value_layer.view(hidden_shape).transpose(1, 2)
+        view_406: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_401, [1, 48, -1, 64]);  view_401 = None
+        permute_217: "f32[1, 2, 48, 64]" = torch.ops.aten.permute.default(view_406, [0, 2, 1, 3]);  view_406 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:206 in forward, code: conv_out_layer = self.conv_out_layer(hidden_states)
+        view_411: "f32[1, 48, 128]" = torch.ops.aten.reshape.default(getitem_50, [1, 48, 128]);  getitem_50 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:208 in forward, code: conv_out_layer = conv_out_layer.transpose(1, 2).contiguous().unsqueeze(-1)
+        permute_221: "f32[1, 128, 48]" = torch.ops.aten.permute.default(view_411, [0, 2, 1]);  view_411 = None
+        clone_33: "f32[1, 128, 48]" = torch.ops.aten.clone.default(permute_221, memory_format = torch.contiguous_format);  permute_221 = None
+        unsqueeze_86: "f32[1, 128, 48, 1]" = torch.ops.aten.unsqueeze.default(clone_33, -1);  clone_33 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:209 in forward, code: conv_out_layer = nn.functional.unfold(
+        constant_pad_nd_11: "f32[1, 128, 56, 1]" = torch.ops.aten.constant_pad_nd.default(unsqueeze_86, [0, 0, 4, 4], 0.0);  unsqueeze_86 = None
+        index_12: "f32[1, 128, 9, 48, 1, 1]" = torch.ops.aten.index.Tensor(constant_pad_nd_11, [None, None, unsqueeze_15, add_9]);  constant_pad_nd_11 = unsqueeze_15 = add_9 = None
+        permute_222: "f32[1, 128, 9, 1, 48, 1]" = torch.ops.aten.permute.default(index_12, [0, 1, 2, 4, 3, 5]);  index_12 = None
+        view_413: "f32[1, 1152, 48]" = torch.ops.aten.reshape.default(permute_222, [1, 1152, 48]);  permute_222 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:216 in forward, code: conv_out_layer = conv_out_layer.transpose(1, 2).reshape(
+        permute_223: "f32[1, 48, 1152]" = torch.ops.aten.permute.default(view_413, [0, 2, 1]);  view_413 = None
+        view_414: "f32[1, 48, 128, 9]" = torch.ops.aten.reshape.default(permute_223, [1, 48, 128, 9]);  permute_223 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:219 in forward, code: conv_out_layer = torch.reshape(conv_out_layer, [-1, self.attention_head_size, self.conv_kernel_size])
+        clone_34: "f32[1, 48, 128, 9]" = torch.ops.aten.clone.default(view_414, memory_format = torch.contiguous_format);  view_414 = None
+        view_415: "f32[96, 64, 9]" = torch.ops.aten.reshape.default(clone_34, [96, 64, 9]);  clone_34 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:220 in forward, code: conv_out_layer = torch.matmul(conv_out_layer, conv_kernel_layer)
+        expand_68: "f32[96, 64, 9]" = torch.ops.aten.expand.default(view_415, [96, 64, 9]);  view_415 = None
+        expand_69: "f32[96, 9, 1]" = torch.ops.aten.expand.default(div_33, [96, 9, 1]);  div_33 = None
+        bmm_33: "f32[96, 64, 1]" = torch.ops.aten.bmm.default(expand_68, expand_69);  expand_68 = expand_69 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:221 in forward, code: conv_out_layer = torch.reshape(conv_out_layer, [-1, self.all_head_size])
+        view_419: "f32[48, 128]" = torch.ops.aten.reshape.default(bmm_33, [-1, 128]);  bmm_33 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:224 in forward, code: attention_scores = torch.matmul(query_layer, key_layer.transpose(-1, -2))
+        permute_224: "f32[1, 2, 64, 48]" = torch.ops.aten.permute.default(permute_216, [0, 1, 3, 2]);  permute_216 = None
+        expand_70: "f32[1, 2, 48, 64]" = torch.ops.aten.expand.default(permute_215, [1, 2, 48, 64]);  permute_215 = None
+        view_420: "f32[2, 48, 64]" = torch.ops.aten.reshape.default(expand_70, [2, 48, 64]);  expand_70 = None
+        expand_71: "f32[1, 2, 64, 48]" = torch.ops.aten.expand.default(permute_224, [1, 2, 64, 48]);  permute_224 = None
+        view_421: "f32[2, 64, 48]" = torch.ops.aten.reshape.default(expand_71, [2, 64, 48]);  expand_71 = None
+        bmm_34: "f32[2, 48, 48]" = torch.ops.aten.bmm.default(view_420, view_421);  view_420 = view_421 = None
+        view_422: "f32[1, 2, 48, 48]" = torch.ops.aten.reshape.default(bmm_34, [1, 2, 48, 48]);  bmm_34 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:225 in forward, code: attention_scores = attention_scores / math.sqrt(self.attention_head_size)
+        div_34: "f32[1, 2, 48, 48]" = torch.ops.aten.div.Tensor(view_422, 8.0);  view_422 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:228 in forward, code: attention_scores = attention_scores + attention_mask
+        add_142: "f32[1, 2, 48, 48]" = torch.ops.aten.add.Tensor(div_34, where);  div_34 = where = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:231 in forward, code: attention_probs = nn.functional.softmax(attention_scores, dim=-1)
+        amax_23: "f32[1, 2, 48, 1]" = torch.ops.aten.amax.default(add_142, [-1], True)
+        sub_46: "f32[1, 2, 48, 48]" = torch.ops.aten.sub.Tensor(add_142, amax_23);  add_142 = amax_23 = None
+        exp_23: "f32[1, 2, 48, 48]" = torch.ops.aten.exp.default(sub_46);  sub_46 = None
+        sum_24: "f32[1, 2, 48, 1]" = torch.ops.aten.sum.dim_IntList(exp_23, [-1], True)
+        div_35: "f32[1, 2, 48, 48]" = torch.ops.aten.div.Tensor(exp_23, sum_24);  exp_23 = sum_24 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:237 in forward, code: context_layer = torch.matmul(attention_probs, value_layer)
+        expand_72: "f32[1, 2, 48, 48]" = torch.ops.aten.expand.default(div_35, [1, 2, 48, 48]);  div_35 = None
+        view_423: "f32[2, 48, 48]" = torch.ops.aten.reshape.default(expand_72, [2, 48, 48]);  expand_72 = None
+        expand_73: "f32[1, 2, 48, 64]" = torch.ops.aten.expand.default(permute_217, [1, 2, 48, 64]);  permute_217 = None
+        view_424: "f32[2, 48, 64]" = torch.ops.aten.reshape.default(expand_73, [2, 48, 64]);  expand_73 = None
+        bmm_35: "f32[2, 48, 64]" = torch.ops.aten.bmm.default(view_423, view_424);  view_423 = view_424 = None
+        view_425: "f32[1, 2, 48, 64]" = torch.ops.aten.reshape.default(bmm_35, [1, 2, 48, 64]);  bmm_35 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:238 in forward, code: context_layer = context_layer.permute(0, 2, 1, 3).contiguous()
+        permute_225: "f32[1, 48, 2, 64]" = torch.ops.aten.permute.default(view_425, [0, 2, 1, 3]);  view_425 = None
+        clone_35: "f32[1, 48, 2, 64]" = torch.ops.aten.clone.default(permute_225, memory_format = torch.contiguous_format);  permute_225 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:240 in forward, code: conv_out = torch.reshape(
+        view_426: "f32[1, 48, 2, 64]" = torch.ops.aten.reshape.default(view_419, [1, -1, 2, 64]);  view_419 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:243 in forward, code: context_layer = torch.cat([context_layer, conv_out], 2)
+        cat_11: "f32[1, 48, 4, 64]" = torch.ops.aten.cat.default([clone_35, view_426], 2);  clone_35 = view_426 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:249 in forward, code: context_layer = context_layer.view(*new_context_layer_shape)
+        view_427: "f32[1, 48, 256]" = torch.ops.aten.reshape.default(cat_11, [1, 48, 256]);  cat_11 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:262 in forward, code: hidden_states = self.dense(hidden_states)
+        view_428: "f32[48, 256]" = torch.ops.aten.reshape.default(view_427, [48, 256]);  view_427 = None
+        permute_226: "f32[256, 256]" = self._frozen_param381
+        addmm_82: "f32[48, 256]" = torch.ops.aten.addmm.default(arg274_1, view_428, permute_226);  arg274_1 = view_428 = permute_226 = None
+        view_429: "f32[1, 48, 256]" = torch.ops.aten.reshape.default(addmm_82, [1, 48, 256]);  addmm_82 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:264 in forward, code: hidden_states = self.LayerNorm(hidden_states + input_tensor)
+        add_143: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(view_429, add_137);  view_429 = add_137 = None
+        var_mean_23 = torch.ops.aten.var_mean.correction(add_143, [2], correction = 0, keepdim = True)
+        getitem_46: "f32[1, 48, 1]" = var_mean_23[0]
+        getitem_47: "f32[1, 48, 1]" = var_mean_23[1];  var_mean_23 = None
+        add_144: "f32[1, 48, 1]" = torch.ops.aten.add.Tensor(getitem_46, 1e-12);  getitem_46 = None
+        rsqrt_23: "f32[1, 48, 1]" = torch.ops.aten.rsqrt.default(add_144);  add_144 = None
+        sub_47: "f32[1, 48, 256]" = torch.ops.aten.sub.Tensor(add_143, getitem_47);  add_143 = getitem_47 = None
+        mul_91: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(sub_47, rsqrt_23);  sub_47 = rsqrt_23 = None
+        mul_92: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(mul_91, arg275_1);  mul_91 = arg275_1 = None
+        add_145: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(mul_92, arg276_1);  mul_92 = arg276_1 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:328 in forward, code: hidden_states = self.dense(hidden_states)
+        view_430: "f32[48, 256]" = torch.ops.aten.reshape.default(add_145, [48, 256])
+        permute_227: "f32[256, 1024]" = self._frozen_param382
+        addmm_83: "f32[48, 1024]" = torch.ops.aten.addmm.default(arg278_1, view_430, permute_227);  arg278_1 = view_430 = permute_227 = None
+        view_431: "f32[1, 48, 1024]" = torch.ops.aten.reshape.default(addmm_83, [1, 48, 1024]);  addmm_83 = None
+
+        # File: /workspace/work/model/deps/transformers/activations.py:89 in forward, code: return self.act(input)
+        mul_93: "f32[1, 48, 1024]" = torch.ops.aten.mul.Tensor(view_431, 0.5)
+        mul_94: "f32[1, 48, 1024]" = torch.ops.aten.mul.Tensor(view_431, 0.7071067811865476);  view_431 = None
+        erf_11: "f32[1, 48, 1024]" = torch.ops.aten.erf.default(mul_94);  mul_94 = None
+        add_146: "f32[1, 48, 1024]" = torch.ops.aten.add.Tensor(erf_11, 1);  erf_11 = None
+        mul_95: "f32[1, 48, 1024]" = torch.ops.aten.mul.Tensor(mul_93, add_146);  mul_93 = add_146 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:346 in forward, code: hidden_states = self.dense(hidden_states)
+        view_432: "f32[48, 1024]" = torch.ops.aten.reshape.default(mul_95, [48, 1024]);  mul_95 = None
+        permute_228: "f32[1024, 256]" = self._frozen_param383
+        addmm_84: "f32[48, 256]" = torch.ops.aten.addmm.default(arg280_1, view_432, permute_228);  arg280_1 = view_432 = permute_228 = None
+        view_433: "f32[1, 48, 256]" = torch.ops.aten.reshape.default(addmm_84, [1, 48, 256]);  addmm_84 = None
+
+        # File: /workspace/work/model/deps/transformers/models/convbert/modeling_convbert.py:348 in forward, code: hidden_states = self.LayerNorm(hidden_states + input_tensor)
+        add_147: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(view_433, add_145);  view_433 = add_145 = None
+        var_mean_24 = torch.ops.aten.var_mean.correction(add_147, [2], correction = 0, keepdim = True)
+        getitem_48: "f32[1, 48, 1]" = var_mean_24[0]
+        getitem_49: "f32[1, 48, 1]" = var_mean_24[1];  var_mean_24 = None
+        add_148: "f32[1, 48, 1]" = torch.ops.aten.add.Tensor(getitem_48, 1e-12);  getitem_48 = None
+        rsqrt_24: "f32[1, 48, 1]" = torch.ops.aten.rsqrt.default(add_148);  add_148 = None
+        sub_48: "f32[1, 48, 256]" = torch.ops.aten.sub.Tensor(add_147, getitem_49);  add_147 = getitem_49 = None
+        mul_96: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(sub_48, rsqrt_24);  sub_48 = rsqrt_24 = None
+        mul_97: "f32[1, 48, 256]" = torch.ops.aten.mul.Tensor(mul_96, arg281_1);  mul_96 = arg281_1 = None
+        add_149: "f32[1, 48, 256]" = torch.ops.aten.add.Tensor(mul_97, arg282_1);  mul_97 = arg282_1 = None
+
+        # No stacktrace found for following nodes
+        inductor_force_stride_order_default: "f32[1, 48, 256]" = torch.ops.prims.inductor_force_stride_order.default(add_149, (12288, 256, 1));  add_149 = None
+        return (inductor_force_stride_order_default,)

@@ -1,0 +1,2 @@
+{"arm": "A", "input": [1, 48, 1, 1], "names": ["net.trunk_output.block1.block1-0.f.se.fc1"], "seconds": 0.08260860689915717}
+{"arm": "B", "input": [1, 48, 1, 1], "names": ["net.trunk_output.block1.block1-0.f.se.fc1"], "seconds": 0.09706819290295243}

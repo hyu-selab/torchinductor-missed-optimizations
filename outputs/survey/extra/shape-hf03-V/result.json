@@ -1,0 +1,132 @@
+{
+ "input": [
+  1,
+  48
+ ],
+ "arms": {
+  "A": {
+   "seconds": 12.312065555946901,
+   "events": [],
+   "counts": {
+    "Q": 12,
+    "P": 0,
+    "V": 12
+   },
+   "conv": 24,
+   "mm": 48,
+   "addmm": 25
+  },
+  "B": {
+   "seconds": 10.091791021171957,
+   "events": [
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    }
+   ],
+   "counts": {
+    "Q": 12,
+    "P": 0,
+    "V": 0
+   },
+   "conv": 24,
+   "mm": 36,
+   "addmm": 37
+  }
+ },
+ "comparison": {
+  "Ae-Ac": [
+   {
+    "shape": [
+     1,
+     48,
+     256
+    ],
+    "dtype": "torch.float32",
+    "max_abs": 7.271766662597656e-06,
+    "outside": 0,
+    "nonfinite": 0,
+    "bits": 11759,
+    "n": 12288
+   }
+  ],
+  "Ae-Be": [
+   {
+    "shape": [
+     1,
+     48,
+     256
+    ],
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "outside": 0,
+    "nonfinite": 0,
+    "bits": 0,
+    "n": 12288
+   }
+  ],
+  "Ae-Bc": [
+   {
+    "shape": [
+     1,
+     48,
+     256
+    ],
+    "dtype": "torch.float32",
+    "max_abs": 7.271766662597656e-06,
+    "outside": 0,
+    "nonfinite": 0,
+    "bits": 11759,
+    "n": 12288
+   }
+  ],
+  "Ac-Bc": [
+   {
+    "shape": [
+     1,
+     48,
+     256
+    ],
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "outside": 0,
+    "nonfinite": 0,
+    "bits": 0,
+    "n": 12288
+   }
+  ]
+ },
+ "device": "3"
+}

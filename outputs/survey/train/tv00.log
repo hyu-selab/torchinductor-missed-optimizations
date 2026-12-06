@@ -1,0 +1,4 @@
+W1203 06:42:56.963000 4154068 torch/_inductor/debug.py:587] [0/0] model__0_forward_1 debug trace: /workspace/outputs/survey/train/tv00/Ac/torchinductor/model__0_forward_1.0
+W1203 06:43:10.059000 4154068 torch/_inductor/debug.py:587] [0/0] model__0_backward_3 debug trace: /workspace/outputs/survey/train/tv00/Ac/torchinductor/model__0_backward_3.1
+W1203 06:43:25.194000 4154068 torch/_inductor/debug.py:587] [1/0] model__1_forward_5 debug trace: /workspace/outputs/survey/train/tv00/Bc/torchinductor/model__1_forward_5.2
+W1203 06:43:38.143000 4154068 torch/_inductor/debug.py:587] [1/0] model__1_backward_7 debug trace: /workspace/outputs/survey/train/tv00/Bc/torchinductor/model__1_backward_7.3

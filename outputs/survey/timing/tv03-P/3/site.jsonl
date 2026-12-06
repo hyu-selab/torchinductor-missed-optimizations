@@ -1,0 +1,2 @@
+{"arm": "A", "input": [1, 32, 1, 1], "names": ["net.features.1.0.block.1.fc1"], "seconds": 0.0778712930623442}
+{"arm": "B", "input": [1, 32, 1, 1], "names": ["net.features.1.0.block.1.fc1"], "seconds": 0.0988339139148593}

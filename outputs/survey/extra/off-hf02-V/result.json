@@ -1,0 +1,95 @@
+{
+ "input": [
+  2,
+  32
+ ],
+ "arms": {
+  "Aoff": {
+   "seconds": 8.00395112298429,
+   "events": [],
+   "counts": {
+    "Q": 0,
+    "P": 0,
+    "V": 30
+   },
+   "conv": 0,
+   "mm": 64,
+   "addmm": 0
+  },
+  "Boff": {
+   "seconds": 7.153760913992301,
+   "events": [],
+   "counts": {
+    "Q": 0,
+    "P": 0,
+    "V": 0
+   },
+   "conv": 0,
+   "mm": 64,
+   "addmm": 0
+  }
+ },
+ "comparison": {
+  "Ae-Ac": [
+   {
+    "shape": [
+     2,
+     16,
+     512
+    ],
+    "dtype": "torch.float32",
+    "max_abs": 1.71661376953125e-05,
+    "outside": 0,
+    "nonfinite": 0,
+    "bits": 15558,
+    "n": 16384
+   }
+  ],
+  "Ae-Be": [
+   {
+    "shape": [
+     2,
+     16,
+     512
+    ],
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "outside": 0,
+    "nonfinite": 0,
+    "bits": 0,
+    "n": 16384
+   }
+  ],
+  "Ae-Bc": [
+   {
+    "shape": [
+     2,
+     16,
+     512
+    ],
+    "dtype": "torch.float32",
+    "max_abs": 1.71661376953125e-05,
+    "outside": 0,
+    "nonfinite": 0,
+    "bits": 15558,
+    "n": 16384
+   }
+  ],
+  "Ac-Bc": [
+   {
+    "shape": [
+     2,
+     16,
+     512
+    ],
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "outside": 0,
+    "nonfinite": 0,
+    "bits": 0,
+    "n": 16384
+   }
+  ]
+ },
+ "device": "1"
+}

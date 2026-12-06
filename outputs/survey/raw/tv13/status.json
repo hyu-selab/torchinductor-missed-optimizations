@@ -1,0 +1,71 @@
+{
+ "id": "tv13",
+ "lib": "tv",
+ "name": "regnet_x_400mf",
+ "kind": "CNN",
+ "freeze": false,
+ "start": 1796280219.21161,
+ "device": "0",
+ "state": "complete",
+ "elapsed": 8.447968244552612,
+ "load_info": {},
+ "params": 5495976,
+ "input": [
+  1,
+  3,
+  224,
+  224
+ ],
+ "source": "/workspace/work/vision-follow/deps/torchvision/models/regnet.py",
+ "model_class": "RegNet",
+ "sites": {
+  "P": [],
+  "Q": [],
+  "other": []
+ },
+ "first_s": 7.154130371985957,
+ "graphs": 1,
+ "kernels": 90,
+ "executed": true,
+ "baseline": [
+  {
+   "shape": [
+    1,
+    1000
+   ],
+   "dtype": "torch.float32",
+   "max_abs": 4.5299530029296875e-06,
+   "outside": 0,
+   "nonfinite": 0,
+   "bits": 982,
+   "n": 1000
+  }
+ ],
+ "scan": {
+  "counts": {
+   "Q": 0,
+   "P": 0,
+   "V": 0
+  },
+  "hits": [],
+  "op_counts": {
+   "convolution.default": 71,
+   "unsqueeze.default": 568,
+   "sub.Tensor": 71,
+   "add.Tensor": 164,
+   "rsqrt.default": 71,
+   "mul.Tensor": 142,
+   "relu.default": 67,
+   "mean.dim": 1,
+   "reshape.default": 1,
+   "permute.default": 1,
+   "addmm.default": 1
+  }
+ },
+ "graph_file": "torchinductor/model__0_inference_0.0/fx_graph_transformed.py",
+ "counts": {
+  "Q": 0,
+  "P": 0,
+  "V": 0
+ }
+}

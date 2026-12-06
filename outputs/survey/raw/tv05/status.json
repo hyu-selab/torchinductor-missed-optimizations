@@ -1,0 +1,66 @@
+{
+ "id": "tv05",
+ "lib": "tv",
+ "name": "squeezenet1_1",
+ "kind": "CNN",
+ "freeze": false,
+ "start": 1796280105.4535437,
+ "device": "3",
+ "state": "complete",
+ "elapsed": 5.1960039138793945,
+ "load_info": {},
+ "params": 1235496,
+ "input": [
+  1,
+  3,
+  224,
+  224
+ ],
+ "source": "/workspace/work/vision-follow/deps/torchvision/models/squeezenet.py",
+ "model_class": "SqueezeNet",
+ "sites": {
+  "P": [],
+  "Q": [],
+  "other": []
+ },
+ "first_s": 4.239792026812211,
+ "graphs": 1,
+ "kernels": 31,
+ "executed": true,
+ "baseline": [
+  {
+   "shape": [
+    1,
+    1000
+   ],
+   "dtype": "torch.float32",
+   "max_abs": 1.52587890625e-05,
+   "outside": 0,
+   "nonfinite": 0,
+   "bits": 906,
+   "n": 1000
+  }
+ ],
+ "scan": {
+  "counts": {
+   "Q": 0,
+   "P": 0,
+   "V": 0
+  },
+  "hits": [],
+  "op_counts": {
+   "convolution.default": 26,
+   "relu.default": 26,
+   "torch.ops.prims._low_memory_max_pool_with_offsets.default": 3,
+   "cat.default": 8,
+   "mean.dim": 1,
+   "reshape.default": 1
+  }
+ },
+ "graph_file": "torchinductor/model__0_inference_0.0/fx_graph_transformed.py",
+ "counts": {
+  "Q": 0,
+  "P": 0,
+  "V": 0
+ }
+}

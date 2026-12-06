@@ -1,0 +1,86 @@
+{
+ "id": "hf06",
+ "lib": "hf",
+ "name": "albert/albert-base-v2",
+ "kind": "encoder",
+ "freeze": true,
+ "start": 1796280128.8106759,
+ "device": "0",
+ "state": "complete",
+ "elapsed": 9.96082615852356,
+ "load_info": {
+  "missing_keys": "set()",
+  "unexpected_keys": "{'predictions.LayerNorm.bias', 'predictions.bias', 'predictions.dense.weight', 'predictions.decoder.bias', 'predictions.dense.bias', 'predictions.LayerNorm.weight'}",
+  "mismatched_keys": "set()",
+  "error_msgs": []
+ },
+ "params": 11683584,
+ "input": [
+  2,
+  32
+ ],
+ "source": "/workspace/work/model/deps/transformers/models/albert/modeling_albert.py",
+ "model_class": "AlbertModel",
+ "sites": {
+  "P": [],
+  "Q": [],
+  "other": []
+ },
+ "first_s": 8.297728888923302,
+ "graphs": 1,
+ "kernels": 49,
+ "executed": true,
+ "baseline": [
+  {
+   "shape": [
+    2,
+    32,
+    768
+   ],
+   "dtype": "torch.float32",
+   "max_abs": 6.198883056640625e-05,
+   "outside": 0,
+   "nonfinite": 0,
+   "bits": 48845,
+   "n": 49152
+  }
+ ],
+ "scan": {
+  "counts": {
+   "Q": 0,
+   "P": 0,
+   "V": 0
+  },
+  "hits": [],
+  "op_counts": {
+   "embedding.default": 1,
+   "add.Tensor": 136,
+   "var_mean.correction": 25,
+   "sub.Tensor": 25,
+   "rsqrt.default": 25,
+   "mul.Tensor": 98,
+   "reshape.default": 170,
+   "addmm.default": 13,
+   "split_with_sizes.default": 12,
+   "permute.default": 48,
+   "full.default": 4,
+   "torch.ops.prims.iota.default": 2,
+   "unsqueeze.default": 7,
+   "ge.Scalar": 1,
+   "bitwise_and.Tensor": 2,
+   "index.Tensor": 1,
+   "expand.default": 2,
+   "where.self": 1,
+   "_scaled_dot_product_efficient_attention.default": 12,
+   "mm.default": 36,
+   "pow.Tensor_Scalar": 12,
+   "tanh.default": 12
+  }
+ },
+ "graph_file": "torchinductor/model__0_inference_0.0/fx_graph_transformed.py",
+ "counts": {
+  "Q": 0,
+  "P": 0,
+  "V": 0
+ }
+}

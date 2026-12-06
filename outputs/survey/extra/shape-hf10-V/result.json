@@ -1,0 +1,276 @@
+{
+ "input": [
+  1,
+  48
+ ],
+ "arms": {
+  "A": {
+   "seconds": 17.14773253002204,
+   "events": [],
+   "counts": {
+    "Q": 0,
+    "P": 0,
+    "V": 60
+   },
+   "conv": 0,
+   "mm": 121,
+   "addmm": 0
+  },
+  "B": {
+   "seconds": 15.938866739859805,
+   "events": [
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    }
+   ],
+   "counts": {
+    "Q": 0,
+    "P": 0,
+    "V": 0
+   },
+   "conv": 0,
+   "mm": 61,
+   "addmm": 60
+  }
+ },
+ "comparison": {
+  "Ae-Ac": [
+   {
+    "shape": [
+     1,
+     48,
+     49152
+    ],
+    "dtype": "torch.float32",
+    "max_abs": 5.245208740234375e-05,
+    "outside": 0,
+    "nonfinite": 0,
+    "bits": 2100585,
+    "n": 2359296
+   }
+  ],
+  "Ae-Be": [
+   {
+    "shape": [
+     1,
+     48,
+     49152
+    ],
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "outside": 0,
+    "nonfinite": 0,
+    "bits": 0,
+    "n": 2359296
+   }
+  ],
+  "Ae-Bc": [
+   {
+    "shape": [
+     1,
+     48,
+     49152
+    ],
+    "dtype": "torch.float32",
+    "max_abs": 5.245208740234375e-05,
+    "outside": 0,
+    "nonfinite": 0,
+    "bits": 2100585,
+    "n": 2359296
+   }
+  ],
+  "Ac-Bc": [
+   {
+    "shape": [
+     1,
+     48,
+     49152
+    ],
+    "dtype": "torch.float32",
+    "max_abs": 0.0,
+    "outside": 0,
+    "nonfinite": 0,
+    "bits": 0,
+    "n": 2359296
+   }
+  ]
+ },
+ "device": "3"
+}

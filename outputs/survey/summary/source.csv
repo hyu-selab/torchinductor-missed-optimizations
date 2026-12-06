@@ -1,0 +1,20 @@
+﻿case,cls,path,line,method,diff
+tv00-P,Conv2d,torch/nn/modules/conv.py,564,Sum channel products at one spatial position and add bias,summary/diff/tv00-P.diff
+hf00-Q,Linear,torch/nn/modules/linear.py,130,Express both linear layers with 2D mm and separate bias,summary/diff/hf00-Q.diff
+hf00-V,MobileBertLMPredictionHead,transformers/models/mobilebert/modeling_mobilebert.py,503,Add bias immediately after the output projection and restore the shape,summary/diff/hf00-V.diff
+hf01-V,FalconLinear,transformers/models/falcon/modeling_falcon.py,59,Add bias directly after the 2D mm and restore the shape,summary/diff/hf01-V.diff
+timm02-P,Conv2d,torch/nn/modules/conv.py,564,Sum channel products at one spatial position and add bias,summary/diff/timm02-P.diff
+hf02-V,T5LayerSelfAttention,transformers/models/t5/modeling_t5.py,386,Flatten the leading axes of both residual terms and restore the shape after addition,summary/diff/hf02-V.diff
+hf02-V,T5LayerFF,transformers/models/t5/modeling_t5.py,138,Flatten the leading axes of both residual terms and restore the shape after addition,summary/diff/hf02-V.diff
+hf02-V,T5LayerCrossAttention,transformers/models/t5/modeling_t5.py,416,Flatten the leading axes of both residual terms and restore the shape after addition,summary/diff/hf02-V.diff
+tv03-P,Conv2d,torch/nn/modules/conv.py,564,Sum channel products at one spatial position and add bias,summary/diff/tv03-P.diff
+hf03-V,Linear,torch/nn/modules/linear.py,130,Add bias directly after the 2D mm and restore the shape,summary/diff/hf03-V.diff
+tv04-P,Conv2d,torch/nn/modules/conv.py,564,Sum channel products at one spatial position and add bias,summary/diff/tv04-P.diff
+tv06-P,Conv2d,torch/nn/modules/conv.py,564,Sum channel products at one spatial position and add bias,summary/diff/tv06-P.diff
+timm07-V,Linear,torch/nn/modules/linear.py,130,Add bias directly after the 2D mm and restore the shape,summary/diff/timm07-V.diff
+timm08-P,Conv2d,torch/nn/modules/conv.py,564,Sum channel products at one spatial position and add bias,summary/diff/timm08-P.diff
+timm09-P,Conv2d,torch/nn/modules/conv.py,564,Sum channel products at one spatial position and add bias,summary/diff/timm09-P.diff
+timm10-P,Conv2d,torch/nn/modules/conv.py,564,Sum channel products at one spatial position and add bias,summary/diff/timm10-P.diff
+hf10-V,LlamaDecoderLayer,transformers/models/llama/modeling_llama.py,285,Flatten the leading axes of both residual terms and restore the shape after addition,summary/diff/hf10-V.diff
+timm11-V,Linear,torch/nn/modules/linear.py,130,Add bias directly after the 2D mm and restore the shape,summary/diff/timm11-V.diff
+tv12-P,Conv2d,torch/nn/modules/conv.py,564,Sum channel products at one spatial position and add bias,summary/diff/tv12-P.diff

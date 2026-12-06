@@ -1,0 +1,12 @@
+--- transformers/models/mobilebert/modeling_mobilebert.py#MobileBertLMPredictionHead.forward:503
++++ hf00-V/MobileBertLMPredictionHead.py
+@@ -1,5 +1,4 @@
+-def forward(self, hidden_states: torch.Tensor) -> torch.Tensor:
+-    hidden_states = self.transform(hidden_states)
+-    hidden_states = hidden_states.matmul(torch.cat([self.decoder.weight.t(), self.dense.weight], dim=0))
+-    hidden_states += self.decoder.bias
+-    return hidden_states
++def head(self,hidden_states):
++    x=self.transform(hidden_states)
++    w=torch.cat([self.decoder.weight.t(),self.dense.weight],dim=0)
++    return (x.reshape(-1,w.shape[0])@w+self.decoder.bias).reshape(*x.shape[:-1],w.shape[1])

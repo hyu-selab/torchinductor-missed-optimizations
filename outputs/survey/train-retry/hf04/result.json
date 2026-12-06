@@ -1,0 +1,564 @@
+{
+ "k": "hf04",
+ "arms": {
+  "Ae": {
+   "loss": 0.5436169505119324,
+   "elapsed_s": 0.35491497884504497,
+   "n_grad": 37,
+   "graphs": 0,
+   "grad_finite": true,
+   "fx": {}
+  },
+  "Ac": {
+   "loss": 0.40803948044776917,
+   "elapsed_s": 10.681781677994877,
+   "n_grad": 37,
+   "graphs": 1,
+   "grad_finite": true,
+   "fx": {
+    "torchinductor/model__0_backward_3.1/fx_graph_transformed.py": {
+     "counts": {
+      "Q": 0,
+      "P": 0,
+      "V": 8
+     },
+     "hits": [
+      {
+       "kind": "V",
+       "nodes": [
+        "mm_2",
+        "view_39",
+        "add_22"
+       ],
+       "detail": [
+        {
+         "op": "mm.default",
+         "args": [
+          "view_37",
+          "permute_24"
+         ],
+         "shape": [
+          64,
+          128
+         ],
+         "source": ""
+        },
+        {
+         "op": "reshape.default",
+         "args": [
+          "mm_2",
+          "[2, 32, 128]"
+         ],
+         "shape": [
+          2,
+          32,
+          128
+         ],
+         "source": ""
+        },
+        {
+         "op": "add.Tensor",
+         "args": [
+          "mul_31",
+          "view_39"
+         ],
+         "shape": [
+          2,
+          32,
+          128
+         ],
+         "source": ""
+        }
+       ]
+      },
+      {
+       "kind": "V",
+       "nodes": [
+        "mm_6",
+        "view_48",
+        "add_23"
+       ],
+       "detail": [
+        {
+         "op": "mm.default",
+         "args": [
+          "view_46",
+          "permute_32"
+         ],
+         "shape": [
+          64,
+          128
+         ],
+         "source": ""
+        },
+        {
+         "op": "reshape.default",
+         "args": [
+          "mm_6",
+          "[2, 32, 128]"
+         ],
+         "shape": [
+          2,
+          32,
+          128
+         ],
+         "source": ""
+        },
+        {
+         "op": "add.Tensor",
+         "args": [
+          "mul_47",
+          "view_48"
+         ],
+         "shape": [
+          2,
+          32,
+          128
+         ],
+         "source": ""
+        }
+       ]
+      },
+      {
+       "kind": "V",
+       "nodes": [
+        "mm_8",
+        "view_52",
+        "add_24"
+       ],
+       "detail": [
+        {
+         "op": "mm.default",
+         "args": [
+          "view_50",
+          "permute_36"
+         ],
+         "shape": [
+          64,
+          128
+         ],
+         "source": ""
+        },
+        {
+         "op": "reshape.default",
+         "args": [
+          "mm_8",
+          "[2, 32, 128]"
+         ],
+         "shape": [
+          2,
+          32,
+          128
+         ],
+         "source": ""
+        },
+        {
+         "op": "add.Tensor",
+         "args": [
+          "add_23",
+          "view_52"
+         ],
+         "shape": [
+          2,
+          32,
+          128
+         ],
+         "source": ""
+        }
+       ]
+      },
+      {
+       "kind": "V",
+       "nodes": [
+        "mm_10",
+        "view_56",
+        "add_25"
+       ],
+       "detail": [
+        {
+         "op": "mm.default",
+         "args": [
+          "view_54",
+          "permute_40"
+         ],
+         "shape": [
+          64,
+          128
+         ],
+         "source": ""
+        },
+        {
+         "op": "reshape.default",
+         "args": [
+          "mm_10",
+          "[2, 32, 128]"
+         ],
+         "shape": [
+          2,
+          32,
+          128
+         ],
+         "source": ""
+        },
+        {
+         "op": "add.Tensor",
+         "args": [
+          "add_24",
+          "view_56"
+         ],
+         "shape": [
+          2,
+          32,
+          128
+         ],
+         "source": ""
+        }
+       ]
+      },
+      {
+       "kind": "V",
+       "nodes": [
+        "mm_14",
+        "view_62",
+        "add_28"
+       ],
+       "detail": [
+        {
+         "op": "mm.default",
+         "args": [
+          "view_60",
+          "permute_46"
+         ],
+         "shape": [
+          64,
+          128
+         ],
+         "source": ""
+        },
+        {
+         "op": "reshape.default",
+         "args": [
+          "mm_14",
+          "[2, 32, 128]"
+         ],
+         "shape": [
+          2,
+          32,
+          128
+         ],
+         "source": ""
+        },
+        {
+         "op": "add.Tensor",
+         "args": [
+          "mul_56",
+          "view_62"
+         ],
+         "shape": [
+          2,
+          32,
+          128
+         ],
+         "source": ""
+        }
+       ]
+      },
+      {
+       "kind": "V",
+       "nodes": [
+        "mm_18",
+        "view_71",
+        "add_29"
+       ],
+       "detail": [
+        {
+         "op": "mm.default",
+         "args": [
+          "view_69",
+          "permute_54"
+         ],
+         "shape": [
+          64,
+          128
+         ],
+         "source": ""
+        },
+        {
+         "op": "reshape.default",
+         "args": [
+          "mm_18",
+          "[2, 32, 128]"
+         ],
+         "shape": [
+          2,
+          32,
+          128
+         ],
+         "source": ""
+        },
+        {
+         "op": "add.Tensor",
+         "args": [
+          "mul_72",
+          "view_71"
+         ],
+         "shape": [
+          2,
+          32,
+          128
+         ],
+         "source": ""
+        }
+       ]
+      },
+      {
+       "kind": "V",
+       "nodes": [
+        "mm_20",
+        "view_75",
+        "add_30"
+       ],
+       "detail": [
+        {
+         "op": "mm.default",
+         "args": [
+          "view_73",
+          "permute_58"
+         ],
+         "shape": [
+          64,
+          128
+         ],
+         "source": ""
+        },
+        {
+         "op": "reshape.default",
+         "args": [
+          "mm_20",
+          "[2, 32, 128]"
+         ],
+         "shape": [
+          2,
+          32,
+          128
+         ],
+         "source": ""
+        },
+        {
+         "op": "add.Tensor",
+         "args": [
+          "add_29",
+          "view_75"
+         ],
+         "shape": [
+          2,
+          32,
+          128
+         ],
+         "source": ""
+        }
+       ]
+      },
+      {
+       "kind": "V",
+       "nodes": [
+        "mm_22",
+        "view_79",
+        "add_31"
+       ],
+       "detail": [
+        {
+         "op": "mm.default",
+         "args": [
+          "view_77",
+          "permute_62"
+         ],
+         "shape": [
+          64,
+          128
+         ],
+         "source": ""
+        },
+        {
+         "op": "reshape.default",
+         "args": [
+          "mm_22",
+          "[2, 32, 128]"
+         ],
+         "shape": [
+          2,
+          32,
+          128
+         ],
+         "source": ""
+        },
+        {
+         "op": "add.Tensor",
+         "args": [
+          "add_30",
+          "view_79"
+         ],
+         "shape": [
+          2,
+          32,
+          128
+         ],
+         "source": ""
+        }
+       ]
+      }
+     ],
+     "op_counts": {
+      "mul.Tensor": 54,
+      "sum.dim_IntList": 33,
+      "sub.Tensor": 10,
+      "torch.ops.prims.convert_element_type.default": 5,
+      "reshape.default": 50,
+      "permute.default": 48,
+      "mm.default": 24,
+      "erf.default": 2,
+      "add.Tensor": 12,
+      "exp.default": 2,
+      "_scaled_dot_product_efficient_attention_backward.default": 2,
+      "slice.Tensor": 1,
+      "ge.Scalar": 3,
+      "lt.Scalar": 3,
+      "bitwise_and.Tensor": 6,
+      "ne.Scalar": 3,
+      "unsqueeze.default": 3,
+      "full.default": 3,
+      "_unsafe_masked_index_put_accumulate.default": 3
+     }
+    },
+    "torchinductor/model__0_forward_1.0/fx_graph_transformed.py": {
+     "counts": {
+      "Q": 0,
+      "P": 0,
+      "V": 0
+     },
+     "hits": [],
+     "op_counts": {
+      "slice.Tensor": 1,
+      "expand.default": 4,
+      "gather.default": 1,
+      "embedding.default": 3,
+      "add.Tensor": 22,
+      "var_mean.correction": 5,
+      "rsqrt.default": 5,
+      "sub.Tensor": 6,
+      "mul.Tensor": 27,
+      "torch.ops.prims.inductor_seeds.default": 1,
+      "torch.ops.prims.inductor_lookup_seed.default": 5,
+      "torch.ops.prims.inductor_random.default": 5,
+      "gt.Scalar": 5,
+      "full.default": 4,
+      "torch.ops.prims.iota.default": 2,
+      "unsqueeze.default": 7,
+      "ge.Scalar": 1,
+      "bitwise_and.Tensor": 2,
+      "index.Tensor": 1,
+      "reshape.default": 28,
+      "permute.default": 26,
+      "addmm.default": 8,
+      "where.self": 1,
+      "_scaled_dot_product_efficient_attention.default": 2,
+      "mm.default": 4,
+      "erf.default": 2,
+      "div.Tensor": 5
+     }
+    }
+   }
+  }
+ },
+ "comparisons": {
+  "Ae-Ac": {
+   "output": {
+    "tensors": 1,
+    "elements": 8192,
+    "outside": 8184,
+    "examples": [
+     [
+      "y",
+      8192,
+      8184
+     ]
+    ]
+   },
+   "grads": {
+    "tensors": 37,
+    "elements": 4369408,
+    "outside": 316886,
+    "examples": [
+     [
+      "net.embeddings.word_embeddings.weight",
+      3906816,
+      8047
+     ],
+     [
+      "net.embeddings.position_embeddings.weight",
+      65536,
+      4048
+     ],
+     [
+      "net.embeddings.token_type_embeddings.weight",
+      256,
+      128
+     ],
+     [
+      "net.embeddings.LayerNorm.weight",
+      128,
+      125
+     ],
+     [
+      "net.embeddings.LayerNorm.bias",
+      128,
+      125
+     ],
+     [
+      "net.encoder.layer.0.attention.self.query.weight",
+      16384,
+      13875
+     ],
+     [
+      "net.encoder.layer.0.attention.self.query.bias",
+      128,
+      111
+     ],
+     [
+      "net.encoder.layer.0.attention.self.key.weight",
+      16384,
+      13963
+     ],
+     [
+      "net.encoder.layer.0.attention.self.value.weight",
+      16384,
+      15315
+     ],
+     [
+      "net.encoder.layer.0.attention.self.value.bias",
+      128,
+      123
+     ]
+    ]
+   },
+   "updated": {
+    "tensors": 37,
+    "elements": 4369408,
+    "outside": 0,
+    "examples": []
+   },
+   "buffers": {
+    "tensors": 2,
+    "elements": 1024,
+    "outside": 0,
+    "examples": []
+   }
+  }
+ },
+ "input_shape": [
+  2,
+  32
+ ],
+ "locations": [],
+ "state": "complete"
+}

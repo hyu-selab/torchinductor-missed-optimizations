@@ -1,0 +1,364 @@
+{
+ "model": "timm02",
+ "kind": "P",
+ "names": [
+  "net.blocks.5.0.se.conv_reduce",
+  "net.blocks.5.0.se.conv_expand",
+  "net.blocks.5.1.se.conv_reduce",
+  "net.blocks.5.1.se.conv_expand",
+  "net.conv_head"
+ ],
+ "registered": 5,
+ "compiles": [
+  {
+   "label": "A",
+   "elapsed": 4.914763259002939,
+   "graphs": 1,
+   "events": [],
+   "generated": 34,
+   "counts": {
+    "Q": 0,
+    "P": 5,
+    "V": 0
+   },
+   "ops": {
+    "convolution.default": 32,
+    "unsqueeze.default": 216,
+    "sub.Tensor": 27,
+    "add.Tensor": 84,
+    "rsqrt.default": 27,
+    "mul.Tensor": 84,
+    "clamp_min.default": 30,
+    "clamp_max.default": 30,
+    "div.Tensor": 30,
+    "mean.dim": 3,
+    "relu.default": 2,
+    "reshape.default": 1,
+    "permute.default": 1,
+    "addmm.default": 1
+   }
+  },
+  {
+   "label": "B",
+   "elapsed": 3.501004177844152,
+   "graphs": 1,
+   "events": [
+    {
+     "node": "sum_1",
+     "source": "-by-the-user-pytorch/work/survey/deps/timm/models/_efficientnet_blocks.py\", line 226, in forward\n    x = self.se(x)\n  File \"/workspace/work/survey/deps/timm/models/_efficientnet_blocks.py\", line 80, in forward\n    x_se = self.conv_reduce(x_se)\n  File \"/workspace/outputs/survey/code/models.py\", line 84, in channel_sum\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n",
+     "product": "mul_72",
+     "ir": "Pointwise",
+     "after": "Pointwise",
+     "shape": [
+      "1",
+      "32",
+      "128"
+     ]
+    },
+    {
+     "node": "sum_2",
+     "source": "-by-the-user-pytorch/work/survey/deps/timm/models/_efficientnet_blocks.py\", line 226, in forward\n    x = self.se(x)\n  File \"/workspace/work/survey/deps/timm/models/_efficientnet_blocks.py\", line 82, in forward\n    x_se = self.conv_expand(x_se)\n  File \"/workspace/outputs/survey/code/models.py\", line 84, in channel_sum\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n",
+     "product": "mul_73",
+     "ir": "Pointwise",
+     "after": "Pointwise",
+     "shape": [
+      "1",
+      "128",
+      "32"
+     ]
+    },
+    {
+     "node": "sum_3",
+     "source": "-by-the-user-pytorch/work/survey/deps/timm/models/_efficientnet_blocks.py\", line 226, in forward\n    x = self.se(x)\n  File \"/workspace/work/survey/deps/timm/models/_efficientnet_blocks.py\", line 80, in forward\n    x_se = self.conv_reduce(x_se)\n  File \"/workspace/outputs/survey/code/models.py\", line 84, in channel_sum\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n",
+     "product": "mul_81",
+     "ir": "Pointwise",
+     "after": "Pointwise",
+     "shape": [
+      "1",
+      "64",
+      "256"
+     ]
+    },
+    {
+     "node": "sum_4",
+     "source": "-by-the-user-pytorch/work/survey/deps/timm/models/_efficientnet_blocks.py\", line 226, in forward\n    x = self.se(x)\n  File \"/workspace/work/survey/deps/timm/models/_efficientnet_blocks.py\", line 82, in forward\n    x_se = self.conv_expand(x_se)\n  File \"/workspace/outputs/survey/code/models.py\", line 84, in channel_sum\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n",
+     "product": "mul_82",
+     "ir": "Pointwise",
+     "after": "Pointwise",
+     "shape": [
+      "1",
+      "256",
+      "64"
+     ]
+    },
+    {
+     "node": "sum_5",
+     "source": "les-pasted-by-the-user-pytorch/work/survey/deps/timm/models/mobilenetv3.py\", line 370, in forward\n    x = self.forward_head(x)\n  File \"/workspace/work/survey/deps/timm/models/mobilenetv3.py\", line 350, in forward_head\n    x = self.conv_head(x)\n  File \"/workspace/outputs/survey/code/models.py\", line 84, in channel_sum\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n",
+     "product": "mul_87",
+     "ir": "Pointwise",
+     "after": "Pointwise",
+     "shape": [
+      "1",
+      "1280",
+      "256"
+     ]
+    }
+   ],
+   "generated": 36,
+   "counts": {
+    "Q": 0,
+    "P": 0,
+    "V": 0
+   },
+   "ops": {
+    "convolution.default": 27,
+    "unsqueeze.default": 237,
+    "sub.Tensor": 27,
+    "add.Tensor": 89,
+    "rsqrt.default": 27,
+    "mul.Tensor": 89,
+    "clamp_min.default": 30,
+    "clamp_max.default": 30,
+    "div.Tensor": 30,
+    "mean.dim": 3,
+    "reshape.default": 11,
+    "sum.dim_IntList": 5,
+    "relu.default": 2,
+    "squeeze.dim": 6,
+    "permute.default": 1,
+    "addmm.default": 1
+   }
+  }
+ ],
+ "checks": [
+  {
+   "seed": 0,
+   "pair": "Ae-Be",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 2.1457672119140625e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 957,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 0,
+   "pair": "Ae-Ac",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 8.821487426757812e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 981,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 0,
+   "pair": "Ae-Bc",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 9.775161743164062e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 983,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 0,
+   "pair": "Ac-Bc",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 2.86102294921875e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 961,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 7,
+   "pair": "Ae-Be",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 1.6689300537109375e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 939,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 7,
+   "pair": "Ae-Ac",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 1.7881393432617188e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 934,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 7,
+   "pair": "Ae-Bc",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 1.2814998626708984e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 931,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 7,
+   "pair": "Ac-Bc",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 1.1026859283447266e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 949,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 37,
+   "pair": "Ae-Be",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 1.3113021850585938e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 926,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 37,
+   "pair": "Ae-Ac",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 2.205371856689453e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 937,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 37,
+   "pair": "Ae-Bc",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 2.4437904357910156e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 953,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 37,
+   "pair": "Ac-Bc",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 1.4901161193847656e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 909,
+     "n": 1000
+    }
+   ]
+  }
+ ],
+ "state": "complete",
+ "gpu": "1",
+ "source": {
+  "Conv2d": {
+   "original": "    def forward(self, input: Tensor) -> Tensor:\n        return self._conv_forward(input, self.weight, self.bias)\n",
+   "original_file": "/workspace/work/venv/lib/python3.14/site-packages/torch/nn/modules/conv.py",
+   "line": 564,
+   "patch": "def channel_sum(self,x):\n    # Only selected standard Conv2d on a 1x1 field with unit kernel and no padding.\n    v=x.flatten(1)\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n    if self.bias is not None:y=y+self.bias\n    return y[:,:,None,None]\n"
+  }
+ },
+ "net_events": 5,
+ "l3": true,
+ "correct": true
+}

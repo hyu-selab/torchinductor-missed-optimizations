@@ -1,0 +1,112 @@
+{
+ "k": "tv01",
+ "arms": {
+  "Ae": {
+   "loss": 7.410531997680664,
+   "elapsed_s": 0.43570916494354606,
+   "n_grad": 62,
+   "graphs": 0,
+   "grad_finite": true,
+   "fx": {}
+  },
+  "Ac": {
+   "loss": 7.410531520843506,
+   "elapsed_s": 13.541010346030816,
+   "n_grad": 62,
+   "graphs": 1,
+   "grad_finite": true,
+   "fx": {
+    "torchinductor/model__0_backward_3.1/fx_graph_transformed.py": {
+     "counts": {
+      "Q": 0,
+      "P": 0,
+      "V": 0
+     },
+     "hits": [],
+     "op_counts": {
+      "permute.default": 3,
+      "mm.default": 2,
+      "sum.dim_IntList": 41,
+      "reshape.default": 5,
+      "expand.default": 1,
+      "div.Scalar": 1,
+      "full.default": 2,
+      "where.self": 17,
+      "sub.Tensor": 61,
+      "mul.Tensor": 182,
+      "unsqueeze.default": 187,
+      "convolution_backward.default": 20,
+      "le.Scalar": 16,
+      "add.Tensor": 9,
+      "torch.ops.prims._low_memory_max_pool_offsets_to_indices.default": 1,
+      "scatter_add.default": 1,
+      "relu.default": 1,
+      "squeeze.dims": 2
+     }
+    },
+    "torchinductor/model__0_forward_1.0/fx_graph_transformed.py": {
+     "counts": {
+      "Q": 0,
+      "P": 0,
+      "V": 0
+     },
+     "hits": [],
+     "op_counts": {
+      "convolution.default": 20,
+      "add.Tensor": 108,
+      "var_mean.correction": 20,
+      "rsqrt.default": 20,
+      "sub.Tensor": 20,
+      "mul.Tensor": 140,
+      "squeeze.dims": 59,
+      "unsqueeze.default": 137,
+      "relu.default": 17,
+      "torch.ops.prims._low_memory_max_pool_with_offsets.default": 1,
+      "mean.dim": 1,
+      "reshape.default": 1,
+      "permute.default": 1,
+      "addmm.default": 1,
+      "le.Scalar": 1,
+      "copy_.default": 60
+     }
+    }
+   }
+  }
+ },
+ "comparisons": {
+  "Ae-Ac": {
+   "output": {
+    "tensors": 1,
+    "elements": 2000,
+    "outside": 0,
+    "examples": []
+   },
+   "grads": {
+    "tensors": 62,
+    "elements": 11689512,
+    "outside": 0,
+    "examples": []
+   },
+   "updated": {
+    "tensors": 62,
+    "elements": 11689512,
+    "outside": 0,
+    "examples": []
+   },
+   "buffers": {
+    "tensors": 60,
+    "elements": 9620,
+    "outside": 0,
+    "examples": []
+   }
+  }
+ },
+ "input_shape": [
+  2,
+  3,
+  224,
+  224
+ ],
+ "locations": [],
+ "state": "complete"
+}

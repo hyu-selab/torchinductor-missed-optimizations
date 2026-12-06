@@ -1,0 +1,95 @@
+{
+ "id": "hf11",
+ "lib": "hf",
+ "name": "EleutherAI/pythia-70m",
+ "kind": "decoder",
+ "freeze": true,
+ "start": 1796280194.3778398,
+ "device": "0",
+ "state": "complete",
+ "elapsed": 7.175203800201416,
+ "load_info": {
+  "missing_keys": "set()",
+  "unexpected_keys": "set()",
+  "mismatched_keys": "set()",
+  "error_msgs": []
+ },
+ "params": 70426624,
+ "input": [
+  2,
+  32
+ ],
+ "source": "/workspace/work/model/deps/transformers/models/gpt_neox/modeling_gpt_neox.py",
+ "model_class": "GPTNeoXForCausalLM",
+ "sites": {
+  "P": [],
+  "Q": [],
+  "other": []
+ },
+ "first_s": 5.480445263907313,
+ "graphs": 1,
+ "kernels": 41,
+ "executed": true,
+ "baseline": [
+  {
+   "shape": [
+    2,
+    32,
+    50304
+   ],
+   "dtype": "torch.float32",
+   "max_abs": 0.006256103515625,
+   "outside": 0,
+   "nonfinite": 0,
+   "bits": 2825030,
+   "n": 3219456
+  }
+ ],
+ "scan": {
+  "counts": {
+   "Q": 0,
+   "P": 0,
+   "V": 0
+  },
+  "hits": [],
+  "op_counts": {
+   "embedding.default": 1,
+   "var_mean.correction": 7,
+   "sub.Tensor": 9,
+   "add.Tensor": 68,
+   "rsqrt.default": 7,
+   "mul.Tensor": 63,
+   "reshape.default": 63,
+   "addmm.default": 6,
+   "permute.default": 12,
+   "split.Tensor": 6,
+   "slice.Tensor": 51,
+   "torch.ops.prims.iota.default": 2,
+   "unsqueeze.default": 11,
+   "torch.ops.prims.convert_element_type.default": 1,
+   "expand.default": 4,
+   "clone.default": 1,
+   "cos.default": 1,
+   "neg.default": 12,
+   "cat.default": 25,
+   "sin.default": 1,
+   "full.default": 3,
+   "index.Tensor": 4,
+   "le.Tensor": 1,
+   "bitwise_and.Tensor": 2,
+   "ne.Scalar": 1,
+   "cumsum.default": 1,
+   "eq.Tensor": 1,
+   "where.self": 1,
+   "_scaled_dot_product_efficient_attention.default": 6,
+   "mm.default": 19,
+   "erf.default": 6
+  }
+ },
+ "graph_file": "torchinductor/model__0_inference_0.0/fx_graph_transformed.py",
+ "counts": {
+  "Q": 0,
+  "P": 0,
+  "V": 0
+ }
+}

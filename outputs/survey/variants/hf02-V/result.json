@@ -1,0 +1,472 @@
+{
+ "model": "hf02",
+ "kind": "V",
+ "names": [
+  "net.encoder.block.0.layer.0",
+  "net.encoder.block.0.layer.1",
+  "net.encoder.block.1.layer.0",
+  "net.encoder.block.1.layer.1",
+  "net.encoder.block.2.layer.0",
+  "net.encoder.block.2.layer.1",
+  "net.encoder.block.3.layer.0",
+  "net.encoder.block.3.layer.1",
+  "net.encoder.block.4.layer.0",
+  "net.encoder.block.4.layer.1",
+  "net.encoder.block.5.layer.0",
+  "net.encoder.block.5.layer.1",
+  "net.decoder.block.0.layer.0",
+  "net.decoder.block.0.layer.1",
+  "net.decoder.block.0.layer.2",
+  "net.decoder.block.1.layer.0",
+  "net.decoder.block.1.layer.1",
+  "net.decoder.block.1.layer.2",
+  "net.decoder.block.2.layer.0",
+  "net.decoder.block.2.layer.1",
+  "net.decoder.block.2.layer.2",
+  "net.decoder.block.3.layer.0",
+  "net.decoder.block.3.layer.1",
+  "net.decoder.block.3.layer.2",
+  "net.decoder.block.4.layer.0",
+  "net.decoder.block.4.layer.1",
+  "net.decoder.block.4.layer.2",
+  "net.decoder.block.5.layer.0",
+  "net.decoder.block.5.layer.1",
+  "net.decoder.block.5.layer.2"
+ ],
+ "registered": 30,
+ "compiles": [
+  {
+   "label": "A",
+   "elapsed": 8.008928187889978,
+   "graphs": 1,
+   "events": [],
+   "generated": 48,
+   "counts": {
+    "Q": 0,
+    "P": 0,
+    "V": 30
+   },
+   "ops": {
+    "embedding.default": 4,
+    "pow.Tensor_Scalar": 32,
+    "mean.dim": 32,
+    "add.Tensor": 65,
+    "rsqrt.default": 32,
+    "mul.Tensor": 67,
+    "reshape.default": 230,
+    "mm.default": 64,
+    "split_with_sizes.default": 16,
+    "permute.default": 74,
+    "torch.ops.prims.iota.default": 2,
+    "unsqueeze.default": 6,
+    "sub.Tensor": 2,
+    "gt.Scalar": 1,
+    "torch.ops.prims.convert_element_type.default": 5,
+    "abs.default": 1,
+    "lt.Scalar": 2,
+    "div.Tensor": 4,
+    "log.default": 2,
+    "full.default": 4,
+    "minimum.default": 3,
+    "where.self": 3,
+    "clone.default": 2,
+    "expand.default": 2,
+    "_scaled_dot_product_efficient_attention.default": 18,
+    "relu.default": 12,
+    "slice.Tensor": 1,
+    "ge.Tensor": 1,
+    "neg.default": 1
+   }
+  },
+  {
+   "label": "B",
+   "elapsed": 6.224870000034571,
+   "graphs": 1,
+   "events": [
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    }
+   ],
+   "generated": 48,
+   "counts": {
+    "Q": 0,
+    "P": 0,
+    "V": 0
+   },
+   "ops": {
+    "embedding.default": 4,
+    "pow.Tensor_Scalar": 32,
+    "mean.dim": 32,
+    "add.Tensor": 35,
+    "rsqrt.default": 32,
+    "mul.Tensor": 67,
+    "reshape.default": 260,
+    "mm.default": 34,
+    "split_with_sizes.default": 16,
+    "permute.default": 74,
+    "torch.ops.prims.iota.default": 2,
+    "unsqueeze.default": 6,
+    "sub.Tensor": 2,
+    "gt.Scalar": 1,
+    "torch.ops.prims.convert_element_type.default": 5,
+    "abs.default": 1,
+    "lt.Scalar": 2,
+    "div.Tensor": 4,
+    "log.default": 2,
+    "full.default": 4,
+    "minimum.default": 3,
+    "where.self": 3,
+    "clone.default": 2,
+    "expand.default": 2,
+    "_scaled_dot_product_efficient_attention.default": 18,
+    "addmm.default": 30,
+    "relu.default": 12,
+    "slice.Tensor": 1,
+    "ge.Tensor": 1,
+    "neg.default": 1
+   }
+  }
+ ],
+ "checks": [
+  {
+   "seed": 0,
+   "pair": "Ae-Be",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      16,
+      512
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 0.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 0,
+     "n": 16384
+    }
+   ]
+  },
+  {
+   "seed": 0,
+   "pair": "Ae-Ac",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      16,
+      512
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 1.71661376953125e-05,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 15558,
+     "n": 16384
+    }
+   ]
+  },
+  {
+   "seed": 0,
+   "pair": "Ae-Bc",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      16,
+      512
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 1.71661376953125e-05,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 15558,
+     "n": 16384
+    }
+   ]
+  },
+  {
+   "seed": 0,
+   "pair": "Ac-Bc",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      16,
+      512
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 0.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 0,
+     "n": 16384
+    }
+   ]
+  },
+  {
+   "seed": 7,
+   "pair": "Ae-Be",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      16,
+      512
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 0.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 0,
+     "n": 16384
+    }
+   ]
+  },
+  {
+   "seed": 7,
+   "pair": "Ae-Ac",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      16,
+      512
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 9.5367431640625e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 15597,
+     "n": 16384
+    }
+   ]
+  },
+  {
+   "seed": 7,
+   "pair": "Ae-Bc",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      16,
+      512
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 9.5367431640625e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 15597,
+     "n": 16384
+    }
+   ]
+  },
+  {
+   "seed": 7,
+   "pair": "Ac-Bc",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      16,
+      512
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 0.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 0,
+     "n": 16384
+    }
+   ]
+  },
+  {
+   "seed": 37,
+   "pair": "Ae-Be",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      16,
+      512
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 0.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 0,
+     "n": 16384
+    }
+   ]
+  },
+  {
+   "seed": 37,
+   "pair": "Ae-Ac",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      16,
+      512
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 7.62939453125e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 15452,
+     "n": 16384
+    }
+   ]
+  },
+  {
+   "seed": 37,
+   "pair": "Ae-Bc",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      16,
+      512
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 7.62939453125e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 15452,
+     "n": 16384
+    }
+   ]
+  },
+  {
+   "seed": 37,
+   "pair": "Ac-Bc",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      16,
+      512
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 0.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 0,
+     "n": 16384
+    }
+   ]
+  }
+ ],
+ "state": "complete",
+ "gpu": "0",
+ "source": {
+  "T5LayerSelfAttention": {
+   "original": "    @deprecate_kwarg(\"past_key_values\", \"5.40.0\", new_name=\"cache\")\n    def forward(\n        self,\n        hidden_states,\n        attention_mask=None,\n        position_bias=None,\n        cache=None,\n        **kwargs: Unpack[TransformersKwargs],\n    ):\n        normed_hidden_states = self.layer_norm(hidden_states)\n        attention_output, position_bias, attn_weights = self.SelfAttention(\n            normed_hidden_states,\n            mask=attention_mask,\n            position_bias=position_bias,\n            cache=cache,\n            **kwargs,\n        )\n        attention_output = hidden_states + self.dropout(attention_output)\n        return attention_output, position_bias, attn_weights\n",
+   "original_file": "/workspace/work/model/deps/transformers/models/t5/modeling_t5.py",
+   "line": 386,
+   "patch": "@deprecate_kwarg(\"past_key_values\", \"5.40.0\", new_name=\"cache\")\ndef forward(\n    self,\n    hidden_states,\n    attention_mask=None,\n    position_bias=None,\n    cache=None,\n    **kwargs: Unpack[TransformersKwargs],\n):\n    normed_hidden_states = self.layer_norm(hidden_states)\n    attention_output, position_bias, attn_weights = self.SelfAttention(\n        normed_hidden_states,\n        mask=attention_mask,\n        position_bias=position_bias,\n        cache=cache,\n        **kwargs,\n    )\n    attention_output = (hidden_states.flatten(0,1) + self.dropout(attention_output).flatten(0,1)).reshape_as(hidden_states)\n    return attention_output, position_bias, attn_weights\n"
+  },
+  "T5LayerFF": {
+   "original": "    def forward(self, hidden_states):\n        forwarded_states = self.layer_norm(hidden_states)\n        forwarded_states = self.DenseReluDense(forwarded_states)\n        hidden_states = hidden_states + self.dropout(forwarded_states)\n        return hidden_states\n",
+   "original_file": "/workspace/work/model/deps/transformers/models/t5/modeling_t5.py",
+   "line": 138,
+   "patch": "def forward(self, hidden_states):\n    forwarded_states = self.layer_norm(hidden_states)\n    forwarded_states = self.DenseReluDense(forwarded_states)\n    hidden_states = (hidden_states.flatten(0,1) + self.dropout(forwarded_states).flatten(0,1)).reshape_as(hidden_states)\n    return hidden_states\n"
+  },
+  "T5LayerCrossAttention": {
+   "original": "    @deprecate_kwarg(\"past_key_values\", \"5.40.0\", new_name=\"cache\")\n    def forward(\n        self,\n        hidden_states,\n        key_value_states,\n        attention_mask=None,\n        position_bias=None,\n        cache=None,\n        **kwargs: Unpack[TransformersKwargs],\n    ):\n        normed_hidden_states = self.layer_norm(hidden_states)\n        attention_output, position_bias, attn_weights = self.EncDecAttention(\n            normed_hidden_states,\n            mask=attention_mask,\n            key_value_states=key_value_states,\n            position_bias=position_bias,\n            cache=cache,\n            **kwargs,\n        )\n        layer_output = hidden_states + self.dropout(attention_output)\n        return layer_output, position_bias, attn_weights\n",
+   "original_file": "/workspace/work/model/deps/transformers/models/t5/modeling_t5.py",
+   "line": 416,
+   "patch": "@deprecate_kwarg(\"past_key_values\", \"5.40.0\", new_name=\"cache\")\ndef forward(\n    self,\n    hidden_states,\n    key_value_states,\n    attention_mask=None,\n    position_bias=None,\n    cache=None,\n    **kwargs: Unpack[TransformersKwargs],\n):\n    normed_hidden_states = self.layer_norm(hidden_states)\n    attention_output, position_bias, attn_weights = self.EncDecAttention(\n        normed_hidden_states,\n        mask=attention_mask,\n        key_value_states=key_value_states,\n        position_bias=position_bias,\n        cache=cache,\n        **kwargs,\n    )\n    layer_output = (hidden_states.flatten(0,1) + self.dropout(attention_output).flatten(0,1)).reshape_as(hidden_states)\n    return layer_output, position_bias, attn_weights\n"
+  }
+ },
+ "net_events": 30,
+ "l3": true,
+ "correct": true
+}

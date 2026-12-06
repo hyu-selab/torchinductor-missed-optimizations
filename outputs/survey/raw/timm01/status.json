@@ -1,0 +1,79 @@
+{
+ "id": "timm01",
+ "lib": "timm",
+ "name": "mobilevit_xxs.cvnets_in1k",
+ "kind": "ViT/hybrid",
+ "freeze": false,
+ "start": 1796279998.0875542,
+ "device": "0",
+ "state": "complete",
+ "elapsed": 18.116565704345703,
+ "load_info": {},
+ "params": 1272024,
+ "input": [
+  1,
+  3,
+  256,
+  256
+ ],
+ "source": "/workspace/work/survey/deps/timm/models/byobnet.py",
+ "model_class": "ByobNet",
+ "sites": {
+  "P": [],
+  "Q": [],
+  "other": []
+ },
+ "first_s": 16.888746364042163,
+ "graphs": 1,
+ "kernels": 79,
+ "executed": true,
+ "baseline": [
+  {
+   "shape": [
+    1,
+    1000
+   ],
+   "dtype": "torch.float32",
+   "max_abs": 8.64267349243164e-06,
+   "outside": 0,
+   "nonfinite": 0,
+   "bits": 987,
+   "n": 1000
+  }
+ ],
+ "scan": {
+  "counts": {
+   "Q": 0,
+   "P": 0,
+   "V": 0
+  },
+  "hits": [],
+  "op_counts": {
+   "convolution.default": 35,
+   "unsqueeze.default": 256,
+   "sub.Tensor": 53,
+   "add.Tensor": 188,
+   "rsqrt.default": 53,
+   "mul.Tensor": 106,
+   "neg.default": 34,
+   "exp.default": 34,
+   "div.Tensor": 34,
+   "reshape.default": 109,
+   "permute.default": 67,
+   "clone.default": 30,
+   "var_mean.correction": 21,
+   "addmm.default": 10,
+   "unbind.int": 9,
+   "_scaled_dot_product_efficient_attention.default": 9,
+   "mm.default": 27,
+   "cat.default": 3,
+   "mean.dim": 1
+  }
+ },
+ "graph_file": "torchinductor/model__0_inference_0.0/fx_graph_transformed.py",
+ "counts": {
+  "Q": 0,
+  "P": 0,
+  "V": 0
+ }
+}

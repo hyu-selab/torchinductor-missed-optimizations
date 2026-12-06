@@ -1,0 +1,2977 @@
+{
+ "id": "hf10",
+ "lib": "hf",
+ "name": "HuggingFaceTB/SmolLM2-135M",
+ "kind": "decoder",
+ "freeze": true,
+ "start": 1796280175.37299,
+ "device": "1",
+ "state": "complete",
+ "elapsed": 20.139008283615112,
+ "load_info": {
+  "missing_keys": "set()",
+  "unexpected_keys": "set()",
+  "mismatched_keys": "set()",
+  "error_msgs": []
+ },
+ "params": 134515008,
+ "input": [
+  2,
+  32
+ ],
+ "source": "/workspace/work/model/deps/transformers/models/llama/modeling_llama.py",
+ "model_class": "LlamaForCausalLM",
+ "sites": {
+  "P": [],
+  "Q": [],
+  "other": []
+ },
+ "first_s": 18.241134793963283,
+ "graphs": 1,
+ "kernels": 185,
+ "executed": true,
+ "baseline": [
+  {
+   "shape": [
+    2,
+    32,
+    49152
+   ],
+   "dtype": "torch.float32",
+   "max_abs": 0.00010919570922851562,
+   "outside": 0,
+   "nonfinite": 0,
+   "bits": 2841183,
+   "n": 3145728
+  }
+ ],
+ "scan": {
+  "counts": {
+   "Q": 0,
+   "P": 0,
+   "V": 60
+  },
+  "hits": [
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_3",
+     "view_15",
+     "add_6"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_14",
+       "permute_7"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_3",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "embedding",
+       "view_15"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:308 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_6",
+     "view_21",
+     "add_9"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_20",
+       "permute_10"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_6",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_6",
+       "view_21"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:314 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_10",
+     "view_36",
+     "add_13"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_35",
+       "permute_18"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_10",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_9",
+       "view_36"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:308 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_13",
+     "view_42",
+     "add_16"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_41",
+       "permute_21"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_13",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_13",
+       "view_42"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:314 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_17",
+     "view_57",
+     "add_20"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_56",
+       "permute_29"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_17",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_16",
+       "view_57"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:308 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_20",
+     "view_63",
+     "add_23"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_62",
+       "permute_32"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_20",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_20",
+       "view_63"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:314 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_24",
+     "view_78",
+     "add_27"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_77",
+       "permute_40"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_24",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_23",
+       "view_78"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:308 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_27",
+     "view_84",
+     "add_30"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_83",
+       "permute_43"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_27",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_27",
+       "view_84"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:314 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_31",
+     "view_99",
+     "add_34"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_98",
+       "permute_51"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_31",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_30",
+       "view_99"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:308 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_34",
+     "view_105",
+     "add_37"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_104",
+       "permute_54"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_34",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_34",
+       "view_105"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:314 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_38",
+     "view_120",
+     "add_41"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_119",
+       "permute_62"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_38",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_37",
+       "view_120"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:308 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_41",
+     "view_126",
+     "add_44"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_125",
+       "permute_65"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_41",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_41",
+       "view_126"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:314 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_45",
+     "view_141",
+     "add_48"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_140",
+       "permute_73"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_45",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_44",
+       "view_141"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:308 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_48",
+     "view_147",
+     "add_51"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_146",
+       "permute_76"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_48",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_48",
+       "view_147"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:314 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_52",
+     "view_162",
+     "add_55"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_161",
+       "permute_84"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_52",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_51",
+       "view_162"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:308 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_55",
+     "view_168",
+     "add_58"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_167",
+       "permute_87"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_55",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_55",
+       "view_168"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:314 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_59",
+     "view_183",
+     "add_62"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_182",
+       "permute_95"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_59",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_58",
+       "view_183"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:308 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_62",
+     "view_189",
+     "add_65"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_188",
+       "permute_98"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_62",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_62",
+       "view_189"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:314 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_66",
+     "view_204",
+     "add_69"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_203",
+       "permute_106"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_66",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_65",
+       "view_204"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:308 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_69",
+     "view_210",
+     "add_72"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_209",
+       "permute_109"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_69",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_69",
+       "view_210"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:314 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_73",
+     "view_225",
+     "add_76"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_224",
+       "permute_117"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_73",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_72",
+       "view_225"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:308 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_76",
+     "view_231",
+     "add_79"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_230",
+       "permute_120"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_76",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_76",
+       "view_231"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:314 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_80",
+     "view_246",
+     "add_83"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_245",
+       "permute_128"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_80",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_79",
+       "view_246"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:308 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_83",
+     "view_252",
+     "add_86"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_251",
+       "permute_131"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_83",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_83",
+       "view_252"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:314 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_87",
+     "view_267",
+     "add_90"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_266",
+       "permute_139"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_87",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_86",
+       "view_267"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:308 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_90",
+     "view_273",
+     "add_93"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_272",
+       "permute_142"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_90",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_90",
+       "view_273"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:314 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_94",
+     "view_288",
+     "add_97"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_287",
+       "permute_150"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_94",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_93",
+       "view_288"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:308 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_97",
+     "view_294",
+     "add_100"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_293",
+       "permute_153"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_97",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_97",
+       "view_294"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:314 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_101",
+     "view_309",
+     "add_104"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_308",
+       "permute_161"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_101",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_100",
+       "view_309"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:308 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_104",
+     "view_315",
+     "add_107"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_314",
+       "permute_164"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_104",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_104",
+       "view_315"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:314 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_108",
+     "view_330",
+     "add_111"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_329",
+       "permute_172"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_108",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_107",
+       "view_330"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:308 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_111",
+     "view_336",
+     "add_114"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_335",
+       "permute_175"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_111",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_111",
+       "view_336"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:314 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_115",
+     "view_351",
+     "add_118"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_350",
+       "permute_183"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_115",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_114",
+       "view_351"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:308 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_118",
+     "view_357",
+     "add_121"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_356",
+       "permute_186"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_118",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_118",
+       "view_357"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:314 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_122",
+     "view_372",
+     "add_125"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_371",
+       "permute_194"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_122",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_121",
+       "view_372"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:308 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_125",
+     "view_378",
+     "add_128"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_377",
+       "permute_197"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_125",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_125",
+       "view_378"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:314 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_129",
+     "view_393",
+     "add_132"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_392",
+       "permute_205"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_129",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_128",
+       "view_393"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:308 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_132",
+     "view_399",
+     "add_135"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_398",
+       "permute_208"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_132",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_132",
+       "view_399"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:314 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_136",
+     "view_414",
+     "add_139"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_413",
+       "permute_216"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_136",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_135",
+       "view_414"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:308 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_139",
+     "view_420",
+     "add_142"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_419",
+       "permute_219"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_139",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_139",
+       "view_420"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:314 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_143",
+     "view_435",
+     "add_146"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_434",
+       "permute_227"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_143",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_142",
+       "view_435"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:308 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_146",
+     "view_441",
+     "add_149"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_440",
+       "permute_230"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_146",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_146",
+       "view_441"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:314 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_150",
+     "view_456",
+     "add_153"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_455",
+       "permute_238"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_150",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_149",
+       "view_456"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:308 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_153",
+     "view_462",
+     "add_156"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_461",
+       "permute_241"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_153",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_153",
+       "view_462"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:314 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_157",
+     "view_477",
+     "add_160"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_476",
+       "permute_249"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_157",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_156",
+       "view_477"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:308 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_160",
+     "view_483",
+     "add_163"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_482",
+       "permute_252"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_160",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_160",
+       "view_483"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:314 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_164",
+     "view_498",
+     "add_167"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_497",
+       "permute_260"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_164",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_163",
+       "view_498"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:308 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_167",
+     "view_504",
+     "add_170"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_503",
+       "permute_263"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_167",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_167",
+       "view_504"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:314 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_171",
+     "view_519",
+     "add_174"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_518",
+       "permute_271"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_171",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_170",
+       "view_519"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:308 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_174",
+     "view_525",
+     "add_177"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_524",
+       "permute_274"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_174",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_174",
+       "view_525"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:314 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_178",
+     "view_540",
+     "add_181"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_539",
+       "permute_282"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_178",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_177",
+       "view_540"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:308 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_181",
+     "view_546",
+     "add_184"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_545",
+       "permute_285"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_181",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_181",
+       "view_546"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:314 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_185",
+     "view_561",
+     "add_188"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_560",
+       "permute_293"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_185",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_184",
+       "view_561"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:308 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_188",
+     "view_567",
+     "add_191"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_566",
+       "permute_296"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_188",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_188",
+       "view_567"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:314 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_192",
+     "view_582",
+     "add_195"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_581",
+       "permute_304"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_192",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_191",
+       "view_582"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:308 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_195",
+     "view_588",
+     "add_198"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_587",
+       "permute_307"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_195",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_195",
+       "view_588"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:314 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_199",
+     "view_603",
+     "add_202"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_602",
+       "permute_315"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_199",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_198",
+       "view_603"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:308 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_202",
+     "view_609",
+     "add_205"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_608",
+       "permute_318"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_202",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_202",
+       "view_609"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:314 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_206",
+     "view_624",
+     "add_209"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_623",
+       "permute_326"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_206",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:270 in forward, code: attn_output = self.o_proj(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_205",
+       "view_624"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:308 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_209",
+     "view_630",
+     "add_212"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_629",
+       "permute_329"
+      ],
+      "shape": [
+       64,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_209",
+       "[2, 32, 576]"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:164 in forward, code: down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_209",
+       "view_630"
+      ],
+      "shape": [
+       2,
+       32,
+       576
+      ],
+      "source": "transformers/models/llama/modeling_llama.py:314 in forward, code: hidden_states = residual + hidden_states"
+     }
+    ]
+   }
+  ],
+  "op_counts": {
+   "embedding.default": 1,
+   "pow.Tensor_Scalar": 61,
+   "mean.dim": 61,
+   "add.Tensor": 211,
+   "rsqrt.default": 61,
+   "mul.Tensor": 273,
+   "reshape.default": 513,
+   "mm.default": 121,
+   "split_with_sizes.default": 60,
+   "permute.default": 120,
+   "torch.ops.prims.iota.default": 2,
+   "unsqueeze.default": 71,
+   "torch.ops.prims.convert_element_type.default": 1,
+   "expand.default": 64,
+   "clone.default": 61,
+   "cos.default": 1,
+   "slice.Tensor": 123,
+   "neg.default": 90,
+   "cat.default": 61,
+   "sin.default": 1,
+   "full.default": 3,
+   "index.Tensor": 4,
+   "le.Tensor": 1,
+   "bitwise_and.Tensor": 2,
+   "sub.Tensor": 2,
+   "ne.Scalar": 1,
+   "cumsum.default": 1,
+   "eq.Tensor": 1,
+   "where.self": 1,
+   "_scaled_dot_product_efficient_attention.default": 30,
+   "exp.default": 30,
+   "div.Tensor": 30
+  }
+ },
+ "graph_file": "torchinductor/model__0_inference_0.0/fx_graph_transformed.py",
+ "counts": {
+  "Q": 0,
+  "P": 0,
+  "V": 60
+ }
+}

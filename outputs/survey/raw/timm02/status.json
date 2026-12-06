@@ -1,0 +1,226 @@
+{
+ "id": "timm02",
+ "lib": "timm",
+ "name": "lcnet_050.ra2_in1k",
+ "kind": "CNN",
+ "freeze": false,
+ "start": 1796279993.5582604,
+ "device": "3",
+ "state": "complete",
+ "elapsed": 6.744239568710327,
+ "load_info": {},
+ "params": 1880856,
+ "input": [
+  1,
+  3,
+  224,
+  224
+ ],
+ "source": "/workspace/work/survey/deps/timm/models/mobilenetv3.py",
+ "model_class": "MobileNetV3",
+ "sites": {
+  "P": [
+   "net.blocks.5.0.se.conv_reduce",
+   "net.blocks.5.0.se.conv_expand",
+   "net.blocks.5.1.se.conv_reduce",
+   "net.blocks.5.1.se.conv_expand",
+   "net.conv_head"
+  ],
+  "Q": [],
+  "other": []
+ },
+ "first_s": 5.567510774126276,
+ "graphs": 1,
+ "kernels": 34,
+ "executed": true,
+ "baseline": [
+  {
+   "shape": [
+    1,
+    1000
+   ],
+   "dtype": "torch.float32",
+   "max_abs": 8.821487426757812e-06,
+   "outside": 0,
+   "nonfinite": 0,
+   "bits": 981,
+   "n": 1000
+  }
+ ],
+ "scan": {
+  "counts": {
+   "Q": 0,
+   "P": 5,
+   "V": 0
+  },
+  "hits": [
+   {
+    "kind": "P",
+    "nodes": [
+     "convolution_24"
+    ],
+    "detail": [
+     {
+      "op": "convolution.default",
+      "args": [
+       "mean",
+       "arg121_1",
+       "arg122_1",
+       "[1, 1]",
+       "[0, 0]",
+       "[1, 1]",
+       "False",
+       "[0, 0]",
+       "1"
+      ],
+      "shape": [
+       1,
+       32,
+       1,
+       1
+      ],
+      "source": "timm/models/_efficientnet_blocks.py:80 in forward, code: x_se = self.conv_reduce(x_se)"
+     }
+    ]
+   },
+   {
+    "kind": "P",
+    "nodes": [
+     "convolution_25"
+    ],
+    "detail": [
+     {
+      "op": "convolution.default",
+      "args": [
+       "relu",
+       "arg123_1",
+       "arg124_1",
+       "[1, 1]",
+       "[0, 0]",
+       "[1, 1]",
+       "False",
+       "[0, 0]",
+       "1"
+      ],
+      "shape": [
+       1,
+       128,
+       1,
+       1
+      ],
+      "source": "timm/models/_efficientnet_blocks.py:82 in forward, code: x_se = self.conv_expand(x_se)"
+     }
+    ]
+   },
+   {
+    "kind": "P",
+    "nodes": [
+     "convolution_28"
+    ],
+    "detail": [
+     {
+      "op": "convolution.default",
+      "args": [
+       "mean_1",
+       "arg135_1",
+       "arg136_1",
+       "[1, 1]",
+       "[0, 0]",
+       "[1, 1]",
+       "False",
+       "[0, 0]",
+       "1"
+      ],
+      "shape": [
+       1,
+       64,
+       1,
+       1
+      ],
+      "source": "timm/models/_efficientnet_blocks.py:80 in forward, code: x_se = self.conv_reduce(x_se)"
+     }
+    ]
+   },
+   {
+    "kind": "P",
+    "nodes": [
+     "convolution_29"
+    ],
+    "detail": [
+     {
+      "op": "convolution.default",
+      "args": [
+       "relu_1",
+       "arg137_1",
+       "arg138_1",
+       "[1, 1]",
+       "[0, 0]",
+       "[1, 1]",
+       "False",
+       "[0, 0]",
+       "1"
+      ],
+      "shape": [
+       1,
+       256,
+       1,
+       1
+      ],
+      "source": "timm/models/_efficientnet_blocks.py:82 in forward, code: x_se = self.conv_expand(x_se)"
+     }
+    ]
+   },
+   {
+    "kind": "P",
+    "nodes": [
+     "convolution_31"
+    ],
+    "detail": [
+     {
+      "op": "convolution.default",
+      "args": [
+       "mean_2",
+       "arg144_1",
+       "arg145_1",
+       "[1, 1]",
+       "[0, 0]",
+       "[1, 1]",
+       "False",
+       "[0, 0]",
+       "1"
+      ],
+      "shape": [
+       1,
+       1280,
+       1,
+       1
+      ],
+      "source": "timm/models/mobilenetv3.py:350 in forward_head, code: x = self.conv_head(x)"
+     }
+    ]
+   }
+  ],
+  "op_counts": {
+   "convolution.default": 32,
+   "unsqueeze.default": 216,
+   "sub.Tensor": 27,
+   "add.Tensor": 84,
+   "rsqrt.default": 27,
+   "mul.Tensor": 84,
+   "clamp_min.default": 30,
+   "clamp_max.default": 30,
+   "div.Tensor": 30,
+   "mean.dim": 3,
+   "relu.default": 2,
+   "reshape.default": 1,
+   "permute.default": 1,
+   "addmm.default": 1
+  }
+ },
+ "graph_file": "torchinductor/model__0_inference_0.0/fx_graph_transformed.py",
+ "counts": {
+  "Q": 0,
+  "P": 5,
+  "V": 0
+ }
+}

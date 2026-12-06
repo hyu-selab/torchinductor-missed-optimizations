@@ -1,0 +1,10 @@
+{"label": "B", "kind": "eagerA", "values": [{"shape": [1, 1000], "dtype": "torch.float32", "max_abs": 2.2649765014648438e-06, "outside": 0, "nonfinite": 0, "bits": 977, "n": 1000}]}
+{"label": "B", "kind": "replay", "values": [{"shape": [1, 1000], "dtype": "torch.float32", "max_abs": 0.0, "outside": 0, "nonfinite": 0, "bits": 0, "n": 1000}]}
+{"label": "Boff", "kind": "eagerA", "values": [{"shape": [1, 1000], "dtype": "torch.float32", "max_abs": 2.86102294921875e-06, "outside": 0, "nonfinite": 0, "bits": 960, "n": 1000}]}
+{"label": "Boff", "kind": "replay", "values": [{"shape": [1, 1000], "dtype": "torch.float32", "max_abs": 0.0, "outside": 0, "nonfinite": 0, "bits": 0, "n": 1000}]}
+{"label": "Aoff", "kind": "eagerA", "values": [{"shape": [1, 1000], "dtype": "torch.float32", "max_abs": 2.384185791015625e-06, "outside": 0, "nonfinite": 0, "bits": 974, "n": 1000}]}
+{"label": "Aoff", "kind": "replay", "values": [{"shape": [1, 1000], "dtype": "torch.float32", "max_abs": 0.0, "outside": 0, "nonfinite": 0, "bits": 0, "n": 1000}]}
+{"label": "P", "kind": "eagerA", "values": [{"shape": [1, 1000], "dtype": "torch.float32", "max_abs": 2.384185791015625e-06, "outside": 0, "nonfinite": 0, "bits": 974, "n": 1000}]}
+{"label": "P", "kind": "replay", "values": [{"shape": [1, 1000], "dtype": "torch.float32", "max_abs": 0.0, "outside": 0, "nonfinite": 0, "bits": 0, "n": 1000}]}
+{"label": "A", "kind": "eagerA", "values": [{"shape": [1, 1000], "dtype": "torch.float32", "max_abs": 2.384185791015625e-06, "outside": 0, "nonfinite": 0, "bits": 974, "n": 1000}]}
+{"label": "A", "kind": "replay", "values": [{"shape": [1, 1000], "dtype": "torch.float32", "max_abs": 0.0, "outside": 0, "nonfinite": 0, "bits": 0, "n": 1000}]}

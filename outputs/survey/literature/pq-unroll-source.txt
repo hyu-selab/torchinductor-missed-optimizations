@@ -1,0 +1,43 @@
+torch/_inductor/config.py SHA-256 5938997949145f11c75e0722cc613ab121f57968747808c8e66858c7d72a7305
+ 1136 unroll_reductions_threshold = 8
+torch/_inductor/ir.py SHA-256 710bb5bcbab1b4fb7dff4900bef5a865c84f73abc85babf45579ba25a9d13ff4
+ 1723     def _unroll_reduction_fn(
+ 1724         inner_fn: Callable[[Sequence[_IntLike], Sequence[_IntLike]], OpsValue],
+ 1725         reduction_ranges: Sequence[_IntLike],
+ 1726         reduction_type: str,
+ 1727         src_dtype: torch.dtype,
+ 1728     ) -> Callable[[Sequence[_IntLike]], OpsValue]:
+ 1729         """Convert inner_fn from a reduction to an pointwise"""
+ 1730         reduction_ranges = V.graph.sizevars.guard_int_seq(reduction_ranges)
+ 1731 
+ 1732         combine_fn = get_reduction_combine_fn(reduction_type, src_dtype)
+ 1733 
+ 1734         def fn(index: Sequence[_IntLike]) -> Any:
+ 1735             return functools.reduce(
+ 1736                 combine_fn,
+ 1737                 (
+ 1738                     value_fn(index, rindex)
+ 1739                     for rindex in itertools.product(
+ 1740                         *[range(x) for x in reduction_ranges]
+ 1741                     )
+ 1742                 ),
+ 1743             )
+ 1934         if (
+ 1935             isinstance(reduction_numel, Integer)
+ 1936             and int(reduction_numel) < config.unroll_reductions_threshold
+ 1937             and (sympy_product(ranges) != 1 or is_gpu(device.type))
+ 1938             and reduction_type != "dot"
+ 1939             and not strict_reduction
+ 1940         ):
+ 1941             # When native matmul, don't unroll the dot reduction.
+ 1942 
+ 1943             # NB: This works around https://github.com/pytorch/pytorch/issues/140457
+ 1944             # since turning reductions into pointwise ops can exacerbate this problem
+ 1945             return Pointwise.create(
+ 1946                 device=device,
+ 1947                 dtype=dst_dtype,
+ 1948                 inner_fn=cls._unroll_reduction_fn(
+ 1949                     inner_fn, reduction_ranges, reduction_type, src_dtype
+ 1950                 ),
+ 1951                 ranges=ranges,
+ 1952             )

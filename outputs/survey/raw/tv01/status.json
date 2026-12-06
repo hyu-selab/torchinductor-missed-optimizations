@@ -1,0 +1,72 @@
+{
+ "id": "tv01",
+ "lib": "tv",
+ "name": "resnet18",
+ "kind": "CNN",
+ "freeze": false,
+ "start": 1796279982.7465749,
+ "device": "3",
+ "state": "complete",
+ "elapsed": 6.878786325454712,
+ "load_info": {},
+ "params": 11689512,
+ "input": [
+  1,
+  3,
+  224,
+  224
+ ],
+ "source": "/workspace/work/vision-follow/deps/torchvision/models/resnet.py",
+ "model_class": "ResNet",
+ "sites": {
+  "P": [],
+  "Q": [],
+  "other": []
+ },
+ "first_s": 4.876645973883569,
+ "graphs": 1,
+ "kernels": 35,
+ "executed": true,
+ "baseline": [
+  {
+   "shape": [
+    1,
+    1000
+   ],
+   "dtype": "torch.float32",
+   "max_abs": 1.8596649169921875e-05,
+   "outside": 0,
+   "nonfinite": 0,
+   "bits": 984,
+   "n": 1000
+  }
+ ],
+ "scan": {
+  "counts": {
+   "Q": 0,
+   "P": 0,
+   "V": 0
+  },
+  "hits": [],
+  "op_counts": {
+   "convolution.default": 20,
+   "unsqueeze.default": 160,
+   "sub.Tensor": 20,
+   "add.Tensor": 48,
+   "rsqrt.default": 20,
+   "mul.Tensor": 40,
+   "relu.default": 17,
+   "torch.ops.prims._low_memory_max_pool_with_offsets.default": 1,
+   "mean.dim": 1,
+   "reshape.default": 1,
+   "permute.default": 1,
+   "addmm.default": 1
+  }
+ },
+ "graph_file": "torchinductor/model__0_inference_0.0/fx_graph_transformed.py",
+ "counts": {
+  "Q": 0,
+  "P": 0,
+  "V": 0
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "id": "hf12",
+ "lib": "hf",
+ "name": "google/bert_uncased_L-4_H-256_A-4",
+ "kind": "encoder",
+ "freeze": true,
+ "start": 1796280210.0871952,
+ "device": "3",
+ "state": "complete",
+ "elapsed": 5.333637237548828,
+ "load_info": {
+  "missing_keys": "set()",
+  "unexpected_keys": "{'cls.predictions.transform.LayerNorm.weight', 'cls.seq_relationship.bias', 'cls.seq_relationship.weight', 'cls.predictions.decoder.weight', 'cls.predictions.transform.dense.weight', 'cls.predictions.transform.LayerNorm.bias', 'cls.predictions.decoder.bias', 'cls.predictions.bias', 'cls.predictions.transform.dense.bias'}",
+  "mismatched_keys": "set()",
+  "error_msgs": []
+ },
+ "params": 11170560,
+ "input": [
+  2,
+  32
+ ],
+ "source": "/workspace/work/model/deps/transformers/models/bert/modeling_bert.py",
+ "model_class": "BertModel",
+ "sites": {
+  "P": [],
+  "Q": [],
+  "other": []
+ },
+ "first_s": 3.7346195029094815,
+ "graphs": 1,
+ "kernels": 17,
+ "executed": true,
+ "baseline": [
+  {
+   "shape": [
+    2,
+    32,
+    256
+   ],
+   "dtype": "torch.float32",
+   "max_abs": 2.86102294921875e-06,
+   "outside": 0,
+   "nonfinite": 0,
+   "bits": 15388,
+   "n": 16384
+  }
+ ],
+ "scan": {
+  "counts": {
+   "Q": 0,
+   "P": 0,
+   "V": 0
+  },
+  "hits": [],
+  "op_counts": {
+   "embedding.default": 1,
+   "add.Tensor": 44,
+   "var_mean.correction": 9,
+   "sub.Tensor": 9,
+   "rsqrt.default": 9,
+   "mul.Tensor": 30,
+   "reshape.default": 56,
+   "addmm.default": 4,
+   "split_with_sizes.default": 4,
+   "permute.default": 16,
+   "full.default": 4,
+   "torch.ops.prims.iota.default": 2,
+   "unsqueeze.default": 7,
+   "ge.Scalar": 1,
+   "bitwise_and.Tensor": 2,
+   "index.Tensor": 1,
+   "expand.default": 2,
+   "where.self": 1,
+   "_scaled_dot_product_efficient_attention.default": 4,
+   "mm.default": 12,
+   "erf.default": 4
+  }
+ },
+ "graph_file": "torchinductor/model__0_inference_0.0/fx_graph_transformed.py",
+ "counts": {
+  "Q": 0,
+  "P": 0,
+  "V": 0
+ }
+}

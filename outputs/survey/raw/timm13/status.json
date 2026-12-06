@@ -1,0 +1,84 @@
+{
+ "id": "timm13",
+ "lib": "timm",
+ "name": "pvt_v2_b0.in1k",
+ "kind": "ViT/hybrid",
+ "freeze": false,
+ "start": 1796280219.359354,
+ "device": "3",
+ "state": "complete",
+ "elapsed": 11.63540267944336,
+ "load_info": {},
+ "params": 3666760,
+ "input": [
+  1,
+  3,
+  224,
+  224
+ ],
+ "source": "/workspace/work/survey/deps/timm/models/pvt_v2.py",
+ "model_class": "PyramidVisionTransformerV2",
+ "sites": {
+  "P": [],
+  "Q": [
+   [
+    "net.stages.3.blocks.0.attn.q",
+    "net.stages.3.blocks.0.attn.kv"
+   ],
+   [
+    "net.stages.3.blocks.1.attn.q",
+    "net.stages.3.blocks.1.attn.kv"
+   ]
+  ],
+  "other": []
+ },
+ "first_s": 10.172738836146891,
+ "graphs": 1,
+ "kernels": 46,
+ "executed": true,
+ "baseline": [
+  {
+   "shape": [
+    1,
+    1000
+   ],
+   "dtype": "torch.float32",
+   "max_abs": 3.814697265625e-06,
+   "outside": 0,
+   "nonfinite": 0,
+   "bits": 961,
+   "n": 1000
+  }
+ ],
+ "scan": {
+  "counts": {
+   "Q": 0,
+   "P": 0,
+   "V": 0
+  },
+  "hits": [],
+  "op_counts": {
+   "convolution.default": 18,
+   "permute.default": 101,
+   "clone.default": 8,
+   "var_mean.correction": 30,
+   "sub.Tensor": 30,
+   "add.Tensor": 100,
+   "rsqrt.default": 30,
+   "mul.Tensor": 84,
+   "reshape.default": 140,
+   "addmm.default": 25,
+   "unbind.int": 8,
+   "_scaled_dot_product_efficient_attention.default": 8,
+   "mm.default": 16,
+   "erf.default": 8,
+   "mean.dim": 1
+  }
+ },
+ "graph_file": "torchinductor/model__0_inference_0.0/fx_graph_transformed.py",
+ "counts": {
+  "Q": 0,
+  "P": 0,
+  "V": 0
+ }
+}

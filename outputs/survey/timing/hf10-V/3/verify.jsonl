@@ -1,0 +1,6 @@
+{"label": "B", "kind": "eagerA", "values": [{"shape": [2, 32, 49152], "dtype": "torch.float32", "max_abs": 0.00010919570922851562, "outside": 0, "nonfinite": 0, "bits": 2841183, "n": 3145728}]}
+{"label": "B", "kind": "replay", "values": [{"shape": [2, 32, 49152], "dtype": "torch.float32", "max_abs": 0.0, "outside": 0, "nonfinite": 0, "bits": 0, "n": 3145728}]}
+{"label": "A", "kind": "eagerA", "values": [{"shape": [2, 32, 49152], "dtype": "torch.float32", "max_abs": 0.00010919570922851562, "outside": 0, "nonfinite": 0, "bits": 2841183, "n": 3145728}]}
+{"label": "A", "kind": "replay", "values": [{"shape": [2, 32, 49152], "dtype": "torch.float32", "max_abs": 0.0, "outside": 0, "nonfinite": 0, "bits": 0, "n": 3145728}]}
+{"label": "P", "kind": "eagerA", "values": [{"shape": [2, 32, 49152], "dtype": "torch.float32", "max_abs": 0.00010919570922851562, "outside": 0, "nonfinite": 0, "bits": 2841183, "n": 3145728}]}
+{"label": "P", "kind": "replay", "values": [{"shape": [2, 32, 49152], "dtype": "torch.float32", "max_abs": 0.0, "outside": 0, "nonfinite": 0, "bits": 0, "n": 3145728}]}

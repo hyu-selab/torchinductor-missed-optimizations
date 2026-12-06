@@ -1,0 +1,27 @@
+--- transformers/models/t5/modeling_t5.py#T5LayerSelfAttention.forward:386
++++ hf02-V/T5LayerSelfAttention.py
+@@ -15,5 +15,5 @@
+         cache=cache,
+         **kwargs,
+     )
+-    attention_output = hidden_states + self.dropout(attention_output)
++    attention_output = (hidden_states.flatten(0,1) + self.dropout(attention_output).flatten(0,1)).reshape_as(hidden_states)
+     return attention_output, position_bias, attn_weights
+--- transformers/models/t5/modeling_t5.py#T5LayerFF.forward:138
++++ hf02-V/T5LayerFF.py
+@@ -1,5 +1,5 @@
+ def forward(self, hidden_states):
+     forwarded_states = self.layer_norm(hidden_states)
+     forwarded_states = self.DenseReluDense(forwarded_states)
+-    hidden_states = hidden_states + self.dropout(forwarded_states)
++    hidden_states = (hidden_states.flatten(0,1) + self.dropout(forwarded_states).flatten(0,1)).reshape_as(hidden_states)
+     return hidden_states
+--- transformers/models/t5/modeling_t5.py#T5LayerCrossAttention.forward:416
++++ hf02-V/T5LayerCrossAttention.py
+@@ -17,5 +17,5 @@
+         cache=cache,
+         **kwargs,
+     )
+-    layer_output = hidden_states + self.dropout(attention_output)
++    layer_output = (hidden_states.flatten(0,1) + self.dropout(attention_output).flatten(0,1)).reshape_as(hidden_states)
+     return layer_output, position_bias, attn_weights

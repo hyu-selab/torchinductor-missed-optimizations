@@ -1,0 +1,2 @@
+W1203 06:43:55.644000 4156018 torch/_inductor/debug.py:587] [0/0] model__0_forward_1 debug trace: /workspace/outputs/survey/train/tv01/Ac/torchinductor/model__0_forward_1.0
+W1203 06:44:00.992000 4156018 torch/_inductor/debug.py:587] [0/0] model__0_backward_3 debug trace: /workspace/outputs/survey/train/tv01/Ac/torchinductor/model__0_backward_3.1

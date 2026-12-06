@@ -1,0 +1,69 @@
+{
+ "id": "tv07",
+ "lib": "tv",
+ "name": "alexnet",
+ "kind": "CNN",
+ "freeze": false,
+ "start": 1796280138.253799,
+ "device": "1",
+ "state": "complete",
+ "elapsed": 4.760065317153931,
+ "load_info": {},
+ "params": 61100840,
+ "input": [
+  1,
+  3,
+  224,
+  224
+ ],
+ "source": "/workspace/work/vision-follow/deps/torchvision/models/alexnet.py",
+ "model_class": "AlexNet",
+ "sites": {
+  "P": [],
+  "Q": [],
+  "other": []
+ },
+ "first_s": 3.4505996841471642,
+ "graphs": 1,
+ "kernels": 15,
+ "executed": true,
+ "baseline": [
+  {
+   "shape": [
+    1,
+    1000
+   ],
+   "dtype": "torch.float32",
+   "max_abs": 0.00168609619140625,
+   "outside": 83,
+   "nonfinite": 0,
+   "bits": 998,
+   "n": 1000
+  }
+ ],
+ "scan": {
+  "counts": {
+   "Q": 0,
+   "P": 0,
+   "V": 0
+  },
+  "hits": [],
+  "op_counts": {
+   "convolution.default": 5,
+   "relu.default": 7,
+   "torch.ops.prims._low_memory_max_pool_with_offsets.default": 3,
+   "_adaptive_avg_pool2d.default": 1,
+   "reshape.default": 1,
+   "permute.default": 3,
+   "mm.default": 2,
+   "add.Tensor": 2,
+   "addmm.default": 1
+  }
+ },
+ "graph_file": "torchinductor/model__0_inference_0.0/fx_graph_transformed.py",
+ "counts": {
+  "Q": 0,
+  "P": 0,
+  "V": 0
+ }
+}

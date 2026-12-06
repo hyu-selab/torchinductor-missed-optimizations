@@ -1,0 +1,2491 @@
+{
+ "id": "timm11",
+ "lib": "timm",
+ "name": "cait_xxs24_224.fb_dist_in1k",
+ "kind": "ViT/hybrid",
+ "freeze": false,
+ "start": 1796280188.5056493,
+ "device": "3",
+ "state": "complete",
+ "elapsed": 16.879085063934326,
+ "load_info": {},
+ "params": 11956264,
+ "input": [
+  1,
+  3,
+  224,
+  224
+ ],
+ "source": "/workspace/work/survey/deps/timm/models/cait.py",
+ "model_class": "Cait",
+ "sites": {
+  "P": [],
+  "Q": [
+   [
+    "net.blocks_token_only.0.attn.k",
+    "net.blocks_token_only.0.attn.v"
+   ],
+   [
+    "net.blocks_token_only.1.attn.k",
+    "net.blocks_token_only.1.attn.v"
+   ]
+  ],
+  "other": []
+ },
+ "first_s": 15.507372822845355,
+ "graphs": 1,
+ "kernels": 252,
+ "executed": true,
+ "baseline": [
+  {
+   "shape": [
+    1,
+    1000
+   ],
+   "dtype": "torch.float32",
+   "max_abs": 3.4570693969726562e-06,
+   "outside": 0,
+   "nonfinite": 0,
+   "bits": 959,
+   "n": 1000
+  }
+ ],
+ "scan": {
+  "counts": {
+   "Q": 0,
+   "P": 0,
+   "V": 48
+  },
+  "hits": [
+   {
+    "kind": "V",
+    "nodes": [
+     "mm",
+     "view_8",
+     "add_3"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_7",
+       "permute_5"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_8",
+       "arg10_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_1",
+     "view_10",
+     "add_4"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_9",
+       "permute_8"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_1",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_10",
+       "arg12_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_2",
+     "view_28",
+     "add_12"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_27",
+       "permute_18"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_2",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_28",
+       "arg28_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_3",
+     "view_30",
+     "add_13"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_29",
+       "permute_21"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_3",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_30",
+       "arg30_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_4",
+     "view_48",
+     "add_21"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_47",
+       "permute_31"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_4",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_48",
+       "arg46_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_5",
+     "view_50",
+     "add_22"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_49",
+       "permute_34"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_5",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_50",
+       "arg48_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_6",
+     "view_68",
+     "add_30"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_67",
+       "permute_44"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_6",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_68",
+       "arg64_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_7",
+     "view_70",
+     "add_31"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_69",
+       "permute_47"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_7",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_70",
+       "arg66_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_8",
+     "view_88",
+     "add_39"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_87",
+       "permute_57"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_8",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_88",
+       "arg82_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_9",
+     "view_90",
+     "add_40"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_89",
+       "permute_60"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_9",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_90",
+       "arg84_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_10",
+     "view_108",
+     "add_48"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_107",
+       "permute_70"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_10",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_108",
+       "arg100_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_11",
+     "view_110",
+     "add_49"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_109",
+       "permute_73"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_11",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_110",
+       "arg102_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_12",
+     "view_128",
+     "add_57"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_127",
+       "permute_83"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_12",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_128",
+       "arg118_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_13",
+     "view_130",
+     "add_58"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_129",
+       "permute_86"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_13",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_130",
+       "arg120_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_14",
+     "view_148",
+     "add_66"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_147",
+       "permute_96"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_14",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_148",
+       "arg136_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_15",
+     "view_150",
+     "add_67"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_149",
+       "permute_99"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_15",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_150",
+       "arg138_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_16",
+     "view_168",
+     "add_75"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_167",
+       "permute_109"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_16",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_168",
+       "arg154_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_17",
+     "view_170",
+     "add_76"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_169",
+       "permute_112"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_17",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_170",
+       "arg156_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_18",
+     "view_188",
+     "add_84"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_187",
+       "permute_122"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_18",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_188",
+       "arg172_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_19",
+     "view_190",
+     "add_85"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_189",
+       "permute_125"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_19",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_190",
+       "arg174_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_20",
+     "view_208",
+     "add_93"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_207",
+       "permute_135"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_20",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_208",
+       "arg190_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_21",
+     "view_210",
+     "add_94"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_209",
+       "permute_138"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_21",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_210",
+       "arg192_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_22",
+     "view_228",
+     "add_102"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_227",
+       "permute_148"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_22",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_228",
+       "arg208_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_23",
+     "view_230",
+     "add_103"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_229",
+       "permute_151"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_23",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_230",
+       "arg210_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_24",
+     "view_248",
+     "add_111"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_247",
+       "permute_161"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_24",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_248",
+       "arg226_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_25",
+     "view_250",
+     "add_112"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_249",
+       "permute_164"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_25",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_250",
+       "arg228_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_26",
+     "view_268",
+     "add_120"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_267",
+       "permute_174"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_26",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_268",
+       "arg244_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_27",
+     "view_270",
+     "add_121"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_269",
+       "permute_177"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_27",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_270",
+       "arg246_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_28",
+     "view_288",
+     "add_129"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_287",
+       "permute_187"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_28",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_288",
+       "arg262_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_29",
+     "view_290",
+     "add_130"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_289",
+       "permute_190"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_29",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_290",
+       "arg264_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_30",
+     "view_308",
+     "add_138"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_307",
+       "permute_200"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_30",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_308",
+       "arg280_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_31",
+     "view_310",
+     "add_139"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_309",
+       "permute_203"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_31",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_310",
+       "arg282_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_32",
+     "view_328",
+     "add_147"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_327",
+       "permute_213"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_32",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_328",
+       "arg298_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_33",
+     "view_330",
+     "add_148"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_329",
+       "permute_216"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_33",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_330",
+       "arg300_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_34",
+     "view_348",
+     "add_156"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_347",
+       "permute_226"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_34",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_348",
+       "arg316_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_35",
+     "view_350",
+     "add_157"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_349",
+       "permute_229"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_35",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_350",
+       "arg318_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_36",
+     "view_368",
+     "add_165"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_367",
+       "permute_239"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_36",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_368",
+       "arg334_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_37",
+     "view_370",
+     "add_166"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_369",
+       "permute_242"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_37",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_370",
+       "arg336_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_38",
+     "view_388",
+     "add_174"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_387",
+       "permute_252"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_38",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_388",
+       "arg352_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_39",
+     "view_390",
+     "add_175"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_389",
+       "permute_255"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_39",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_390",
+       "arg354_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_40",
+     "view_408",
+     "add_183"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_407",
+       "permute_265"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_40",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_408",
+       "arg370_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_41",
+     "view_410",
+     "add_184"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_409",
+       "permute_268"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_41",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_410",
+       "arg372_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_42",
+     "view_428",
+     "add_192"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_427",
+       "permute_278"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_42",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_428",
+       "arg388_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_43",
+     "view_430",
+     "add_193"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_429",
+       "permute_281"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_43",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_430",
+       "arg390_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_44",
+     "view_448",
+     "add_201"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_447",
+       "permute_291"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_44",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_448",
+       "arg406_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_45",
+     "view_450",
+     "add_202"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_449",
+       "permute_294"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_45",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_450",
+       "arg408_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_46",
+     "view_468",
+     "add_210"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_467",
+       "permute_304"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_46",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_468",
+       "arg424_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:172 in forward, code: attn = self.proj_l(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_47",
+     "view_470",
+     "add_211"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_469",
+       "permute_307"
+      ],
+      "shape": [
+       38416,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_47",
+       "[1, 196, 196, 4]"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_470",
+       "arg426_1"
+      ],
+      "shape": [
+       1,
+       196,
+       196,
+       4
+      ],
+      "source": "timm/models/cait.py:176 in forward, code: attn = self.proj_w(attn.permute(0, 2, 3, 1)).permute(0, 3, 1, 2)"
+     }
+    ]
+   }
+  ],
+  "op_counts": {
+   "convolution.default": 1,
+   "reshape.default": 509,
+   "permute.default": 334,
+   "add.Tensor": 311,
+   "clone.default": 96,
+   "var_mean.correction": 53,
+   "sub.Tensor": 77,
+   "rsqrt.default": 53,
+   "mul.Tensor": 260,
+   "addmm.default": 31,
+   "select.int": 75,
+   "expand.default": 97,
+   "bmm.default": 48,
+   "mm.default": 126,
+   "torch.ops.prims.prepare_softmax_online.default": 24,
+   "exp.default": 24,
+   "div.Tensor": 24,
+   "erf.default": 26,
+   "cat.default": 3,
+   "unsqueeze.default": 2,
+   "_scaled_dot_product_efficient_attention.default": 2
+  }
+ },
+ "graph_file": "torchinductor/model__0_inference_0.0/fx_graph_transformed.py",
+ "counts": {
+  "Q": 0,
+  "P": 0,
+  "V": 48
+ }
+}

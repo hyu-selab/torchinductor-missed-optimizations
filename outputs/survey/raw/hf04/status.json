@@ -1,0 +1,13 @@
+{
+ "id": "hf04",
+ "lib": "hf",
+ "name": "prajjwal1/bert-tiny",
+ "kind": "encoder",
+ "freeze": true,
+ "start": 1796280102.3048396,
+ "device": "3",
+ "state": "failed",
+ "elapsed": 0.7719953060150146,
+ "error": "ValueError('Unrecognized model in work/survey/weights/hf04. Should have a `model_type` key in its config.json.')",
+ "failed_stage": "load"
+}

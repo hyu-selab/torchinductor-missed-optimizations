@@ -1,0 +1,85 @@
+{
+ "id": "hf13",
+ "lib": "hf",
+ "name": "microsoft/Multilingual-MiniLM-L12-H384",
+ "kind": "encoder",
+ "freeze": true,
+ "start": 1796280301.266727,
+ "device": "0",
+ "state": "complete",
+ "elapsed": 8.804457664489746,
+ "load_info": {
+  "missing_keys": "set()",
+  "unexpected_keys": "set()",
+  "mismatched_keys": "set()",
+  "error_msgs": []
+ },
+ "params": 117653760,
+ "input": [
+  2,
+  32
+ ],
+ "source": "/workspace/work/model/deps/transformers/models/bert/modeling_bert.py",
+ "model_class": "BertModel",
+ "sites": {
+  "P": [],
+  "Q": [],
+  "other": []
+ },
+ "first_s": 6.889848308870569,
+ "graphs": 1,
+ "kernels": 49,
+ "executed": true,
+ "baseline": [
+  {
+   "shape": [
+    2,
+    32,
+    384
+   ],
+   "dtype": "torch.float32",
+   "max_abs": 9.5367431640625e-07,
+   "outside": 0,
+   "nonfinite": 0,
+   "bits": 23528,
+   "n": 24576
+  }
+ ],
+ "scan": {
+  "counts": {
+   "Q": 0,
+   "P": 0,
+   "V": 0
+  },
+  "hits": [],
+  "op_counts": {
+   "embedding.default": 1,
+   "add.Tensor": 124,
+   "var_mean.correction": 25,
+   "sub.Tensor": 25,
+   "rsqrt.default": 25,
+   "mul.Tensor": 86,
+   "reshape.default": 168,
+   "addmm.default": 12,
+   "split_with_sizes.default": 12,
+   "permute.default": 48,
+   "full.default": 4,
+   "torch.ops.prims.iota.default": 2,
+   "unsqueeze.default": 7,
+   "ge.Scalar": 1,
+   "bitwise_and.Tensor": 2,
+   "index.Tensor": 1,
+   "expand.default": 2,
+   "where.self": 1,
+   "_scaled_dot_product_efficient_attention.default": 12,
+   "mm.default": 36,
+   "erf.default": 12
+  }
+ },
+ "graph_file": "torchinductor/model__0_inference_0.0/fx_graph_transformed.py",
+ "counts": {
+  "Q": 0,
+  "P": 0,
+  "V": 0
+ }
+}

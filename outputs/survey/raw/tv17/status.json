@@ -1,0 +1,242 @@
+{
+ "id": "tv17",
+ "lib": "tv",
+ "name": "swin_t",
+ "kind": "ViT/hybrid",
+ "freeze": false,
+ "start": 1796280253.7537444,
+ "device": "1",
+ "state": "complete",
+ "elapsed": 21.874863386154175,
+ "load_info": {},
+ "params": 28288354,
+ "input": [
+  1,
+  3,
+  224,
+  224
+ ],
+ "source": "/workspace/work/vision-follow/deps/torchvision/models/swin_transformer.py",
+ "model_class": "SwinTransformer",
+ "sites": {
+  "P": [],
+  "Q": [],
+  "other": []
+ },
+ "first_s": 20.472580834990367,
+ "graphs": 1,
+ "kernels": 111,
+ "executed": true,
+ "baseline": [
+  {
+   "shape": [
+    1,
+    1000
+   ],
+   "dtype": "torch.float32",
+   "max_abs": 2.2798776626586914e-06,
+   "outside": 0,
+   "nonfinite": 0,
+   "bits": 966,
+   "n": 1000
+  }
+ ],
+ "scan": {
+  "counts": {
+   "Q": 0,
+   "P": 0,
+   "V": 3
+  },
+  "hits": [
+   {
+    "kind": "V",
+    "nodes": [
+     "mm",
+     "view_49",
+     "add_28"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_48",
+       "permute_23"
+      ],
+      "shape": [
+       784,
+       192
+      ],
+      "source": "torchvision/models/swin_transformer.py:85 in forward, code: x = self.reduction(x)  # ... H/2 W/2 2*C"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm",
+       "[1, 28, 28, 192]"
+      ],
+      "shape": [
+       1,
+       28,
+       28,
+       192
+      ],
+      "source": "torchvision/models/swin_transformer.py:85 in forward, code: x = self.reduction(x)  # ... H/2 W/2 2*C"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_49",
+       "view_66"
+      ],
+      "shape": [
+       1,
+       28,
+       28,
+       192
+      ],
+      "source": "torchvision/models/swin_transformer.py:453 in forward, code: x = x + self.stochastic_depth(self.attn(self.norm1(x)))"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_1",
+     "view_99",
+     "add_51"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_98",
+       "permute_46"
+      ],
+      "shape": [
+       196,
+       384
+      ],
+      "source": "torchvision/models/swin_transformer.py:85 in forward, code: x = self.reduction(x)  # ... H/2 W/2 2*C"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_1",
+       "[1, 14, 14, 384]"
+      ],
+      "shape": [
+       1,
+       14,
+       14,
+       384
+      ],
+      "source": "torchvision/models/swin_transformer.py:85 in forward, code: x = self.reduction(x)  # ... H/2 W/2 2*C"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_99",
+       "view_116"
+      ],
+      "shape": [
+       1,
+       14,
+       14,
+       384
+      ],
+      "source": "torchvision/models/swin_transformer.py:453 in forward, code: x = x + self.stochastic_depth(self.attn(self.norm1(x)))"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_2",
+     "view_245",
+     "add_116"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_244",
+       "permute_113"
+      ],
+      "shape": [
+       49,
+       768
+      ],
+      "source": "torchvision/models/swin_transformer.py:85 in forward, code: x = self.reduction(x)  # ... H/2 W/2 2*C"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_2",
+       "[1, 7, 7, 768]"
+      ],
+      "shape": [
+       1,
+       7,
+       7,
+       768
+      ],
+      "source": "torchvision/models/swin_transformer.py:85 in forward, code: x = self.reduction(x)  # ... H/2 W/2 2*C"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_245",
+       "view_262"
+      ],
+      "shape": [
+       1,
+       7,
+       7,
+       768
+      ],
+      "source": "torchvision/models/swin_transformer.py:453 in forward, code: x = x + self.stochastic_depth(self.attn(self.norm1(x)))"
+     }
+    ]
+   }
+  ],
+  "op_counts": {
+   "convolution.default": 1,
+   "permute.default": 131,
+   "clone.default": 80,
+   "var_mean.correction": 29,
+   "sub.Tensor": 46,
+   "add.Tensor": 177,
+   "rsqrt.default": 29,
+   "mul.Tensor": 106,
+   "reshape.default": 279,
+   "mm.default": 49,
+   "select.int": 36,
+   "expand.default": 48,
+   "bmm.default": 24,
+   "index.Tensor": 32,
+   "unsqueeze.default": 32,
+   "torch.ops.prims.prepare_softmax_online.default": 12,
+   "exp.default": 12,
+   "div.Tensor": 12,
+   "erf.default": 12,
+   "torch.ops.prims.iota.default": 20,
+   "fmod.Scalar": 20,
+   "full.default": 60,
+   "slice.Tensor": 114,
+   "slice_scatter.default": 90,
+   "eq.Scalar": 5,
+   "ne.Scalar": 5,
+   "where.self": 10,
+   "cat.default": 3,
+   "addmm.default": 3,
+   "mean.dim": 1,
+   "as_strided.default": 1
+  }
+ },
+ "graph_file": "torchinductor/model__0_inference_0.0/fx_graph_transformed.py",
+ "counts": {
+  "Q": 0,
+  "P": 0,
+  "V": 3
+ }
+}

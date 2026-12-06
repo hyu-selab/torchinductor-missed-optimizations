@@ -1,0 +1,250 @@
+{
+ "id": "timm07",
+ "lib": "timm",
+ "name": "edgenext_xx_small.in1k",
+ "kind": "CNN",
+ "freeze": false,
+ "start": 1796280142.7194405,
+ "device": "0",
+ "state": "complete",
+ "elapsed": 15.394395112991333,
+ "load_info": {},
+ "params": 1327216,
+ "input": [
+  1,
+  3,
+  256,
+  256
+ ],
+ "source": "/workspace/work/survey/deps/timm/models/edgenext.py",
+ "model_class": "EdgeNeXt",
+ "sites": {
+  "P": [],
+  "Q": [],
+  "other": []
+ },
+ "first_s": 13.656674531986937,
+ "graphs": 1,
+ "kernels": 77,
+ "executed": true,
+ "baseline": [
+  {
+   "shape": [
+    1,
+    1000
+   ],
+   "dtype": "torch.float32",
+   "max_abs": 4.231929779052734e-06,
+   "outside": 0,
+   "nonfinite": 0,
+   "bits": 957,
+   "n": 1000
+  }
+ ],
+ "scan": {
+  "counts": {
+   "Q": 0,
+   "P": 0,
+   "V": 3
+  },
+  "hits": [
+   {
+    "kind": "V",
+    "nodes": [
+     "mm",
+     "view_27",
+     "add_21"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_26",
+       "permute_23"
+      ],
+      "shape": [
+       1024,
+       48
+      ],
+      "source": "timm/models/edgenext.py:176 in forward, code: x = self.proj(x)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm",
+       "[1, 1024, 48]"
+      ],
+      "shape": [
+       1,
+       1024,
+       48
+      ],
+      "source": "timm/models/edgenext.py:176 in forward, code: x = self.proj(x)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_27",
+       "arg47_1"
+      ],
+      "shape": [
+       1,
+       1024,
+       48
+      ],
+      "source": "timm/models/edgenext.py:176 in forward, code: x = self.proj(x)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_1",
+     "view_65",
+     "add_52"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_64",
+       "permute_54"
+      ],
+      "shape": [
+       256,
+       88
+      ],
+      "source": "timm/models/edgenext.py:176 in forward, code: x = self.proj(x)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_1",
+       "[1, 256, 88]"
+      ],
+      "shape": [
+       1,
+       256,
+       88
+      ],
+      "source": "timm/models/edgenext.py:176 in forward, code: x = self.proj(x)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_65",
+       "arg115_1"
+      ],
+      "shape": [
+       1,
+       256,
+       88
+      ],
+      "source": "timm/models/edgenext.py:176 in forward, code: x = self.proj(x)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_2",
+     "view_87",
+     "add_68"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_86",
+       "permute_69"
+      ],
+      "shape": [
+       64,
+       168
+      ],
+      "source": "timm/models/edgenext.py:176 in forward, code: x = self.proj(x)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_2",
+       "[1, 64, 168]"
+      ],
+      "shape": [
+       1,
+       64,
+       168
+      ],
+      "source": "timm/models/edgenext.py:176 in forward, code: x = self.proj(x)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_87",
+       "arg149_1"
+      ],
+      "shape": [
+       1,
+       64,
+       168
+      ],
+      "source": "timm/models/edgenext.py:176 in forward, code: x = self.proj(x)"
+     }
+    ]
+   }
+  ],
+  "op_counts": {
+   "convolution.default": 20,
+   "permute.default": 76,
+   "clone.default": 1,
+   "var_mean.correction": 20,
+   "sub.Tensor": 26,
+   "add.Tensor": 102,
+   "rsqrt.default": 20,
+   "mul.Tensor": 113,
+   "reshape.default": 94,
+   "mm.default": 27,
+   "erf.default": 12,
+   "split.Tensor": 3,
+   "full.default": 2,
+   "torch.ops.prims.device_put.default": 1,
+   "torch.ops.prims.convert_element_type.default": 6,
+   "cat.default": 6,
+   "torch.ops.prims.iota.default": 3,
+   "view.default": 2,
+   "expand.default": 20,
+   "slice.Tensor": 6,
+   "div.Tensor": 14,
+   "unsqueeze.default": 6,
+   "div.Tensor_mode": 1,
+   "pow.Scalar": 1,
+   "sin.default": 2,
+   "cos.default": 2,
+   "addmm.default": 4,
+   "unbind.int": 3,
+   "pow.Tensor_Scalar": 12,
+   "sum.dim_IntList": 9,
+   "clamp_min.default": 6,
+   "bmm.default": 6,
+   "eq.Tensor": 3,
+   "abs.default": 3,
+   "ne.Scalar": 3,
+   "logical_not.default": 6,
+   "any.dims": 3,
+   "ge.Scalar": 3,
+   "scalar_tensor.default": 3,
+   "neg.default": 3,
+   "where.self": 6,
+   "amax.default": 6,
+   "exp.default": 3,
+   "mean.dim": 1,
+   "as_strided.default": 1
+  }
+ },
+ "graph_file": "torchinductor/model__0_inference_0.0/fx_graph_transformed.py",
+ "counts": {
+  "Q": 0,
+  "P": 0,
+  "V": 3
+ }
+}

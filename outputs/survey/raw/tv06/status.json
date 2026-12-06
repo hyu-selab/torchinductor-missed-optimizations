@@ -1,0 +1,617 @@
+{
+ "id": "tv06",
+ "lib": "tv",
+ "name": "mobilenet_v3_small",
+ "kind": "CNN",
+ "freeze": false,
+ "start": 1796280124.9104786,
+ "device": "1",
+ "state": "complete",
+ "elapsed": 9.335830926895142,
+ "load_info": {},
+ "params": 2542856,
+ "input": [
+  1,
+  3,
+  224,
+  224
+ ],
+ "source": "/workspace/work/vision-follow/deps/torchvision/models/mobilenetv3.py",
+ "model_class": "MobileNetV3",
+ "sites": {
+  "P": [
+   "net.features.1.block.1.fc1",
+   "net.features.1.block.1.fc2",
+   "net.features.4.block.2.fc1",
+   "net.features.4.block.2.fc2",
+   "net.features.5.block.2.fc1",
+   "net.features.5.block.2.fc2",
+   "net.features.6.block.2.fc1",
+   "net.features.6.block.2.fc2",
+   "net.features.7.block.2.fc1",
+   "net.features.7.block.2.fc2",
+   "net.features.8.block.2.fc1",
+   "net.features.8.block.2.fc2",
+   "net.features.9.block.2.fc1",
+   "net.features.9.block.2.fc2",
+   "net.features.10.block.2.fc1",
+   "net.features.10.block.2.fc2",
+   "net.features.11.block.2.fc1",
+   "net.features.11.block.2.fc2"
+  ],
+  "Q": [],
+  "other": []
+ },
+ "first_s": 8.295067485887557,
+ "graphs": 1,
+ "kernels": 66,
+ "executed": true,
+ "baseline": [
+  {
+   "shape": [
+    1,
+    1000
+   ],
+   "dtype": "torch.float32",
+   "max_abs": 1.430511474609375e-05,
+   "outside": 0,
+   "nonfinite": 0,
+   "bits": 971,
+   "n": 1000
+  }
+ ],
+ "scan": {
+  "counts": {
+   "Q": 0,
+   "P": 18,
+   "V": 0
+  },
+  "hits": [
+   {
+    "kind": "P",
+    "nodes": [
+     "convolution_2"
+    ],
+    "detail": [
+     {
+      "op": "convolution.default",
+      "args": [
+       "mean",
+       "arg11_1",
+       "arg12_1",
+       "[1, 1]",
+       "[0, 0]",
+       "[1, 1]",
+       "False",
+       "[0, 0]",
+       "1"
+      ],
+      "shape": [
+       1,
+       8,
+       1,
+       1
+      ],
+      "source": "torchvision/ops/misc.py:254 in _scale, code: scale = self.fc1(scale)"
+     }
+    ]
+   },
+   {
+    "kind": "P",
+    "nodes": [
+     "convolution_3"
+    ],
+    "detail": [
+     {
+      "op": "convolution.default",
+      "args": [
+       "relu_1",
+       "arg13_1",
+       "arg14_1",
+       "[1, 1]",
+       "[0, 0]",
+       "[1, 1]",
+       "False",
+       "[0, 0]",
+       "1"
+      ],
+      "shape": [
+       1,
+       16,
+       1,
+       1
+      ],
+      "source": "torchvision/ops/misc.py:256 in _scale, code: scale = self.fc2(scale)"
+     }
+    ]
+   },
+   {
+    "kind": "P",
+    "nodes": [
+     "convolution_13"
+    ],
+    "detail": [
+     {
+      "op": "convolution.default",
+      "args": [
+       "mean_1",
+       "arg60_1",
+       "arg61_1",
+       "[1, 1]",
+       "[0, 0]",
+       "[1, 1]",
+       "False",
+       "[0, 0]",
+       "1"
+      ],
+      "shape": [
+       1,
+       24,
+       1,
+       1
+      ],
+      "source": "torchvision/ops/misc.py:254 in _scale, code: scale = self.fc1(scale)"
+     }
+    ]
+   },
+   {
+    "kind": "P",
+    "nodes": [
+     "convolution_14"
+    ],
+    "detail": [
+     {
+      "op": "convolution.default",
+      "args": [
+       "relu_6",
+       "arg62_1",
+       "arg63_1",
+       "[1, 1]",
+       "[0, 0]",
+       "[1, 1]",
+       "False",
+       "[0, 0]",
+       "1"
+      ],
+      "shape": [
+       1,
+       96,
+       1,
+       1
+      ],
+      "source": "torchvision/ops/misc.py:256 in _scale, code: scale = self.fc2(scale)"
+     }
+    ]
+   },
+   {
+    "kind": "P",
+    "nodes": [
+     "convolution_18"
+    ],
+    "detail": [
+     {
+      "op": "convolution.default",
+      "args": [
+       "mean_2",
+       "arg79_1",
+       "arg80_1",
+       "[1, 1]",
+       "[0, 0]",
+       "[1, 1]",
+       "False",
+       "[0, 0]",
+       "1"
+      ],
+      "shape": [
+       1,
+       64,
+       1,
+       1
+      ],
+      "source": "torchvision/ops/misc.py:254 in _scale, code: scale = self.fc1(scale)"
+     }
+    ]
+   },
+   {
+    "kind": "P",
+    "nodes": [
+     "convolution_19"
+    ],
+    "detail": [
+     {
+      "op": "convolution.default",
+      "args": [
+       "relu_7",
+       "arg81_1",
+       "arg82_1",
+       "[1, 1]",
+       "[0, 0]",
+       "[1, 1]",
+       "False",
+       "[0, 0]",
+       "1"
+      ],
+      "shape": [
+       1,
+       240,
+       1,
+       1
+      ],
+      "source": "torchvision/ops/misc.py:256 in _scale, code: scale = self.fc2(scale)"
+     }
+    ]
+   },
+   {
+    "kind": "P",
+    "nodes": [
+     "convolution_23"
+    ],
+    "detail": [
+     {
+      "op": "convolution.default",
+      "args": [
+       "mean_3",
+       "arg98_1",
+       "arg99_1",
+       "[1, 1]",
+       "[0, 0]",
+       "[1, 1]",
+       "False",
+       "[0, 0]",
+       "1"
+      ],
+      "shape": [
+       1,
+       64,
+       1,
+       1
+      ],
+      "source": "torchvision/ops/misc.py:254 in _scale, code: scale = self.fc1(scale)"
+     }
+    ]
+   },
+   {
+    "kind": "P",
+    "nodes": [
+     "convolution_24"
+    ],
+    "detail": [
+     {
+      "op": "convolution.default",
+      "args": [
+       "relu_8",
+       "arg100_1",
+       "arg101_1",
+       "[1, 1]",
+       "[0, 0]",
+       "[1, 1]",
+       "False",
+       "[0, 0]",
+       "1"
+      ],
+      "shape": [
+       1,
+       240,
+       1,
+       1
+      ],
+      "source": "torchvision/ops/misc.py:256 in _scale, code: scale = self.fc2(scale)"
+     }
+    ]
+   },
+   {
+    "kind": "P",
+    "nodes": [
+     "convolution_28"
+    ],
+    "detail": [
+     {
+      "op": "convolution.default",
+      "args": [
+       "mean_4",
+       "arg117_1",
+       "arg118_1",
+       "[1, 1]",
+       "[0, 0]",
+       "[1, 1]",
+       "False",
+       "[0, 0]",
+       "1"
+      ],
+      "shape": [
+       1,
+       32,
+       1,
+       1
+      ],
+      "source": "torchvision/ops/misc.py:254 in _scale, code: scale = self.fc1(scale)"
+     }
+    ]
+   },
+   {
+    "kind": "P",
+    "nodes": [
+     "convolution_29"
+    ],
+    "detail": [
+     {
+      "op": "convolution.default",
+      "args": [
+       "relu_9",
+       "arg119_1",
+       "arg120_1",
+       "[1, 1]",
+       "[0, 0]",
+       "[1, 1]",
+       "False",
+       "[0, 0]",
+       "1"
+      ],
+      "shape": [
+       1,
+       120,
+       1,
+       1
+      ],
+      "source": "torchvision/ops/misc.py:256 in _scale, code: scale = self.fc2(scale)"
+     }
+    ]
+   },
+   {
+    "kind": "P",
+    "nodes": [
+     "convolution_33"
+    ],
+    "detail": [
+     {
+      "op": "convolution.default",
+      "args": [
+       "mean_5",
+       "arg136_1",
+       "arg137_1",
+       "[1, 1]",
+       "[0, 0]",
+       "[1, 1]",
+       "False",
+       "[0, 0]",
+       "1"
+      ],
+      "shape": [
+       1,
+       40,
+       1,
+       1
+      ],
+      "source": "torchvision/ops/misc.py:254 in _scale, code: scale = self.fc1(scale)"
+     }
+    ]
+   },
+   {
+    "kind": "P",
+    "nodes": [
+     "convolution_34"
+    ],
+    "detail": [
+     {
+      "op": "convolution.default",
+      "args": [
+       "relu_10",
+       "arg138_1",
+       "arg139_1",
+       "[1, 1]",
+       "[0, 0]",
+       "[1, 1]",
+       "False",
+       "[0, 0]",
+       "1"
+      ],
+      "shape": [
+       1,
+       144,
+       1,
+       1
+      ],
+      "source": "torchvision/ops/misc.py:256 in _scale, code: scale = self.fc2(scale)"
+     }
+    ]
+   },
+   {
+    "kind": "P",
+    "nodes": [
+     "convolution_38"
+    ],
+    "detail": [
+     {
+      "op": "convolution.default",
+      "args": [
+       "mean_6",
+       "arg155_1",
+       "arg156_1",
+       "[1, 1]",
+       "[0, 0]",
+       "[1, 1]",
+       "False",
+       "[0, 0]",
+       "1"
+      ],
+      "shape": [
+       1,
+       72,
+       1,
+       1
+      ],
+      "source": "torchvision/ops/misc.py:254 in _scale, code: scale = self.fc1(scale)"
+     }
+    ]
+   },
+   {
+    "kind": "P",
+    "nodes": [
+     "convolution_39"
+    ],
+    "detail": [
+     {
+      "op": "convolution.default",
+      "args": [
+       "relu_11",
+       "arg157_1",
+       "arg158_1",
+       "[1, 1]",
+       "[0, 0]",
+       "[1, 1]",
+       "False",
+       "[0, 0]",
+       "1"
+      ],
+      "shape": [
+       1,
+       288,
+       1,
+       1
+      ],
+      "source": "torchvision/ops/misc.py:256 in _scale, code: scale = self.fc2(scale)"
+     }
+    ]
+   },
+   {
+    "kind": "P",
+    "nodes": [
+     "convolution_43"
+    ],
+    "detail": [
+     {
+      "op": "convolution.default",
+      "args": [
+       "mean_7",
+       "arg174_1",
+       "arg175_1",
+       "[1, 1]",
+       "[0, 0]",
+       "[1, 1]",
+       "False",
+       "[0, 0]",
+       "1"
+      ],
+      "shape": [
+       1,
+       144,
+       1,
+       1
+      ],
+      "source": "torchvision/ops/misc.py:254 in _scale, code: scale = self.fc1(scale)"
+     }
+    ]
+   },
+   {
+    "kind": "P",
+    "nodes": [
+     "convolution_44"
+    ],
+    "detail": [
+     {
+      "op": "convolution.default",
+      "args": [
+       "relu_12",
+       "arg176_1",
+       "arg177_1",
+       "[1, 1]",
+       "[0, 0]",
+       "[1, 1]",
+       "False",
+       "[0, 0]",
+       "1"
+      ],
+      "shape": [
+       1,
+       576,
+       1,
+       1
+      ],
+      "source": "torchvision/ops/misc.py:256 in _scale, code: scale = self.fc2(scale)"
+     }
+    ]
+   },
+   {
+    "kind": "P",
+    "nodes": [
+     "convolution_48"
+    ],
+    "detail": [
+     {
+      "op": "convolution.default",
+      "args": [
+       "mean_8",
+       "arg193_1",
+       "arg194_1",
+       "[1, 1]",
+       "[0, 0]",
+       "[1, 1]",
+       "False",
+       "[0, 0]",
+       "1"
+      ],
+      "shape": [
+       1,
+       144,
+       1,
+       1
+      ],
+      "source": "torchvision/ops/misc.py:254 in _scale, code: scale = self.fc1(scale)"
+     }
+    ]
+   },
+   {
+    "kind": "P",
+    "nodes": [
+     "convolution_49"
+    ],
+    "detail": [
+     {
+      "op": "convolution.default",
+      "args": [
+       "relu_13",
+       "arg195_1",
+       "arg196_1",
+       "[1, 1]",
+       "[0, 0]",
+       "[1, 1]",
+       "False",
+       "[0, 0]",
+       "1"
+      ],
+      "shape": [
+       1,
+       576,
+       1,
+       1
+      ],
+      "source": "torchvision/ops/misc.py:256 in _scale, code: scale = self.fc2(scale)"
+     }
+    ]
+   }
+  ],
+  "op_counts": {
+   "convolution.default": 52,
+   "unsqueeze.default": 272,
+   "sub.Tensor": 34,
+   "add.Tensor": 103,
+   "rsqrt.default": 34,
+   "mul.Tensor": 96,
+   "clamp_min.default": 28,
+   "clamp_max.default": 28,
+   "div.Tensor": 28,
+   "relu.default": 14,
+   "mean.dim": 10,
+   "reshape.default": 1,
+   "permute.default": 2,
+   "mm.default": 1,
+   "addmm.default": 1
+  }
+ },
+ "graph_file": "torchinductor/model__0_inference_0.0/fx_graph_transformed.py",
+ "counts": {
+  "Q": 0,
+  "P": 18,
+  "V": 0
+ }
+}

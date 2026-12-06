@@ -1,0 +1,554 @@
+{
+ "id": "timm10",
+ "lib": "timm",
+ "name": "semnasnet_075.rmsp_in1k",
+ "kind": "CNN",
+ "freeze": false,
+ "start": 1796280174.058586,
+ "device": "3",
+ "state": "complete",
+ "elapsed": 10.055792093276978,
+ "load_info": {},
+ "params": 2912278,
+ "input": [
+  1,
+  3,
+  224,
+  224
+ ],
+ "source": "/workspace/work/survey/deps/timm/models/efficientnet.py",
+ "model_class": "EfficientNet",
+ "sites": {
+  "P": [
+   "net.blocks.2.0.se.conv_reduce",
+   "net.blocks.2.0.se.conv_expand",
+   "net.blocks.2.1.se.conv_reduce",
+   "net.blocks.2.1.se.conv_expand",
+   "net.blocks.2.2.se.conv_reduce",
+   "net.blocks.2.2.se.conv_expand",
+   "net.blocks.4.0.se.conv_reduce",
+   "net.blocks.4.0.se.conv_expand",
+   "net.blocks.4.1.se.conv_reduce",
+   "net.blocks.4.1.se.conv_expand",
+   "net.blocks.5.0.se.conv_reduce",
+   "net.blocks.5.0.se.conv_expand",
+   "net.blocks.5.1.se.conv_reduce",
+   "net.blocks.5.1.se.conv_expand",
+   "net.blocks.5.2.se.conv_reduce",
+   "net.blocks.5.2.se.conv_expand"
+  ],
+  "Q": [],
+  "other": []
+ },
+ "first_s": 8.762788776075467,
+ "graphs": 1,
+ "kernels": 77,
+ "executed": true,
+ "baseline": [
+  {
+   "shape": [
+    1,
+    1000
+   ],
+   "dtype": "torch.float32",
+   "max_abs": 2.9802322387695312e-06,
+   "outside": 0,
+   "nonfinite": 0,
+   "bits": 964,
+   "n": 1000
+  }
+ ],
+ "scan": {
+  "counts": {
+   "Q": 0,
+   "P": 16,
+   "V": 0
+  },
+  "hits": [
+   {
+    "kind": "P",
+    "nodes": [
+     "convolution_11"
+    ],
+    "detail": [
+     {
+      "op": "convolution.default",
+      "args": [
+       "mean",
+       "arg56_1",
+       "arg57_1",
+       "[1, 1]",
+       "[0, 0]",
+       "[1, 1]",
+       "False",
+       "[0, 0]",
+       "1"
+      ],
+      "shape": [
+       1,
+       6,
+       1,
+       1
+      ],
+      "source": "timm/models/_efficientnet_blocks.py:80 in forward, code: x_se = self.conv_reduce(x_se)"
+     }
+    ]
+   },
+   {
+    "kind": "P",
+    "nodes": [
+     "convolution_12"
+    ],
+    "detail": [
+     {
+      "op": "convolution.default",
+      "args": [
+       "relu_8",
+       "arg58_1",
+       "arg59_1",
+       "[1, 1]",
+       "[0, 0]",
+       "[1, 1]",
+       "False",
+       "[0, 0]",
+       "1"
+      ],
+      "shape": [
+       1,
+       72,
+       1,
+       1
+      ],
+      "source": "timm/models/_efficientnet_blocks.py:82 in forward, code: x_se = self.conv_expand(x_se)"
+     }
+    ]
+   },
+   {
+    "kind": "P",
+    "nodes": [
+     "convolution_16"
+    ],
+    "detail": [
+     {
+      "op": "convolution.default",
+      "args": [
+       "mean_1",
+       "arg75_1",
+       "arg76_1",
+       "[1, 1]",
+       "[0, 0]",
+       "[1, 1]",
+       "False",
+       "[0, 0]",
+       "1"
+      ],
+      "shape": [
+       1,
+       8,
+       1,
+       1
+      ],
+      "source": "timm/models/_efficientnet_blocks.py:80 in forward, code: x_se = self.conv_reduce(x_se)"
+     }
+    ]
+   },
+   {
+    "kind": "P",
+    "nodes": [
+     "convolution_17"
+    ],
+    "detail": [
+     {
+      "op": "convolution.default",
+      "args": [
+       "relu_11",
+       "arg77_1",
+       "arg78_1",
+       "[1, 1]",
+       "[0, 0]",
+       "[1, 1]",
+       "False",
+       "[0, 0]",
+       "1"
+      ],
+      "shape": [
+       1,
+       96,
+       1,
+       1
+      ],
+      "source": "timm/models/_efficientnet_blocks.py:82 in forward, code: x_se = self.conv_expand(x_se)"
+     }
+    ]
+   },
+   {
+    "kind": "P",
+    "nodes": [
+     "convolution_21"
+    ],
+    "detail": [
+     {
+      "op": "convolution.default",
+      "args": [
+       "mean_2",
+       "arg94_1",
+       "arg95_1",
+       "[1, 1]",
+       "[0, 0]",
+       "[1, 1]",
+       "False",
+       "[0, 0]",
+       "1"
+      ],
+      "shape": [
+       1,
+       8,
+       1,
+       1
+      ],
+      "source": "timm/models/_efficientnet_blocks.py:80 in forward, code: x_se = self.conv_reduce(x_se)"
+     }
+    ]
+   },
+   {
+    "kind": "P",
+    "nodes": [
+     "convolution_22"
+    ],
+    "detail": [
+     {
+      "op": "convolution.default",
+      "args": [
+       "relu_14",
+       "arg96_1",
+       "arg97_1",
+       "[1, 1]",
+       "[0, 0]",
+       "[1, 1]",
+       "False",
+       "[0, 0]",
+       "1"
+      ],
+      "shape": [
+       1,
+       96,
+       1,
+       1
+      ],
+      "source": "timm/models/_efficientnet_blocks.py:82 in forward, code: x_se = self.conv_expand(x_se)"
+     }
+    ]
+   },
+   {
+    "kind": "P",
+    "nodes": [
+     "convolution_38"
+    ],
+    "detail": [
+     {
+      "op": "convolution.default",
+      "args": [
+       "mean_3",
+       "arg173_1",
+       "arg174_1",
+       "[1, 1]",
+       "[0, 0]",
+       "[1, 1]",
+       "False",
+       "[0, 0]",
+       "1"
+      ],
+      "shape": [
+       1,
+       16,
+       1,
+       1
+      ],
+      "source": "timm/models/_efficientnet_blocks.py:80 in forward, code: x_se = self.conv_reduce(x_se)"
+     }
+    ]
+   },
+   {
+    "kind": "P",
+    "nodes": [
+     "convolution_39"
+    ],
+    "detail": [
+     {
+      "op": "convolution.default",
+      "args": [
+       "relu_25",
+       "arg175_1",
+       "arg176_1",
+       "[1, 1]",
+       "[0, 0]",
+       "[1, 1]",
+       "False",
+       "[0, 0]",
+       "1"
+      ],
+      "shape": [
+       1,
+       384,
+       1,
+       1
+      ],
+      "source": "timm/models/_efficientnet_blocks.py:82 in forward, code: x_se = self.conv_expand(x_se)"
+     }
+    ]
+   },
+   {
+    "kind": "P",
+    "nodes": [
+     "convolution_43"
+    ],
+    "detail": [
+     {
+      "op": "convolution.default",
+      "args": [
+       "mean_4",
+       "arg192_1",
+       "arg193_1",
+       "[1, 1]",
+       "[0, 0]",
+       "[1, 1]",
+       "False",
+       "[0, 0]",
+       "1"
+      ],
+      "shape": [
+       1,
+       22,
+       1,
+       1
+      ],
+      "source": "timm/models/_efficientnet_blocks.py:80 in forward, code: x_se = self.conv_reduce(x_se)"
+     }
+    ]
+   },
+   {
+    "kind": "P",
+    "nodes": [
+     "convolution_44"
+    ],
+    "detail": [
+     {
+      "op": "convolution.default",
+      "args": [
+       "relu_28",
+       "arg194_1",
+       "arg195_1",
+       "[1, 1]",
+       "[0, 0]",
+       "[1, 1]",
+       "False",
+       "[0, 0]",
+       "1"
+      ],
+      "shape": [
+       1,
+       528,
+       1,
+       1
+      ],
+      "source": "timm/models/_efficientnet_blocks.py:82 in forward, code: x_se = self.conv_expand(x_se)"
+     }
+    ]
+   },
+   {
+    "kind": "P",
+    "nodes": [
+     "convolution_48"
+    ],
+    "detail": [
+     {
+      "op": "convolution.default",
+      "args": [
+       "mean_5",
+       "arg211_1",
+       "arg212_1",
+       "[1, 1]",
+       "[0, 0]",
+       "[1, 1]",
+       "False",
+       "[0, 0]",
+       "1"
+      ],
+      "shape": [
+       1,
+       22,
+       1,
+       1
+      ],
+      "source": "timm/models/_efficientnet_blocks.py:80 in forward, code: x_se = self.conv_reduce(x_se)"
+     }
+    ]
+   },
+   {
+    "kind": "P",
+    "nodes": [
+     "convolution_49"
+    ],
+    "detail": [
+     {
+      "op": "convolution.default",
+      "args": [
+       "relu_31",
+       "arg213_1",
+       "arg214_1",
+       "[1, 1]",
+       "[0, 0]",
+       "[1, 1]",
+       "False",
+       "[0, 0]",
+       "1"
+      ],
+      "shape": [
+       1,
+       528,
+       1,
+       1
+      ],
+      "source": "timm/models/_efficientnet_blocks.py:82 in forward, code: x_se = self.conv_expand(x_se)"
+     }
+    ]
+   },
+   {
+    "kind": "P",
+    "nodes": [
+     "convolution_53"
+    ],
+    "detail": [
+     {
+      "op": "convolution.default",
+      "args": [
+       "mean_6",
+       "arg230_1",
+       "arg231_1",
+       "[1, 1]",
+       "[0, 0]",
+       "[1, 1]",
+       "False",
+       "[0, 0]",
+       "1"
+      ],
+      "shape": [
+       1,
+       30,
+       1,
+       1
+      ],
+      "source": "timm/models/_efficientnet_blocks.py:80 in forward, code: x_se = self.conv_reduce(x_se)"
+     }
+    ]
+   },
+   {
+    "kind": "P",
+    "nodes": [
+     "convolution_54"
+    ],
+    "detail": [
+     {
+      "op": "convolution.default",
+      "args": [
+       "relu_34",
+       "arg232_1",
+       "arg233_1",
+       "[1, 1]",
+       "[0, 0]",
+       "[1, 1]",
+       "False",
+       "[0, 0]",
+       "1"
+      ],
+      "shape": [
+       1,
+       720,
+       1,
+       1
+      ],
+      "source": "timm/models/_efficientnet_blocks.py:82 in forward, code: x_se = self.conv_expand(x_se)"
+     }
+    ]
+   },
+   {
+    "kind": "P",
+    "nodes": [
+     "convolution_58"
+    ],
+    "detail": [
+     {
+      "op": "convolution.default",
+      "args": [
+       "mean_7",
+       "arg249_1",
+       "arg250_1",
+       "[1, 1]",
+       "[0, 0]",
+       "[1, 1]",
+       "False",
+       "[0, 0]",
+       "1"
+      ],
+      "shape": [
+       1,
+       30,
+       1,
+       1
+      ],
+      "source": "timm/models/_efficientnet_blocks.py:80 in forward, code: x_se = self.conv_reduce(x_se)"
+     }
+    ]
+   },
+   {
+    "kind": "P",
+    "nodes": [
+     "convolution_59"
+    ],
+    "detail": [
+     {
+      "op": "convolution.default",
+      "args": [
+       "relu_37",
+       "arg251_1",
+       "arg252_1",
+       "[1, 1]",
+       "[0, 0]",
+       "[1, 1]",
+       "False",
+       "[0, 0]",
+       "1"
+      ],
+      "shape": [
+       1,
+       720,
+       1,
+       1
+      ],
+      "source": "timm/models/_efficientnet_blocks.py:82 in forward, code: x_se = self.conv_expand(x_se)"
+     }
+    ]
+   }
+  ],
+  "op_counts": {
+   "convolution.default": 65,
+   "unsqueeze.default": 392,
+   "sub.Tensor": 49,
+   "add.Tensor": 107,
+   "rsqrt.default": 49,
+   "mul.Tensor": 106,
+   "relu.default": 41,
+   "mean.dim": 9,
+   "sigmoid.default": 8,
+   "reshape.default": 1,
+   "permute.default": 1,
+   "addmm.default": 1
+  }
+ },
+ "graph_file": "torchinductor/model__0_inference_0.0/fx_graph_transformed.py",
+ "counts": {
+  "Q": 0,
+  "P": 16,
+  "V": 0
+ }
+}

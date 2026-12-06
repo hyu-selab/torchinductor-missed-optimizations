@@ -1,0 +1,157 @@
+{
+ "model": "timm02",
+ "hashes": {
+  "astronaut.jpg": "874dba0332a5a9a6a9268e732745f57c7ba21bc733867463daaae4a766f0a03f",
+  "dog2.jpg": "91c383f13fe7baf1c5306def5f50cc5bb0241e64065c081ad57671d33c503891",
+  "leaning_tower.jpg": "6c4f164de83969d75acc2dd9231d2793131125f9fcb9034bbb45660e40cd2ffc",
+  "pottery.jpg": "fafc9f88fad9d96bd5eaba1238eb40861e550d03169f22c616797df0910e548e"
+ },
+ "shape": [
+  4,
+  3,
+  224,
+  224
+ ],
+ "checks": {
+  "Ae-Be": {
+   "values": [
+    {
+     "shape": [
+      4,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 3.5762786865234375e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 3805,
+     "n": 4000
+    }
+   ],
+   "decisions": 0
+  },
+  "Ae-Ac": {
+   "values": [
+    {
+     "shape": [
+      4,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 1.430511474609375e-05,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 3947,
+     "n": 4000
+    }
+   ],
+   "decisions": 0
+  },
+  "Ae-Bc": {
+   "values": [
+    {
+     "shape": [
+      4,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 1.2874603271484375e-05,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 3930,
+     "n": 4000
+    }
+   ],
+   "decisions": 0
+  },
+  "Ac-Bc": {
+   "values": [
+    {
+     "shape": [
+      4,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 4.0531158447265625e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 3827,
+     "n": 4000
+    }
+   ],
+   "decisions": 0
+  }
+ },
+ "compiles": {
+  "A": {
+   "s": 5.559316823026165,
+   "events": []
+  },
+  "B": {
+   "s": 3.3299964980687946,
+   "events": [
+    {
+     "node": "sum_1",
+     "source": "-by-the-user-pytorch/work/survey/deps/timm/models/_efficientnet_blocks.py\", line 226, in forward\n    x = self.se(x)\n  File \"/workspace/work/survey/deps/timm/models/_efficientnet_blocks.py\", line 80, in forward\n    x_se = self.conv_reduce(x_se)\n  File \"/workspace/outputs/survey/code/models.py\", line 84, in channel_sum\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n",
+     "product": "mul_72",
+     "ir": "Pointwise",
+     "after": "Pointwise",
+     "shape": [
+      "4",
+      "32",
+      "128"
+     ]
+    },
+    {
+     "node": "sum_2",
+     "source": "-by-the-user-pytorch/work/survey/deps/timm/models/_efficientnet_blocks.py\", line 226, in forward\n    x = self.se(x)\n  File \"/workspace/work/survey/deps/timm/models/_efficientnet_blocks.py\", line 82, in forward\n    x_se = self.conv_expand(x_se)\n  File \"/workspace/outputs/survey/code/models.py\", line 84, in channel_sum\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n",
+     "product": "mul_73",
+     "ir": "Pointwise",
+     "after": "Pointwise",
+     "shape": [
+      "4",
+      "128",
+      "32"
+     ]
+    },
+    {
+     "node": "sum_3",
+     "source": "-by-the-user-pytorch/work/survey/deps/timm/models/_efficientnet_blocks.py\", line 226, in forward\n    x = self.se(x)\n  File \"/workspace/work/survey/deps/timm/models/_efficientnet_blocks.py\", line 80, in forward\n    x_se = self.conv_reduce(x_se)\n  File \"/workspace/outputs/survey/code/models.py\", line 84, in channel_sum\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n",
+     "product": "mul_81",
+     "ir": "Pointwise",
+     "after": "Pointwise",
+     "shape": [
+      "4",
+      "64",
+      "256"
+     ]
+    },
+    {
+     "node": "sum_4",
+     "source": "-by-the-user-pytorch/work/survey/deps/timm/models/_efficientnet_blocks.py\", line 226, in forward\n    x = self.se(x)\n  File \"/workspace/work/survey/deps/timm/models/_efficientnet_blocks.py\", line 82, in forward\n    x_se = self.conv_expand(x_se)\n  File \"/workspace/outputs/survey/code/models.py\", line 84, in channel_sum\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n",
+     "product": "mul_82",
+     "ir": "Pointwise",
+     "after": "Pointwise",
+     "shape": [
+      "4",
+      "256",
+      "64"
+     ]
+    },
+    {
+     "node": "sum_5",
+     "source": "les-pasted-by-the-user-pytorch/work/survey/deps/timm/models/mobilenetv3.py\", line 370, in forward\n    x = self.forward_head(x)\n  File \"/workspace/work/survey/deps/timm/models/mobilenetv3.py\", line 350, in forward_head\n    x = self.conv_head(x)\n  File \"/workspace/outputs/survey/code/models.py\", line 84, in channel_sum\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n",
+     "product": "mul_87",
+     "ir": "Pointwise",
+     "after": "Pointwise",
+     "shape": [
+      "4",
+      "1280",
+      "256"
+     ]
+    }
+   ]
+  }
+ },
+ "gpu": "2"
+}

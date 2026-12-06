@@ -1,0 +1,4703 @@
+{
+ "id": "hf01",
+ "lib": "hf",
+ "name": "tiiuae/falcon-rw-1b",
+ "kind": "decoder",
+ "freeze": true,
+ "start": 1796279994.619483,
+ "device": "1",
+ "state": "complete",
+ "elapsed": 15.807189464569092,
+ "load_info": {
+  "missing_keys": "set()",
+  "unexpected_keys": "set()",
+  "mismatched_keys": "set()",
+  "error_msgs": []
+ },
+ "params": 1311625216,
+ "input": [
+  2,
+  32
+ ],
+ "source": "/workspace/work/model/deps/transformers/models/falcon/modeling_falcon.py",
+ "model_class": "FalconForCausalLM",
+ "sites": {
+  "P": [],
+  "Q": [],
+  "other": []
+ },
+ "first_s": 12.058081283932552,
+ "graphs": 1,
+ "kernels": 149,
+ "executed": true,
+ "baseline": [
+  {
+   "shape": [
+    2,
+    32,
+    50304
+   ],
+   "dtype": "torch.float32",
+   "max_abs": 0.009090423583984375,
+   "outside": 149674,
+   "nonfinite": 0,
+   "bits": 3202377,
+   "n": 3219456
+  }
+ ],
+ "scan": {
+  "counts": {
+   "Q": 0,
+   "P": 0,
+   "V": 96
+  },
+  "hits": [
+   {
+    "kind": "V",
+    "nodes": [
+     "mm",
+     "view_4",
+     "add_5"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_3",
+       "permute"
+      ],
+      "shape": [
+       64,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm",
+       "[2, 32, 6144]"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_4",
+       "arg4_1"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_1",
+     "view_10",
+     "add_6"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_9",
+       "permute_5"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_1",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_10",
+       "arg6_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_2",
+     "view_12",
+     "add_10"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_11",
+       "permute_6"
+      ],
+      "shape": [
+       64,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_2",
+       "[2, 32, 8192]"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_12",
+       "arg10_1"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_3",
+     "view_14",
+     "add_12"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_13",
+       "permute_7"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_3",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_14",
+       "arg12_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_4",
+     "view_16",
+     "add_16"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_15",
+       "permute_8"
+      ],
+      "shape": [
+       64,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_4",
+       "[2, 32, 6144]"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_16",
+       "arg16_1"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_5",
+     "view_22",
+     "add_17"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_21",
+       "permute_13"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_5",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_22",
+       "arg18_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_6",
+     "view_24",
+     "add_21"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_23",
+       "permute_14"
+      ],
+      "shape": [
+       64,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_6",
+       "[2, 32, 8192]"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_24",
+       "arg22_1"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_7",
+     "view_26",
+     "add_23"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_25",
+       "permute_15"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_7",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_26",
+       "arg24_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_8",
+     "view_28",
+     "add_27"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_27",
+       "permute_16"
+      ],
+      "shape": [
+       64,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_8",
+       "[2, 32, 6144]"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_28",
+       "arg28_1"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_9",
+     "view_34",
+     "add_28"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_33",
+       "permute_21"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_9",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_34",
+       "arg30_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_10",
+     "view_36",
+     "add_32"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_35",
+       "permute_22"
+      ],
+      "shape": [
+       64,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_10",
+       "[2, 32, 8192]"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_36",
+       "arg34_1"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_11",
+     "view_38",
+     "add_34"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_37",
+       "permute_23"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_11",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_38",
+       "arg36_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_12",
+     "view_40",
+     "add_38"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_39",
+       "permute_24"
+      ],
+      "shape": [
+       64,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_12",
+       "[2, 32, 6144]"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_40",
+       "arg40_1"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_13",
+     "view_46",
+     "add_39"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_45",
+       "permute_29"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_13",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_46",
+       "arg42_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_14",
+     "view_48",
+     "add_43"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_47",
+       "permute_30"
+      ],
+      "shape": [
+       64,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_14",
+       "[2, 32, 8192]"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_48",
+       "arg46_1"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_15",
+     "view_50",
+     "add_45"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_49",
+       "permute_31"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_15",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_50",
+       "arg48_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_16",
+     "view_52",
+     "add_49"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_51",
+       "permute_32"
+      ],
+      "shape": [
+       64,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_16",
+       "[2, 32, 6144]"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_52",
+       "arg52_1"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_17",
+     "view_58",
+     "add_50"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_57",
+       "permute_37"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_17",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_58",
+       "arg54_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_18",
+     "view_60",
+     "add_54"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_59",
+       "permute_38"
+      ],
+      "shape": [
+       64,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_18",
+       "[2, 32, 8192]"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_60",
+       "arg58_1"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_19",
+     "view_62",
+     "add_56"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_61",
+       "permute_39"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_19",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_62",
+       "arg60_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_20",
+     "view_64",
+     "add_60"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_63",
+       "permute_40"
+      ],
+      "shape": [
+       64,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_20",
+       "[2, 32, 6144]"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_64",
+       "arg64_1"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_21",
+     "view_70",
+     "add_61"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_69",
+       "permute_45"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_21",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_70",
+       "arg66_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_22",
+     "view_72",
+     "add_65"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_71",
+       "permute_46"
+      ],
+      "shape": [
+       64,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_22",
+       "[2, 32, 8192]"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_72",
+       "arg70_1"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_23",
+     "view_74",
+     "add_67"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_73",
+       "permute_47"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_23",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_74",
+       "arg72_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_24",
+     "view_76",
+     "add_71"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_75",
+       "permute_48"
+      ],
+      "shape": [
+       64,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_24",
+       "[2, 32, 6144]"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_76",
+       "arg76_1"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_25",
+     "view_82",
+     "add_72"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_81",
+       "permute_53"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_25",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_82",
+       "arg78_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_26",
+     "view_84",
+     "add_76"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_83",
+       "permute_54"
+      ],
+      "shape": [
+       64,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_26",
+       "[2, 32, 8192]"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_84",
+       "arg82_1"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_27",
+     "view_86",
+     "add_78"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_85",
+       "permute_55"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_27",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_86",
+       "arg84_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_28",
+     "view_88",
+     "add_82"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_87",
+       "permute_56"
+      ],
+      "shape": [
+       64,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_28",
+       "[2, 32, 6144]"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_88",
+       "arg88_1"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_29",
+     "view_94",
+     "add_83"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_93",
+       "permute_61"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_29",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_94",
+       "arg90_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_30",
+     "view_96",
+     "add_87"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_95",
+       "permute_62"
+      ],
+      "shape": [
+       64,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_30",
+       "[2, 32, 8192]"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_96",
+       "arg94_1"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_31",
+     "view_98",
+     "add_89"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_97",
+       "permute_63"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_31",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_98",
+       "arg96_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_32",
+     "view_100",
+     "add_93"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_99",
+       "permute_64"
+      ],
+      "shape": [
+       64,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_32",
+       "[2, 32, 6144]"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_100",
+       "arg100_1"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_33",
+     "view_106",
+     "add_94"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_105",
+       "permute_69"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_33",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_106",
+       "arg102_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_34",
+     "view_108",
+     "add_98"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_107",
+       "permute_70"
+      ],
+      "shape": [
+       64,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_34",
+       "[2, 32, 8192]"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_108",
+       "arg106_1"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_35",
+     "view_110",
+     "add_100"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_109",
+       "permute_71"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_35",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_110",
+       "arg108_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_36",
+     "view_112",
+     "add_104"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_111",
+       "permute_72"
+      ],
+      "shape": [
+       64,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_36",
+       "[2, 32, 6144]"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_112",
+       "arg112_1"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_37",
+     "view_118",
+     "add_105"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_117",
+       "permute_77"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_37",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_118",
+       "arg114_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_38",
+     "view_120",
+     "add_109"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_119",
+       "permute_78"
+      ],
+      "shape": [
+       64,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_38",
+       "[2, 32, 8192]"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_120",
+       "arg118_1"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_39",
+     "view_122",
+     "add_111"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_121",
+       "permute_79"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_39",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_122",
+       "arg120_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_40",
+     "view_124",
+     "add_115"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_123",
+       "permute_80"
+      ],
+      "shape": [
+       64,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_40",
+       "[2, 32, 6144]"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_124",
+       "arg124_1"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_41",
+     "view_130",
+     "add_116"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_129",
+       "permute_85"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_41",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_130",
+       "arg126_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_42",
+     "view_132",
+     "add_120"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_131",
+       "permute_86"
+      ],
+      "shape": [
+       64,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_42",
+       "[2, 32, 8192]"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_132",
+       "arg130_1"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_43",
+     "view_134",
+     "add_122"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_133",
+       "permute_87"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_43",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_134",
+       "arg132_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_44",
+     "view_136",
+     "add_126"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_135",
+       "permute_88"
+      ],
+      "shape": [
+       64,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_44",
+       "[2, 32, 6144]"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_136",
+       "arg136_1"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_45",
+     "view_142",
+     "add_127"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_141",
+       "permute_93"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_45",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_142",
+       "arg138_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_46",
+     "view_144",
+     "add_131"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_143",
+       "permute_94"
+      ],
+      "shape": [
+       64,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_46",
+       "[2, 32, 8192]"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_144",
+       "arg142_1"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_47",
+     "view_146",
+     "add_133"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_145",
+       "permute_95"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_47",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_146",
+       "arg144_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_48",
+     "view_148",
+     "add_137"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_147",
+       "permute_96"
+      ],
+      "shape": [
+       64,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_48",
+       "[2, 32, 6144]"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_148",
+       "arg148_1"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_49",
+     "view_154",
+     "add_138"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_153",
+       "permute_101"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_49",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_154",
+       "arg150_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_50",
+     "view_156",
+     "add_142"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_155",
+       "permute_102"
+      ],
+      "shape": [
+       64,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_50",
+       "[2, 32, 8192]"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_156",
+       "arg154_1"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_51",
+     "view_158",
+     "add_144"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_157",
+       "permute_103"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_51",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_158",
+       "arg156_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_52",
+     "view_160",
+     "add_148"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_159",
+       "permute_104"
+      ],
+      "shape": [
+       64,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_52",
+       "[2, 32, 6144]"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_160",
+       "arg160_1"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_53",
+     "view_166",
+     "add_149"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_165",
+       "permute_109"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_53",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_166",
+       "arg162_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_54",
+     "view_168",
+     "add_153"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_167",
+       "permute_110"
+      ],
+      "shape": [
+       64,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_54",
+       "[2, 32, 8192]"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_168",
+       "arg166_1"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_55",
+     "view_170",
+     "add_155"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_169",
+       "permute_111"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_55",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_170",
+       "arg168_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_56",
+     "view_172",
+     "add_159"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_171",
+       "permute_112"
+      ],
+      "shape": [
+       64,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_56",
+       "[2, 32, 6144]"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_172",
+       "arg172_1"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_57",
+     "view_178",
+     "add_160"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_177",
+       "permute_117"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_57",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_178",
+       "arg174_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_58",
+     "view_180",
+     "add_164"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_179",
+       "permute_118"
+      ],
+      "shape": [
+       64,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_58",
+       "[2, 32, 8192]"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_180",
+       "arg178_1"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_59",
+     "view_182",
+     "add_166"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_181",
+       "permute_119"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_59",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_182",
+       "arg180_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_60",
+     "view_184",
+     "add_170"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_183",
+       "permute_120"
+      ],
+      "shape": [
+       64,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_60",
+       "[2, 32, 6144]"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_184",
+       "arg184_1"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_61",
+     "view_190",
+     "add_171"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_189",
+       "permute_125"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_61",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_190",
+       "arg186_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_62",
+     "view_192",
+     "add_175"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_191",
+       "permute_126"
+      ],
+      "shape": [
+       64,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_62",
+       "[2, 32, 8192]"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_192",
+       "arg190_1"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_63",
+     "view_194",
+     "add_177"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_193",
+       "permute_127"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_63",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_194",
+       "arg192_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_64",
+     "view_196",
+     "add_181"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_195",
+       "permute_128"
+      ],
+      "shape": [
+       64,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_64",
+       "[2, 32, 6144]"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_196",
+       "arg196_1"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_65",
+     "view_202",
+     "add_182"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_201",
+       "permute_133"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_65",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_202",
+       "arg198_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_66",
+     "view_204",
+     "add_186"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_203",
+       "permute_134"
+      ],
+      "shape": [
+       64,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_66",
+       "[2, 32, 8192]"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_204",
+       "arg202_1"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_67",
+     "view_206",
+     "add_188"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_205",
+       "permute_135"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_67",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_206",
+       "arg204_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_68",
+     "view_208",
+     "add_192"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_207",
+       "permute_136"
+      ],
+      "shape": [
+       64,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_68",
+       "[2, 32, 6144]"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_208",
+       "arg208_1"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_69",
+     "view_214",
+     "add_193"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_213",
+       "permute_141"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_69",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_214",
+       "arg210_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_70",
+     "view_216",
+     "add_197"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_215",
+       "permute_142"
+      ],
+      "shape": [
+       64,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_70",
+       "[2, 32, 8192]"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_216",
+       "arg214_1"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_71",
+     "view_218",
+     "add_199"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_217",
+       "permute_143"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_71",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_218",
+       "arg216_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_72",
+     "view_220",
+     "add_203"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_219",
+       "permute_144"
+      ],
+      "shape": [
+       64,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_72",
+       "[2, 32, 6144]"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_220",
+       "arg220_1"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_73",
+     "view_226",
+     "add_204"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_225",
+       "permute_149"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_73",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_226",
+       "arg222_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_74",
+     "view_228",
+     "add_208"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_227",
+       "permute_150"
+      ],
+      "shape": [
+       64,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_74",
+       "[2, 32, 8192]"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_228",
+       "arg226_1"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_75",
+     "view_230",
+     "add_210"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_229",
+       "permute_151"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_75",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_230",
+       "arg228_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_76",
+     "view_232",
+     "add_214"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_231",
+       "permute_152"
+      ],
+      "shape": [
+       64,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_76",
+       "[2, 32, 6144]"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_232",
+       "arg232_1"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_77",
+     "view_238",
+     "add_215"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_237",
+       "permute_157"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_77",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_238",
+       "arg234_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_78",
+     "view_240",
+     "add_219"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_239",
+       "permute_158"
+      ],
+      "shape": [
+       64,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_78",
+       "[2, 32, 8192]"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_240",
+       "arg238_1"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_79",
+     "view_242",
+     "add_221"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_241",
+       "permute_159"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_79",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_242",
+       "arg240_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_80",
+     "view_244",
+     "add_225"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_243",
+       "permute_160"
+      ],
+      "shape": [
+       64,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_80",
+       "[2, 32, 6144]"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_244",
+       "arg244_1"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_81",
+     "view_250",
+     "add_226"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_249",
+       "permute_165"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_81",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_250",
+       "arg246_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_82",
+     "view_252",
+     "add_230"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_251",
+       "permute_166"
+      ],
+      "shape": [
+       64,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_82",
+       "[2, 32, 8192]"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_252",
+       "arg250_1"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_83",
+     "view_254",
+     "add_232"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_253",
+       "permute_167"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_83",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_254",
+       "arg252_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_84",
+     "view_256",
+     "add_236"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_255",
+       "permute_168"
+      ],
+      "shape": [
+       64,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_84",
+       "[2, 32, 6144]"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_256",
+       "arg256_1"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_85",
+     "view_262",
+     "add_237"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_261",
+       "permute_173"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_85",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_262",
+       "arg258_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_86",
+     "view_264",
+     "add_241"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_263",
+       "permute_174"
+      ],
+      "shape": [
+       64,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_86",
+       "[2, 32, 8192]"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_264",
+       "arg262_1"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_87",
+     "view_266",
+     "add_243"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_265",
+       "permute_175"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_87",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_266",
+       "arg264_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_88",
+     "view_268",
+     "add_247"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_267",
+       "permute_176"
+      ],
+      "shape": [
+       64,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_88",
+       "[2, 32, 6144]"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_268",
+       "arg268_1"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_89",
+     "view_274",
+     "add_248"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_273",
+       "permute_181"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_89",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_274",
+       "arg270_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_90",
+     "view_276",
+     "add_252"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_275",
+       "permute_182"
+      ],
+      "shape": [
+       64,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_90",
+       "[2, 32, 8192]"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_276",
+       "arg274_1"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_91",
+     "view_278",
+     "add_254"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_277",
+       "permute_183"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_91",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_278",
+       "arg276_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_92",
+     "view_280",
+     "add_258"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_279",
+       "permute_184"
+      ],
+      "shape": [
+       64,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_92",
+       "[2, 32, 6144]"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_280",
+       "arg280_1"
+      ],
+      "shape": [
+       2,
+       32,
+       6144
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_93",
+     "view_286",
+     "add_259"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_285",
+       "permute_189"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_93",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_286",
+       "arg282_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_94",
+     "view_288",
+     "add_263"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_287",
+       "permute_190"
+      ],
+      "shape": [
+       64,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_94",
+       "[2, 32, 8192]"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_288",
+       "arg286_1"
+      ],
+      "shape": [
+       2,
+       32,
+       8192
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_95",
+     "view_290",
+     "add_265"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_289",
+       "permute_191"
+      ],
+      "shape": [
+       64,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_95",
+       "[2, 32, 2048]"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_290",
+       "arg288_1"
+      ],
+      "shape": [
+       2,
+       32,
+       2048
+      ],
+      "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+     }
+    ]
+   }
+  ],
+  "op_counts": {
+   "embedding.default": 1,
+   "var_mean.correction": 49,
+   "sub.Tensor": 52,
+   "add.Tensor": 266,
+   "rsqrt.default": 49,
+   "mul.Tensor": 172,
+   "reshape.default": 268,
+   "mm.default": 97,
+   "unbind.int": 24,
+   "permute.default": 96,
+   "full.default": 5,
+   "torch.ops.prims.iota.default": 4,
+   "unsqueeze.default": 9,
+   "expand.default": 4,
+   "index.Tensor": 4,
+   "le.Tensor": 1,
+   "bitwise_and.Tensor": 2,
+   "slice.Tensor": 3,
+   "cat.default": 1,
+   "ne.Scalar": 1,
+   "cumsum.default": 1,
+   "eq.Tensor": 1,
+   "where.self": 2,
+   "lt.Scalar": 1,
+   "pow.Tensor_Tensor": 1,
+   "torch.ops.prims.convert_element_type.default": 2,
+   "view.default": 1,
+   "div.Tensor": 1,
+   "_scaled_dot_product_efficient_attention.default": 24,
+   "erf.default": 24
+  }
+ },
+ "graph_file": "torchinductor/model__0_inference_0.0/fx_graph_transformed.py",
+ "counts": {
+  "Q": 0,
+  "P": 0,
+  "V": 96
+ }
+}

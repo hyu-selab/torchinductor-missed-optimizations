@@ -1,0 +1,2 @@
+W1203 06:46:15.812000 4159379 torch/_inductor/debug.py:587] [0/0] model__0_inference_0 debug trace: /workspace/outputs/survey/variants/timm09-P/A/torchinductor/model__0_inference_0.0
+W1203 06:46:26.282000 4159379 torch/_inductor/debug.py:587] [1/0] model__1_inference_1 debug trace: /workspace/outputs/survey/variants/timm09-P/B/torchinductor/model__1_inference_1.1

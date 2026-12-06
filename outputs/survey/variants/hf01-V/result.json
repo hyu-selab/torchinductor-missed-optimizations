@@ -1,0 +1,510 @@
+{
+ "model": "hf01",
+ "kind": "V",
+ "names": [
+  "net.transformer.h.0.self_attention.query_key_value",
+  "net.transformer.h.0.self_attention.dense",
+  "net.transformer.h.0.mlp.dense_h_to_4h",
+  "net.transformer.h.0.mlp.dense_4h_to_h",
+  "net.transformer.h.1.self_attention.query_key_value",
+  "net.transformer.h.1.self_attention.dense",
+  "net.transformer.h.1.mlp.dense_h_to_4h",
+  "net.transformer.h.1.mlp.dense_4h_to_h",
+  "net.transformer.h.2.self_attention.query_key_value",
+  "net.transformer.h.2.self_attention.dense",
+  "net.transformer.h.2.mlp.dense_h_to_4h",
+  "net.transformer.h.2.mlp.dense_4h_to_h",
+  "net.transformer.h.3.self_attention.query_key_value",
+  "net.transformer.h.3.self_attention.dense",
+  "net.transformer.h.3.mlp.dense_h_to_4h",
+  "net.transformer.h.3.mlp.dense_4h_to_h",
+  "net.transformer.h.4.self_attention.query_key_value",
+  "net.transformer.h.4.self_attention.dense",
+  "net.transformer.h.4.mlp.dense_h_to_4h",
+  "net.transformer.h.4.mlp.dense_4h_to_h",
+  "net.transformer.h.5.self_attention.query_key_value",
+  "net.transformer.h.5.self_attention.dense",
+  "net.transformer.h.5.mlp.dense_h_to_4h",
+  "net.transformer.h.5.mlp.dense_4h_to_h",
+  "net.transformer.h.6.self_attention.query_key_value",
+  "net.transformer.h.6.self_attention.dense",
+  "net.transformer.h.6.mlp.dense_h_to_4h",
+  "net.transformer.h.6.mlp.dense_4h_to_h",
+  "net.transformer.h.7.self_attention.query_key_value",
+  "net.transformer.h.7.self_attention.dense",
+  "net.transformer.h.7.mlp.dense_h_to_4h",
+  "net.transformer.h.7.mlp.dense_4h_to_h",
+  "net.transformer.h.8.self_attention.query_key_value",
+  "net.transformer.h.8.self_attention.dense",
+  "net.transformer.h.8.mlp.dense_h_to_4h",
+  "net.transformer.h.8.mlp.dense_4h_to_h",
+  "net.transformer.h.9.self_attention.query_key_value",
+  "net.transformer.h.9.self_attention.dense",
+  "net.transformer.h.9.mlp.dense_h_to_4h",
+  "net.transformer.h.9.mlp.dense_4h_to_h",
+  "net.transformer.h.10.self_attention.query_key_value",
+  "net.transformer.h.10.self_attention.dense",
+  "net.transformer.h.10.mlp.dense_h_to_4h",
+  "net.transformer.h.10.mlp.dense_4h_to_h",
+  "net.transformer.h.11.self_attention.query_key_value",
+  "net.transformer.h.11.self_attention.dense",
+  "net.transformer.h.11.mlp.dense_h_to_4h",
+  "net.transformer.h.11.mlp.dense_4h_to_h",
+  "net.transformer.h.12.self_attention.query_key_value",
+  "net.transformer.h.12.self_attention.dense",
+  "net.transformer.h.12.mlp.dense_h_to_4h",
+  "net.transformer.h.12.mlp.dense_4h_to_h",
+  "net.transformer.h.13.self_attention.query_key_value",
+  "net.transformer.h.13.self_attention.dense",
+  "net.transformer.h.13.mlp.dense_h_to_4h",
+  "net.transformer.h.13.mlp.dense_4h_to_h",
+  "net.transformer.h.14.self_attention.query_key_value",
+  "net.transformer.h.14.self_attention.dense",
+  "net.transformer.h.14.mlp.dense_h_to_4h",
+  "net.transformer.h.14.mlp.dense_4h_to_h",
+  "net.transformer.h.15.self_attention.query_key_value",
+  "net.transformer.h.15.self_attention.dense",
+  "net.transformer.h.15.mlp.dense_h_to_4h",
+  "net.transformer.h.15.mlp.dense_4h_to_h",
+  "net.transformer.h.16.self_attention.query_key_value",
+  "net.transformer.h.16.self_attention.dense",
+  "net.transformer.h.16.mlp.dense_h_to_4h",
+  "net.transformer.h.16.mlp.dense_4h_to_h",
+  "net.transformer.h.17.self_attention.query_key_value",
+  "net.transformer.h.17.self_attention.dense",
+  "net.transformer.h.17.mlp.dense_h_to_4h",
+  "net.transformer.h.17.mlp.dense_4h_to_h",
+  "net.transformer.h.18.self_attention.query_key_value",
+  "net.transformer.h.18.self_attention.dense",
+  "net.transformer.h.18.mlp.dense_h_to_4h",
+  "net.transformer.h.18.mlp.dense_4h_to_h",
+  "net.transformer.h.19.self_attention.query_key_value",
+  "net.transformer.h.19.self_attention.dense",
+  "net.transformer.h.19.mlp.dense_h_to_4h",
+  "net.transformer.h.19.mlp.dense_4h_to_h",
+  "net.transformer.h.20.self_attention.query_key_value",
+  "net.transformer.h.20.self_attention.dense",
+  "net.transformer.h.20.mlp.dense_h_to_4h",
+  "net.transformer.h.20.mlp.dense_4h_to_h",
+  "net.transformer.h.21.self_attention.query_key_value",
+  "net.transformer.h.21.self_attention.dense",
+  "net.transformer.h.21.mlp.dense_h_to_4h",
+  "net.transformer.h.21.mlp.dense_4h_to_h",
+  "net.transformer.h.22.self_attention.query_key_value",
+  "net.transformer.h.22.self_attention.dense",
+  "net.transformer.h.22.mlp.dense_h_to_4h",
+  "net.transformer.h.22.mlp.dense_4h_to_h",
+  "net.transformer.h.23.self_attention.query_key_value",
+  "net.transformer.h.23.self_attention.dense",
+  "net.transformer.h.23.mlp.dense_h_to_4h",
+  "net.transformer.h.23.mlp.dense_4h_to_h"
+ ],
+ "registered": 96,
+ "compiles": [
+  {
+   "label": "A",
+   "elapsed": 12.219035727903247,
+   "graphs": 1,
+   "events": [],
+   "generated": 149,
+   "counts": {
+    "Q": 0,
+    "P": 0,
+    "V": 96
+   },
+   "ops": {
+    "embedding.default": 1,
+    "var_mean.correction": 49,
+    "sub.Tensor": 52,
+    "add.Tensor": 266,
+    "rsqrt.default": 49,
+    "mul.Tensor": 172,
+    "reshape.default": 268,
+    "mm.default": 97,
+    "unbind.int": 24,
+    "permute.default": 96,
+    "full.default": 5,
+    "torch.ops.prims.iota.default": 4,
+    "unsqueeze.default": 9,
+    "expand.default": 4,
+    "index.Tensor": 4,
+    "le.Tensor": 1,
+    "bitwise_and.Tensor": 2,
+    "slice.Tensor": 3,
+    "cat.default": 1,
+    "ne.Scalar": 1,
+    "cumsum.default": 1,
+    "eq.Tensor": 1,
+    "where.self": 2,
+    "lt.Scalar": 1,
+    "pow.Tensor_Tensor": 1,
+    "torch.ops.prims.convert_element_type.default": 2,
+    "view.default": 1,
+    "div.Tensor": 1,
+    "_scaled_dot_product_efficient_attention.default": 24,
+    "erf.default": 24
+   }
+  },
+  {
+   "label": "B",
+   "elapsed": 10.316578296013176,
+   "graphs": 1,
+   "events": [
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    }
+   ],
+   "generated": 77,
+   "counts": {
+    "Q": 0,
+    "P": 0,
+    "V": 0
+   },
+   "ops": {
+    "embedding.default": 1,
+    "var_mean.correction": 49,
+    "sub.Tensor": 52,
+    "add.Tensor": 242,
+    "rsqrt.default": 49,
+    "mul.Tensor": 172,
+    "reshape.default": 268,
+    "addmm.default": 24,
+    "unbind.int": 24,
+    "permute.default": 96,
+    "full.default": 5,
+    "torch.ops.prims.iota.default": 4,
+    "unsqueeze.default": 9,
+    "expand.default": 4,
+    "index.Tensor": 4,
+    "le.Tensor": 1,
+    "bitwise_and.Tensor": 2,
+    "slice.Tensor": 3,
+    "cat.default": 1,
+    "ne.Scalar": 1,
+    "cumsum.default": 1,
+    "eq.Tensor": 1,
+    "where.self": 2,
+    "lt.Scalar": 1,
+    "pow.Tensor_Tensor": 1,
+    "torch.ops.prims.convert_element_type.default": 2,
+    "view.default": 1,
+    "div.Tensor": 1,
+    "_scaled_dot_product_efficient_attention.default": 24,
+    "mm.default": 73,
+    "erf.default": 24
+   }
+  }
+ ],
+ "checks": [
+  {
+   "seed": 0,
+   "pair": "Ae-Be",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      32,
+      50304
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 0.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 0,
+     "n": 3219456
+    }
+   ]
+  },
+  {
+   "seed": 0,
+   "pair": "Ae-Ac",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      32,
+      50304
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 0.009090423583984375,
+     "outside": 149674,
+     "nonfinite": 0,
+     "bits": 3202377,
+     "n": 3219456
+    }
+   ]
+  },
+  {
+   "seed": 0,
+   "pair": "Ae-Bc",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      32,
+      50304
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 0.00908660888671875,
+     "outside": 149535,
+     "nonfinite": 0,
+     "bits": 3210399,
+     "n": 3219456
+    }
+   ]
+  },
+  {
+   "seed": 0,
+   "pair": "Ac-Bc",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      32,
+      50304
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 4.9591064453125e-05,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 2658408,
+     "n": 3219456
+    }
+   ]
+  },
+  {
+   "seed": 7,
+   "pair": "Ae-Be",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      32,
+      50304
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 0.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 0,
+     "n": 3219456
+    }
+   ]
+  },
+  {
+   "seed": 7,
+   "pair": "Ae-Ac",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      32,
+      50304
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 0.008152008056640625,
+     "outside": 90340,
+     "nonfinite": 0,
+     "bits": 3208223,
+     "n": 3219456
+    }
+   ]
+  },
+  {
+   "seed": 7,
+   "pair": "Ae-Bc",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      32,
+      50304
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 0.008152008056640625,
+     "outside": 89707,
+     "nonfinite": 0,
+     "bits": 3205322,
+     "n": 3219456
+    }
+   ]
+  },
+  {
+   "seed": 7,
+   "pair": "Ac-Bc",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      32,
+      50304
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 5.340576171875e-05,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 2759445,
+     "n": 3219456
+    }
+   ]
+  },
+  {
+   "seed": 37,
+   "pair": "Ae-Be",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      32,
+      50304
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 0.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 0,
+     "n": 3219456
+    }
+   ]
+  },
+  {
+   "seed": 37,
+   "pair": "Ae-Ac",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      32,
+      50304
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 0.010585784912109375,
+     "outside": 107599,
+     "nonfinite": 0,
+     "bits": 3198587,
+     "n": 3219456
+    }
+   ]
+  },
+  {
+   "seed": 37,
+   "pair": "Ae-Bc",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      32,
+      50304
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 0.010585784912109375,
+     "outside": 107680,
+     "nonfinite": 0,
+     "bits": 3208601,
+     "n": 3219456
+    }
+   ]
+  },
+  {
+   "seed": 37,
+   "pair": "Ac-Bc",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      32,
+      50304
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 3.814697265625e-05,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 2634341,
+     "n": 3219456
+    }
+   ]
+  }
+ ],
+ "state": "complete",
+ "gpu": "3",
+ "source": {
+  "FalconLinear": {
+   "original": "    def forward(self, input: torch.Tensor) -> torch.Tensor:\n        hidden_states = input @ self.weight.T\n        if self.bias is None:\n            return hidden_states\n        return hidden_states + self.bias\n",
+   "original_file": "/workspace/work/model/deps/transformers/models/falcon/modeling_falcon.py",
+   "line": 59,
+   "patch": "def separate(self,x):\n    flat=x.reshape(-1,x.shape[-1])\n    return (flat@self.weight.T+self.bias).reshape(*x.shape[:-1],self.weight.shape[0])\n"
+  }
+ },
+ "net_events": 24,
+ "l3": true,
+ "correct": false
+}

@@ -1,0 +1,11 @@
+--- torch/nn/modules/conv.py#Conv2d.forward:564
++++ timm10-P/Conv2d.py
+@@ -1,2 +1,6 @@
+-def forward(self, input: Tensor) -> Tensor:
+-    return self._conv_forward(input, self.weight, self.bias)
++def channel_sum(self,x):
++    # Only selected standard Conv2d on a 1x1 field with unit kernel and no padding.
++    v=x.flatten(1)
++    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)
++    if self.bias is not None:y=y+self.bias
++    return y[:,:,None,None]

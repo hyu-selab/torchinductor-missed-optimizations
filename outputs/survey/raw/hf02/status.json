@@ -1,0 +1,1534 @@
+{
+ "id": "hf02",
+ "lib": "hf",
+ "name": "google-t5/t5-small",
+ "kind": "encoder-decoder",
+ "freeze": true,
+ "start": 1796280062.0721457,
+ "device": "0",
+ "state": "complete",
+ "elapsed": 10.561049938201904,
+ "load_info": {
+  "missing_keys": "set()",
+  "unexpected_keys": "set()",
+  "mismatched_keys": "set()",
+  "error_msgs": []
+ },
+ "params": 60506624,
+ "input": [
+  2,
+  32
+ ],
+ "source": "/workspace/work/model/deps/transformers/models/t5/modeling_t5.py",
+ "model_class": "T5Model",
+ "sites": {
+  "P": [],
+  "Q": [],
+  "other": []
+ },
+ "first_s": 8.418512375093997,
+ "graphs": 1,
+ "kernels": 48,
+ "executed": true,
+ "baseline": [
+  {
+   "shape": [
+    2,
+    16,
+    512
+   ],
+   "dtype": "torch.float32",
+   "max_abs": 1.71661376953125e-05,
+   "outside": 0,
+   "nonfinite": 0,
+   "bits": 15558,
+   "n": 16384
+  }
+ ],
+ "scan": {
+  "counts": {
+   "Q": 0,
+   "P": 0,
+   "V": 30
+  },
+  "hits": [
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_3",
+     "view_12",
+     "add_5"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_11",
+       "permute_8"
+      ],
+      "shape": [
+       64,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:369 in forward, code: attn_output = self.o(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_3",
+       "[2, 32, 512]"
+      ],
+      "shape": [
+       2,
+       32,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:369 in forward, code: attn_output = self.o(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "embedding",
+       "view_12"
+      ],
+      "shape": [
+       2,
+       32,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:403 in forward, code: attention_output = hidden_states + self.dropout(attention_output)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_5",
+     "view_16",
+     "add_7"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_15",
+       "permute_10"
+      ],
+      "shape": [
+       64,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:94 in forward, code: hidden_states = self.wo(hidden_states)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_5",
+       "[2, 32, 512]"
+      ],
+      "shape": [
+       2,
+       32,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:94 in forward, code: hidden_states = self.wo(hidden_states)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_5",
+       "view_16"
+      ],
+      "shape": [
+       2,
+       32,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:141 in forward, code: hidden_states = hidden_states + self.dropout(forwarded_states)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_9",
+     "view_29",
+     "add_9"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_28",
+       "permute_18"
+      ],
+      "shape": [
+       64,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:369 in forward, code: attn_output = self.o(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_9",
+       "[2, 32, 512]"
+      ],
+      "shape": [
+       2,
+       32,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:369 in forward, code: attn_output = self.o(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_7",
+       "view_29"
+      ],
+      "shape": [
+       2,
+       32,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:403 in forward, code: attention_output = hidden_states + self.dropout(attention_output)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_11",
+     "view_33",
+     "add_11"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_32",
+       "permute_20"
+      ],
+      "shape": [
+       64,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:94 in forward, code: hidden_states = self.wo(hidden_states)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_11",
+       "[2, 32, 512]"
+      ],
+      "shape": [
+       2,
+       32,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:94 in forward, code: hidden_states = self.wo(hidden_states)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_9",
+       "view_33"
+      ],
+      "shape": [
+       2,
+       32,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:141 in forward, code: hidden_states = hidden_states + self.dropout(forwarded_states)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_15",
+     "view_46",
+     "add_13"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_45",
+       "permute_28"
+      ],
+      "shape": [
+       64,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:369 in forward, code: attn_output = self.o(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_15",
+       "[2, 32, 512]"
+      ],
+      "shape": [
+       2,
+       32,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:369 in forward, code: attn_output = self.o(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_11",
+       "view_46"
+      ],
+      "shape": [
+       2,
+       32,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:403 in forward, code: attention_output = hidden_states + self.dropout(attention_output)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_17",
+     "view_50",
+     "add_15"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_49",
+       "permute_30"
+      ],
+      "shape": [
+       64,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:94 in forward, code: hidden_states = self.wo(hidden_states)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_17",
+       "[2, 32, 512]"
+      ],
+      "shape": [
+       2,
+       32,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:94 in forward, code: hidden_states = self.wo(hidden_states)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_13",
+       "view_50"
+      ],
+      "shape": [
+       2,
+       32,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:141 in forward, code: hidden_states = hidden_states + self.dropout(forwarded_states)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_21",
+     "view_63",
+     "add_17"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_62",
+       "permute_38"
+      ],
+      "shape": [
+       64,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:369 in forward, code: attn_output = self.o(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_21",
+       "[2, 32, 512]"
+      ],
+      "shape": [
+       2,
+       32,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:369 in forward, code: attn_output = self.o(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_15",
+       "view_63"
+      ],
+      "shape": [
+       2,
+       32,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:403 in forward, code: attention_output = hidden_states + self.dropout(attention_output)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_23",
+     "view_67",
+     "add_19"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_66",
+       "permute_40"
+      ],
+      "shape": [
+       64,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:94 in forward, code: hidden_states = self.wo(hidden_states)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_23",
+       "[2, 32, 512]"
+      ],
+      "shape": [
+       2,
+       32,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:94 in forward, code: hidden_states = self.wo(hidden_states)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_17",
+       "view_67"
+      ],
+      "shape": [
+       2,
+       32,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:141 in forward, code: hidden_states = hidden_states + self.dropout(forwarded_states)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_27",
+     "view_80",
+     "add_21"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_79",
+       "permute_48"
+      ],
+      "shape": [
+       64,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:369 in forward, code: attn_output = self.o(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_27",
+       "[2, 32, 512]"
+      ],
+      "shape": [
+       2,
+       32,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:369 in forward, code: attn_output = self.o(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_19",
+       "view_80"
+      ],
+      "shape": [
+       2,
+       32,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:403 in forward, code: attention_output = hidden_states + self.dropout(attention_output)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_29",
+     "view_84",
+     "add_23"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_83",
+       "permute_50"
+      ],
+      "shape": [
+       64,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:94 in forward, code: hidden_states = self.wo(hidden_states)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_29",
+       "[2, 32, 512]"
+      ],
+      "shape": [
+       2,
+       32,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:94 in forward, code: hidden_states = self.wo(hidden_states)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_21",
+       "view_84"
+      ],
+      "shape": [
+       2,
+       32,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:141 in forward, code: hidden_states = hidden_states + self.dropout(forwarded_states)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_33",
+     "view_97",
+     "add_25"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_96",
+       "permute_58"
+      ],
+      "shape": [
+       64,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:369 in forward, code: attn_output = self.o(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_33",
+       "[2, 32, 512]"
+      ],
+      "shape": [
+       2,
+       32,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:369 in forward, code: attn_output = self.o(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_23",
+       "view_97"
+      ],
+      "shape": [
+       2,
+       32,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:403 in forward, code: attention_output = hidden_states + self.dropout(attention_output)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_35",
+     "view_101",
+     "add_27"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_100",
+       "permute_60"
+      ],
+      "shape": [
+       64,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:94 in forward, code: hidden_states = self.wo(hidden_states)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_35",
+       "[2, 32, 512]"
+      ],
+      "shape": [
+       2,
+       32,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:94 in forward, code: hidden_states = self.wo(hidden_states)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_25",
+       "view_101"
+      ],
+      "shape": [
+       2,
+       32,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:141 in forward, code: hidden_states = hidden_states + self.dropout(forwarded_states)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_39",
+     "view_115",
+     "add_33"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_114",
+       "permute_69"
+      ],
+      "shape": [
+       32,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:369 in forward, code: attn_output = self.o(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_39",
+       "[2, 16, 512]"
+      ],
+      "shape": [
+       2,
+       16,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:369 in forward, code: attn_output = self.o(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "embedding_2",
+       "view_115"
+      ],
+      "shape": [
+       2,
+       16,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:403 in forward, code: attention_output = hidden_states + self.dropout(attention_output)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_43",
+     "view_128",
+     "add_35"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_127",
+       "permute_77"
+      ],
+      "shape": [
+       32,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:369 in forward, code: attn_output = self.o(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_43",
+       "[2, 16, 512]"
+      ],
+      "shape": [
+       2,
+       16,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:369 in forward, code: attn_output = self.o(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_33",
+       "view_128"
+      ],
+      "shape": [
+       2,
+       16,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:435 in forward, code: layer_output = hidden_states + self.dropout(attention_output)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_45",
+     "view_132",
+     "add_37"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_131",
+       "permute_79"
+      ],
+      "shape": [
+       32,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:94 in forward, code: hidden_states = self.wo(hidden_states)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_45",
+       "[2, 16, 512]"
+      ],
+      "shape": [
+       2,
+       16,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:94 in forward, code: hidden_states = self.wo(hidden_states)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_35",
+       "view_132"
+      ],
+      "shape": [
+       2,
+       16,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:141 in forward, code: hidden_states = hidden_states + self.dropout(forwarded_states)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_49",
+     "view_146",
+     "add_39"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_145",
+       "permute_87"
+      ],
+      "shape": [
+       32,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:369 in forward, code: attn_output = self.o(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_49",
+       "[2, 16, 512]"
+      ],
+      "shape": [
+       2,
+       16,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:369 in forward, code: attn_output = self.o(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_37",
+       "view_146"
+      ],
+      "shape": [
+       2,
+       16,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:403 in forward, code: attention_output = hidden_states + self.dropout(attention_output)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_53",
+     "view_159",
+     "add_41"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_158",
+       "permute_95"
+      ],
+      "shape": [
+       32,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:369 in forward, code: attn_output = self.o(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_53",
+       "[2, 16, 512]"
+      ],
+      "shape": [
+       2,
+       16,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:369 in forward, code: attn_output = self.o(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_39",
+       "view_159"
+      ],
+      "shape": [
+       2,
+       16,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:435 in forward, code: layer_output = hidden_states + self.dropout(attention_output)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_55",
+     "view_163",
+     "add_43"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_162",
+       "permute_97"
+      ],
+      "shape": [
+       32,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:94 in forward, code: hidden_states = self.wo(hidden_states)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_55",
+       "[2, 16, 512]"
+      ],
+      "shape": [
+       2,
+       16,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:94 in forward, code: hidden_states = self.wo(hidden_states)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_41",
+       "view_163"
+      ],
+      "shape": [
+       2,
+       16,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:141 in forward, code: hidden_states = hidden_states + self.dropout(forwarded_states)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_59",
+     "view_177",
+     "add_45"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_176",
+       "permute_105"
+      ],
+      "shape": [
+       32,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:369 in forward, code: attn_output = self.o(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_59",
+       "[2, 16, 512]"
+      ],
+      "shape": [
+       2,
+       16,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:369 in forward, code: attn_output = self.o(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_43",
+       "view_177"
+      ],
+      "shape": [
+       2,
+       16,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:403 in forward, code: attention_output = hidden_states + self.dropout(attention_output)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_63",
+     "view_190",
+     "add_47"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_189",
+       "permute_113"
+      ],
+      "shape": [
+       32,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:369 in forward, code: attn_output = self.o(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_63",
+       "[2, 16, 512]"
+      ],
+      "shape": [
+       2,
+       16,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:369 in forward, code: attn_output = self.o(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_45",
+       "view_190"
+      ],
+      "shape": [
+       2,
+       16,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:435 in forward, code: layer_output = hidden_states + self.dropout(attention_output)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_65",
+     "view_194",
+     "add_49"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_193",
+       "permute_115"
+      ],
+      "shape": [
+       32,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:94 in forward, code: hidden_states = self.wo(hidden_states)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_65",
+       "[2, 16, 512]"
+      ],
+      "shape": [
+       2,
+       16,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:94 in forward, code: hidden_states = self.wo(hidden_states)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_47",
+       "view_194"
+      ],
+      "shape": [
+       2,
+       16,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:141 in forward, code: hidden_states = hidden_states + self.dropout(forwarded_states)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_69",
+     "view_208",
+     "add_51"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_207",
+       "permute_123"
+      ],
+      "shape": [
+       32,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:369 in forward, code: attn_output = self.o(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_69",
+       "[2, 16, 512]"
+      ],
+      "shape": [
+       2,
+       16,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:369 in forward, code: attn_output = self.o(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_49",
+       "view_208"
+      ],
+      "shape": [
+       2,
+       16,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:403 in forward, code: attention_output = hidden_states + self.dropout(attention_output)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_73",
+     "view_221",
+     "add_53"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_220",
+       "permute_131"
+      ],
+      "shape": [
+       32,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:369 in forward, code: attn_output = self.o(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_73",
+       "[2, 16, 512]"
+      ],
+      "shape": [
+       2,
+       16,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:369 in forward, code: attn_output = self.o(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_51",
+       "view_221"
+      ],
+      "shape": [
+       2,
+       16,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:435 in forward, code: layer_output = hidden_states + self.dropout(attention_output)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_75",
+     "view_225",
+     "add_55"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_224",
+       "permute_133"
+      ],
+      "shape": [
+       32,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:94 in forward, code: hidden_states = self.wo(hidden_states)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_75",
+       "[2, 16, 512]"
+      ],
+      "shape": [
+       2,
+       16,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:94 in forward, code: hidden_states = self.wo(hidden_states)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_53",
+       "view_225"
+      ],
+      "shape": [
+       2,
+       16,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:141 in forward, code: hidden_states = hidden_states + self.dropout(forwarded_states)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_79",
+     "view_239",
+     "add_57"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_238",
+       "permute_141"
+      ],
+      "shape": [
+       32,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:369 in forward, code: attn_output = self.o(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_79",
+       "[2, 16, 512]"
+      ],
+      "shape": [
+       2,
+       16,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:369 in forward, code: attn_output = self.o(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_55",
+       "view_239"
+      ],
+      "shape": [
+       2,
+       16,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:403 in forward, code: attention_output = hidden_states + self.dropout(attention_output)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_83",
+     "view_252",
+     "add_59"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_251",
+       "permute_149"
+      ],
+      "shape": [
+       32,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:369 in forward, code: attn_output = self.o(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_83",
+       "[2, 16, 512]"
+      ],
+      "shape": [
+       2,
+       16,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:369 in forward, code: attn_output = self.o(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_57",
+       "view_252"
+      ],
+      "shape": [
+       2,
+       16,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:435 in forward, code: layer_output = hidden_states + self.dropout(attention_output)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_85",
+     "view_256",
+     "add_61"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_255",
+       "permute_151"
+      ],
+      "shape": [
+       32,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:94 in forward, code: hidden_states = self.wo(hidden_states)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_85",
+       "[2, 16, 512]"
+      ],
+      "shape": [
+       2,
+       16,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:94 in forward, code: hidden_states = self.wo(hidden_states)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_59",
+       "view_256"
+      ],
+      "shape": [
+       2,
+       16,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:141 in forward, code: hidden_states = hidden_states + self.dropout(forwarded_states)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_89",
+     "view_270",
+     "add_63"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_269",
+       "permute_159"
+      ],
+      "shape": [
+       32,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:369 in forward, code: attn_output = self.o(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_89",
+       "[2, 16, 512]"
+      ],
+      "shape": [
+       2,
+       16,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:369 in forward, code: attn_output = self.o(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_61",
+       "view_270"
+      ],
+      "shape": [
+       2,
+       16,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:403 in forward, code: attention_output = hidden_states + self.dropout(attention_output)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_93",
+     "view_283",
+     "add_65"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_282",
+       "permute_167"
+      ],
+      "shape": [
+       32,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:369 in forward, code: attn_output = self.o(attn_output)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_93",
+       "[2, 16, 512]"
+      ],
+      "shape": [
+       2,
+       16,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:369 in forward, code: attn_output = self.o(attn_output)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_63",
+       "view_283"
+      ],
+      "shape": [
+       2,
+       16,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:435 in forward, code: layer_output = hidden_states + self.dropout(attention_output)"
+     }
+    ]
+   },
+   {
+    "kind": "V",
+    "nodes": [
+     "mm_95",
+     "view_287",
+     "add_67"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_286",
+       "permute_169"
+      ],
+      "shape": [
+       32,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:94 in forward, code: hidden_states = self.wo(hidden_states)"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm_95",
+       "[2, 16, 512]"
+      ],
+      "shape": [
+       2,
+       16,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:94 in forward, code: hidden_states = self.wo(hidden_states)"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "add_65",
+       "view_287"
+      ],
+      "shape": [
+       2,
+       16,
+       512
+      ],
+      "source": "transformers/models/t5/modeling_t5.py:141 in forward, code: hidden_states = hidden_states + self.dropout(forwarded_states)"
+     }
+    ]
+   }
+  ],
+  "op_counts": {
+   "embedding.default": 4,
+   "pow.Tensor_Scalar": 32,
+   "mean.dim": 32,
+   "add.Tensor": 65,
+   "rsqrt.default": 32,
+   "mul.Tensor": 67,
+   "reshape.default": 230,
+   "mm.default": 64,
+   "split_with_sizes.default": 16,
+   "permute.default": 74,
+   "torch.ops.prims.iota.default": 2,
+   "unsqueeze.default": 6,
+   "sub.Tensor": 2,
+   "gt.Scalar": 1,
+   "torch.ops.prims.convert_element_type.default": 5,
+   "abs.default": 1,
+   "lt.Scalar": 2,
+   "div.Tensor": 4,
+   "log.default": 2,
+   "full.default": 4,
+   "minimum.default": 3,
+   "where.self": 3,
+   "clone.default": 2,
+   "expand.default": 2,
+   "_scaled_dot_product_efficient_attention.default": 18,
+   "relu.default": 12,
+   "slice.Tensor": 1,
+   "ge.Tensor": 1,
+   "neg.default": 1
+  }
+ },
+ "graph_file": "torchinductor/model__0_inference_0.0/fx_graph_transformed.py",
+ "counts": {
+  "Q": 0,
+  "P": 0,
+  "V": 30
+ }
+}

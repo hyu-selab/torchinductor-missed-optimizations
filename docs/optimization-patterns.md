@@ -1,0 +1,29 @@
+# What counts as an additional optimization?
+
+The [detector](../outputs/survey/code/detect.py) parses assignments in the saved transformed FX graph. It uses the emitted operation names and static FP32 shape annotations. The [model code](../outputs/survey/code/models.py) maps selected sites to Python methods, and [variant.py](../outputs/survey/code/variant.py) records compiler events. Method selection includes explicit class and attribute names. This is a study of three specific forms. It does not implement a general inverse analysis or a synthesis engine.
+
+[Installed compiler excerpts](../outputs/survey/env/compiler.txt) include source hashes and line numbers. The [patch index](../outputs/survey/summary/source.csv) maps each concrete change to a class, file, original line, and unified diff. Diffs compare function bodies captured by inspection. The experiments bind methods on copies with shared parameters. Applying patches globally can change other sites. The [operation deltas](../outputs/survey/summary/fx_changes.csv) and [code generation table](../outputs/survey/summary/codegen.csv) locate the evidence.
+
+## Q · Concatenate two frozen projection weights
+
+Look for exactly two rank-two addmm siblings using the same activation node and two distinct weight arguments. The study counts Q only when freezing is enabled. Two linear layers can produce this form. In MobileBERT the query and key share a bottleneck activation. The rewrite flattens the leading dimensions and writes each projection as an explicit matrix product followed by its original bias and shape restoration. The user program still contains two matrix products.
+
+In freezing_patterns.py, check_concat_weights (lines 172–199) checks get_attr weights and matching dimensions except the last. The two-output matmul_fuse_pattern_two rule (248–269) requires a common input and distinct weight arguments. Its replacement concatenates weights along the output dimension, computes one mm, and splits the columns. A separate rule expects three addmm operations. The two original addmm nodes have a different root from the two-mm pattern. An increase in successful applications of the latter rule is the event of interest. The off control overrides its extra check.
+
+The [Q/P site audit](../outputs/survey/literature/pq-audit.csv) pairs 24 Q sites in hf00 with the rewritten projections. External mm plus addmm calls go from 316 to 292. The generated-kernel metric rises from 293 to 341. Splitting and applying bias can introduce costs. The original structural mismatch is inferred from the rule and graph. A log of every failed structural attempt is unavailable. Equal dimensions alone do not establish shared input or constant weights. A graph with an existing wider projection or three siblings may never match this detector.
+
+## P · Inline a channel product into a sum reduction
+
+The scan finds rank-four convolution inputs and outputs with spatial dimensions 1 × 1, unit stride and dilation, zero padding, no transposition, and one group. The FX scan does not independently read the weight's kernel size. Module selection checks standard ungrouped Conv2d layers including a 1 × 1 kernel. A general convolution cannot be replaced on this evidence alone.
+
+The original external convolution hides the channel product from the compiler's reduction lowering. The replacement computes the product of flattened activations and weights by broadcasting, sums the input channels, adds the optional bias, and restores the spatial axes. See kernel/conv.py at 450, lowering.py at 734, 7429, and 8077, and ir.py at 1253. The hook records the product at sum lowering, before it becomes an explicit buffer. The intervention realizes the product and marks it against fusion. The implementation path and memory behavior can both change.
+
+The audit traces 195 products across nine cases, with 186 reductions and nine small unrolled expressions. [Unrolling source](../outputs/survey/literature/pq-unroll-source.txt) and emitted code explain why counting reduction nodes alone misses sites. The event is an inlining opportunity confirmed with code evidence. It is not a named rejected matcher callback, a measured count of eliminated GPU launches, or proof about temporary storage inside the original library. Other spatial layouts and other graph spellings fall outside this detector.
+
+## V · Recombine a matrix product and addition into addmm
+
+Look for mm feeding view or reshape of rank at least three, used on either side of add.Tensor. The direct add(mm, input) or add(input, mm) pattern cannot cross that intervening operation. The original rewrite moves a compatible vector bias before shape restoration. The two exploratory residual rewrites flatten both operands consistently, add in two dimensions, and restore the original shape. Multiple consumers can make this unsafe.
+
+In post_grad.py, is_valid_addmm_fusion (2212 onward) checks preservation flags, tensor metadata, expandability, and dtypes, then consults should_prefer_unfused_addmm (2082 onward). Two entries in pass_patterns[2] call the addmm handler (2262). The hook counts completed handler calls. The off intervention blocks both operand orders. It is graph-wide. A smaller count of surviving signatures can coexist with unchanged handler counts.
+
+The [V audit](../outputs/survey/literature/v-audit.csv) records 253 paths, 250 paired sites, and 151 new addmm sites. The unmapped Swin case, the mapped EdgeNeXt case with no new event, and Falcon's failed numerical gate illustrate distinct outcomes. Some paths represent residuals or other non-bias arithmetic. Other reshape spellings, different ranks, and aliases can evade the syntactic scan. Individual failed guards were not traced across the entire panel. In the separate Falcon QKV pilot the original addition was actually tested in both directions and failed structurally before the guard.

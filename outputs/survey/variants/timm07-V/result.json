@@ -1,0 +1,361 @@
+{
+ "model": "timm07",
+ "kind": "V",
+ "names": [
+  "net.stages.1.blocks.1.xca.proj",
+  "net.stages.2.blocks.5.xca.proj",
+  "net.stages.3.blocks.1.xca.proj"
+ ],
+ "registered": 3,
+ "compiles": [
+  {
+   "label": "A",
+   "elapsed": 7.394281701883301,
+   "graphs": 1,
+   "events": [],
+   "generated": 77,
+   "counts": {
+    "Q": 0,
+    "P": 0,
+    "V": 3
+   },
+   "ops": {
+    "convolution.default": 20,
+    "permute.default": 76,
+    "clone.default": 1,
+    "var_mean.correction": 20,
+    "sub.Tensor": 26,
+    "add.Tensor": 102,
+    "rsqrt.default": 20,
+    "mul.Tensor": 113,
+    "reshape.default": 94,
+    "mm.default": 27,
+    "erf.default": 12,
+    "split.Tensor": 3,
+    "full.default": 2,
+    "torch.ops.prims.device_put.default": 1,
+    "torch.ops.prims.convert_element_type.default": 6,
+    "cat.default": 6,
+    "torch.ops.prims.iota.default": 3,
+    "view.default": 2,
+    "expand.default": 20,
+    "slice.Tensor": 6,
+    "div.Tensor": 14,
+    "unsqueeze.default": 6,
+    "div.Tensor_mode": 1,
+    "pow.Scalar": 1,
+    "sin.default": 2,
+    "cos.default": 2,
+    "addmm.default": 4,
+    "unbind.int": 3,
+    "pow.Tensor_Scalar": 12,
+    "sum.dim_IntList": 9,
+    "clamp_min.default": 6,
+    "bmm.default": 6,
+    "eq.Tensor": 3,
+    "abs.default": 3,
+    "ne.Scalar": 3,
+    "logical_not.default": 6,
+    "any.dims": 3,
+    "ge.Scalar": 3,
+    "scalar_tensor.default": 3,
+    "neg.default": 3,
+    "where.self": 6,
+    "amax.default": 6,
+    "exp.default": 3,
+    "mean.dim": 1,
+    "as_strided.default": 1
+   }
+  },
+  {
+   "label": "B",
+   "elapsed": 5.6092747170478106,
+   "graphs": 1,
+   "events": [],
+   "generated": 77,
+   "counts": {
+    "Q": 0,
+    "P": 0,
+    "V": 0
+   },
+   "ops": {
+    "convolution.default": 20,
+    "permute.default": 76,
+    "clone.default": 1,
+    "var_mean.correction": 20,
+    "sub.Tensor": 26,
+    "add.Tensor": 102,
+    "rsqrt.default": 20,
+    "mul.Tensor": 113,
+    "reshape.default": 94,
+    "mm.default": 27,
+    "erf.default": 12,
+    "split.Tensor": 3,
+    "full.default": 2,
+    "torch.ops.prims.device_put.default": 1,
+    "torch.ops.prims.convert_element_type.default": 6,
+    "cat.default": 6,
+    "torch.ops.prims.iota.default": 3,
+    "view.default": 2,
+    "expand.default": 20,
+    "slice.Tensor": 6,
+    "div.Tensor": 14,
+    "unsqueeze.default": 6,
+    "div.Tensor_mode": 1,
+    "pow.Scalar": 1,
+    "sin.default": 2,
+    "cos.default": 2,
+    "addmm.default": 4,
+    "unbind.int": 3,
+    "pow.Tensor_Scalar": 12,
+    "sum.dim_IntList": 9,
+    "clamp_min.default": 6,
+    "bmm.default": 6,
+    "eq.Tensor": 3,
+    "abs.default": 3,
+    "ne.Scalar": 3,
+    "logical_not.default": 6,
+    "any.dims": 3,
+    "ge.Scalar": 3,
+    "scalar_tensor.default": 3,
+    "neg.default": 3,
+    "where.self": 6,
+    "amax.default": 6,
+    "exp.default": 3,
+    "mean.dim": 1,
+    "as_strided.default": 1
+   }
+  }
+ ],
+ "checks": [
+  {
+   "seed": 0,
+   "pair": "Ae-Be",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 0.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 0,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 0,
+   "pair": "Ae-Ac",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 4.231929779052734e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 957,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 0,
+   "pair": "Ae-Bc",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 4.231929779052734e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 957,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 0,
+   "pair": "Ac-Bc",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 0.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 0,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 7,
+   "pair": "Ae-Be",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 0.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 0,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 7,
+   "pair": "Ae-Ac",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 4.5299530029296875e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 962,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 7,
+   "pair": "Ae-Bc",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 4.5299530029296875e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 962,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 7,
+   "pair": "Ac-Bc",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 0.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 0,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 37,
+   "pair": "Ae-Be",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 0.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 0,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 37,
+   "pair": "Ae-Ac",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 5.245208740234375e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 955,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 37,
+   "pair": "Ae-Bc",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 5.245208740234375e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 955,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 37,
+   "pair": "Ac-Bc",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 0.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 0,
+     "n": 1000
+    }
+   ]
+  }
+ ],
+ "state": "complete",
+ "gpu": "1",
+ "source": {
+  "Linear": {
+   "original": "    def forward(self, input: Tensor) -> Tensor:\n        \"\"\"\n        Runs the forward pass.\n        \"\"\"\n        return F.linear(input, self.weight, self.bias)\n",
+   "original_file": "/workspace/work/venv/lib/python3.14/site-packages/torch/nn/modules/linear.py",
+   "line": 130,
+   "patch": "def separate(self,x):\n    flat=x.reshape(-1,x.shape[-1])\n    return (flat@self.weight.T+self.bias).reshape(*x.shape[:-1],self.weight.shape[0])\n"
+  }
+ },
+ "net_events": 0,
+ "l3": false,
+ "correct": true
+}

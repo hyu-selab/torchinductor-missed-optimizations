@@ -1,0 +1,11 @@
+﻿id,arm,direction,Q,P,V,inline_sum,step_s,loss,grads,finite,log
+tv00,Ac,backward,0,0,0,21,31.758523036027327,6.642636299133301,174,True,train/tv00/Ac/torchinductor/model__0_backward_3.1/fx_graph_transformed.py
+tv00,Ac,forward,0,16,0,0,31.758523036027327,6.642636299133301,174,True,train/tv00/Ac/torchinductor/model__0_forward_1.0/fx_graph_transformed.py
+tv00,Bc,backward,0,0,0,29,27.55619118991308,6.642635822296143,174,True,train/tv00/Bc/torchinductor/model__1_backward_7.3/fx_graph_transformed.py
+tv00,Bc,forward,0,0,0,16,27.55619118991308,6.642635822296143,174,True,train/tv00/Bc/torchinductor/model__1_forward_5.2/fx_graph_transformed.py
+tv01,Ac,backward,0,0,0,12,13.541010346030816,7.410531520843506,62,True,train/tv01/Ac/torchinductor/model__0_backward_3.1/fx_graph_transformed.py
+tv01,Ac,forward,0,0,0,0,13.541010346030816,7.410531520843506,62,True,train/tv01/Ac/torchinductor/model__0_forward_1.0/fx_graph_transformed.py
+hf04,Ac,backward,0,0,8,10,10.681781677994877,0.40803948044776917,37,True,train-retry/hf04/Ac/torchinductor/model__0_backward_3.1/fx_graph_transformed.py
+hf04,Ac,forward,0,0,0,0,10.681781677994877,0.40803948044776917,37,True,train-retry/hf04/Ac/torchinductor/model__0_forward_1.0/fx_graph_transformed.py
+hf11,Ac,backward,0,0,0,24,8.305927878944203,17.04248809814453,76,True,train/hf11/Ac/torchinductor/model__0_backward_3.1/fx_graph_transformed.py
+hf11,Ac,forward,0,0,0,0,8.305927878944203,17.04248809814453,76,True,train/hf11/Ac/torchinductor/model__0_forward_1.0/fx_graph_transformed.py

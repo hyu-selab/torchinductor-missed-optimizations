@@ -1,0 +1,8 @@
+[transformers] [1mMarianModel LOAD REPORT[0m from: work/survey/weights/hf09
+Key               | Status     |  | 
+------------------+------------+--+-
+final_logits_bias | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+W1203 06:43:48.518000 4155825 torch/_inductor/debug.py:587] [0/0] model__0_inference_0 debug trace: /workspace/outputs/survey/raw/hf09/torchinductor/model__0_inference_0.0

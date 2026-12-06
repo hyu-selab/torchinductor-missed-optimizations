@@ -1,0 +1,710 @@
+{
+ "model": "tv04",
+ "kind": "P",
+ "names": [
+  "net.trunk_output.block1.block1-0.f.se.fc1",
+  "net.trunk_output.block1.block1-0.f.se.fc2",
+  "net.trunk_output.block2.block2-0.f.se.fc1",
+  "net.trunk_output.block2.block2-0.f.se.fc2",
+  "net.trunk_output.block2.block2-1.f.se.fc1",
+  "net.trunk_output.block2.block2-1.f.se.fc2",
+  "net.trunk_output.block2.block2-2.f.se.fc1",
+  "net.trunk_output.block2.block2-2.f.se.fc2",
+  "net.trunk_output.block3.block3-0.f.se.fc1",
+  "net.trunk_output.block3.block3-0.f.se.fc2",
+  "net.trunk_output.block3.block3-1.f.se.fc1",
+  "net.trunk_output.block3.block3-1.f.se.fc2",
+  "net.trunk_output.block3.block3-2.f.se.fc1",
+  "net.trunk_output.block3.block3-2.f.se.fc2",
+  "net.trunk_output.block3.block3-3.f.se.fc1",
+  "net.trunk_output.block3.block3-3.f.se.fc2",
+  "net.trunk_output.block3.block3-4.f.se.fc1",
+  "net.trunk_output.block3.block3-4.f.se.fc2",
+  "net.trunk_output.block3.block3-5.f.se.fc1",
+  "net.trunk_output.block3.block3-5.f.se.fc2",
+  "net.trunk_output.block4.block4-0.f.se.fc1",
+  "net.trunk_output.block4.block4-0.f.se.fc2",
+  "net.trunk_output.block4.block4-1.f.se.fc1",
+  "net.trunk_output.block4.block4-1.f.se.fc2",
+  "net.trunk_output.block4.block4-2.f.se.fc1",
+  "net.trunk_output.block4.block4-2.f.se.fc2",
+  "net.trunk_output.block4.block4-3.f.se.fc1",
+  "net.trunk_output.block4.block4-3.f.se.fc2",
+  "net.trunk_output.block4.block4-4.f.se.fc1",
+  "net.trunk_output.block4.block4-4.f.se.fc2",
+  "net.trunk_output.block4.block4-5.f.se.fc1",
+  "net.trunk_output.block4.block4-5.f.se.fc2"
+ ],
+ "registered": 32,
+ "compiles": [
+  {
+   "label": "A",
+   "elapsed": 7.206007355125621,
+   "graphs": 1,
+   "events": [],
+   "generated": 118,
+   "counts": {
+    "Q": 0,
+    "P": 32,
+    "V": 0
+   },
+   "ops": {
+    "convolution.default": 85,
+    "unsqueeze.default": 424,
+    "sub.Tensor": 53,
+    "add.Tensor": 122,
+    "rsqrt.default": 53,
+    "mul.Tensor": 122,
+    "relu.default": 65,
+    "mean.dim": 17,
+    "sigmoid.default": 16,
+    "reshape.default": 1,
+    "permute.default": 1,
+    "addmm.default": 1
+   }
+  },
+  {
+   "label": "B",
+   "elapsed": 8.453076743055135,
+   "graphs": 1,
+   "events": [
+    {
+     "node": "sum_1",
+     "source": "sted-by-the-user-pytorch/work/vision-follow/deps/torchvision/ops/misc.py\", line 260, in forward\n    scale = self._scale(input)\n  File \"/workspace/work/vision-follow/deps/torchvision/ops/misc.py\", line 254, in _scale\n    scale = self.fc1(scale)\n  File \"/workspace/outputs/survey/code/models.py\", line 84, in channel_sum\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n",
+     "product": "mul_8",
+     "ir": "Pointwise",
+     "after": "Pointwise",
+     "shape": [
+      "1",
+      "8",
+      "48"
+     ]
+    },
+    {
+     "node": "sum_2",
+     "source": "sted-by-the-user-pytorch/work/vision-follow/deps/torchvision/ops/misc.py\", line 260, in forward\n    scale = self._scale(input)\n  File \"/workspace/work/vision-follow/deps/torchvision/ops/misc.py\", line 256, in _scale\n    scale = self.fc2(scale)\n  File \"/workspace/outputs/survey/code/models.py\", line 84, in channel_sum\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n",
+     "product": "mul_9",
+     "ir": "Pointwise",
+     "after": "Pointwise",
+     "shape": [
+      "1",
+      "48",
+      "8"
+     ]
+    },
+    {
+     "node": "sum_3",
+     "source": "sted-by-the-user-pytorch/work/vision-follow/deps/torchvision/ops/misc.py\", line 260, in forward\n    scale = self._scale(input)\n  File \"/workspace/work/vision-follow/deps/torchvision/ops/misc.py\", line 254, in _scale\n    scale = self.fc1(scale)\n  File \"/workspace/outputs/survey/code/models.py\", line 84, in channel_sum\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n",
+     "product": "mul_19",
+     "ir": "Pointwise",
+     "after": "Pointwise",
+     "shape": [
+      "1",
+      "12",
+      "104"
+     ]
+    },
+    {
+     "node": "sum_4",
+     "source": "sted-by-the-user-pytorch/work/vision-follow/deps/torchvision/ops/misc.py\", line 260, in forward\n    scale = self._scale(input)\n  File \"/workspace/work/vision-follow/deps/torchvision/ops/misc.py\", line 256, in _scale\n    scale = self.fc2(scale)\n  File \"/workspace/outputs/survey/code/models.py\", line 84, in channel_sum\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n",
+     "product": "mul_20",
+     "ir": "Pointwise",
+     "after": "Pointwise",
+     "shape": [
+      "1",
+      "104",
+      "12"
+     ]
+    },
+    {
+     "node": "sum_5",
+     "source": "sted-by-the-user-pytorch/work/vision-follow/deps/torchvision/ops/misc.py\", line 260, in forward\n    scale = self._scale(input)\n  File \"/workspace/work/vision-follow/deps/torchvision/ops/misc.py\", line 254, in _scale\n    scale = self.fc1(scale)\n  File \"/workspace/outputs/survey/code/models.py\", line 84, in channel_sum\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n",
+     "product": "mul_28",
+     "ir": "Pointwise",
+     "after": "Pointwise",
+     "shape": [
+      "1",
+      "26",
+      "104"
+     ]
+    },
+    {
+     "node": "sum_6",
+     "source": "sted-by-the-user-pytorch/work/vision-follow/deps/torchvision/ops/misc.py\", line 260, in forward\n    scale = self._scale(input)\n  File \"/workspace/work/vision-follow/deps/torchvision/ops/misc.py\", line 256, in _scale\n    scale = self.fc2(scale)\n  File \"/workspace/outputs/survey/code/models.py\", line 84, in channel_sum\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n",
+     "product": "mul_29",
+     "ir": "Pointwise",
+     "after": "Pointwise",
+     "shape": [
+      "1",
+      "104",
+      "26"
+     ]
+    },
+    {
+     "node": "sum_7",
+     "source": "sted-by-the-user-pytorch/work/vision-follow/deps/torchvision/ops/misc.py\", line 260, in forward\n    scale = self._scale(input)\n  File \"/workspace/work/vision-follow/deps/torchvision/ops/misc.py\", line 254, in _scale\n    scale = self.fc1(scale)\n  File \"/workspace/outputs/survey/code/models.py\", line 84, in channel_sum\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n",
+     "product": "mul_37",
+     "ir": "Pointwise",
+     "after": "Pointwise",
+     "shape": [
+      "1",
+      "26",
+      "104"
+     ]
+    },
+    {
+     "node": "sum_8",
+     "source": "sted-by-the-user-pytorch/work/vision-follow/deps/torchvision/ops/misc.py\", line 260, in forward\n    scale = self._scale(input)\n  File \"/workspace/work/vision-follow/deps/torchvision/ops/misc.py\", line 256, in _scale\n    scale = self.fc2(scale)\n  File \"/workspace/outputs/survey/code/models.py\", line 84, in channel_sum\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n",
+     "product": "mul_38",
+     "ir": "Pointwise",
+     "after": "Pointwise",
+     "shape": [
+      "1",
+      "104",
+      "26"
+     ]
+    },
+    {
+     "node": "sum_9",
+     "source": "sted-by-the-user-pytorch/work/vision-follow/deps/torchvision/ops/misc.py\", line 260, in forward\n    scale = self._scale(input)\n  File \"/workspace/work/vision-follow/deps/torchvision/ops/misc.py\", line 254, in _scale\n    scale = self.fc1(scale)\n  File \"/workspace/outputs/survey/code/models.py\", line 84, in channel_sum\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n",
+     "product": "mul_48",
+     "ir": "Pointwise",
+     "after": "Pointwise",
+     "shape": [
+      "1",
+      "26",
+      "208"
+     ]
+    },
+    {
+     "node": "sum_10",
+     "source": "sted-by-the-user-pytorch/work/vision-follow/deps/torchvision/ops/misc.py\", line 260, in forward\n    scale = self._scale(input)\n  File \"/workspace/work/vision-follow/deps/torchvision/ops/misc.py\", line 256, in _scale\n    scale = self.fc2(scale)\n  File \"/workspace/outputs/survey/code/models.py\", line 84, in channel_sum\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n",
+     "product": "mul_49",
+     "ir": "Pointwise",
+     "after": "Pointwise",
+     "shape": [
+      "1",
+      "208",
+      "26"
+     ]
+    },
+    {
+     "node": "sum_11",
+     "source": "sted-by-the-user-pytorch/work/vision-follow/deps/torchvision/ops/misc.py\", line 260, in forward\n    scale = self._scale(input)\n  File \"/workspace/work/vision-follow/deps/torchvision/ops/misc.py\", line 254, in _scale\n    scale = self.fc1(scale)\n  File \"/workspace/outputs/survey/code/models.py\", line 84, in channel_sum\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n",
+     "product": "mul_57",
+     "ir": "Pointwise",
+     "after": "Pointwise",
+     "shape": [
+      "1",
+      "52",
+      "208"
+     ]
+    },
+    {
+     "node": "sum_12",
+     "source": "sted-by-the-user-pytorch/work/vision-follow/deps/torchvision/ops/misc.py\", line 260, in forward\n    scale = self._scale(input)\n  File \"/workspace/work/vision-follow/deps/torchvision/ops/misc.py\", line 256, in _scale\n    scale = self.fc2(scale)\n  File \"/workspace/outputs/survey/code/models.py\", line 84, in channel_sum\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n",
+     "product": "mul_58",
+     "ir": "Pointwise",
+     "after": "Pointwise",
+     "shape": [
+      "1",
+      "208",
+      "52"
+     ]
+    },
+    {
+     "node": "sum_13",
+     "source": "sted-by-the-user-pytorch/work/vision-follow/deps/torchvision/ops/misc.py\", line 260, in forward\n    scale = self._scale(input)\n  File \"/workspace/work/vision-follow/deps/torchvision/ops/misc.py\", line 254, in _scale\n    scale = self.fc1(scale)\n  File \"/workspace/outputs/survey/code/models.py\", line 84, in channel_sum\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n",
+     "product": "mul_66",
+     "ir": "Pointwise",
+     "after": "Pointwise",
+     "shape": [
+      "1",
+      "52",
+      "208"
+     ]
+    },
+    {
+     "node": "sum_14",
+     "source": "sted-by-the-user-pytorch/work/vision-follow/deps/torchvision/ops/misc.py\", line 260, in forward\n    scale = self._scale(input)\n  File \"/workspace/work/vision-follow/deps/torchvision/ops/misc.py\", line 256, in _scale\n    scale = self.fc2(scale)\n  File \"/workspace/outputs/survey/code/models.py\", line 84, in channel_sum\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n",
+     "product": "mul_67",
+     "ir": "Pointwise",
+     "after": "Pointwise",
+     "shape": [
+      "1",
+      "208",
+      "52"
+     ]
+    },
+    {
+     "node": "sum_15",
+     "source": "sted-by-the-user-pytorch/work/vision-follow/deps/torchvision/ops/misc.py\", line 260, in forward\n    scale = self._scale(input)\n  File \"/workspace/work/vision-follow/deps/torchvision/ops/misc.py\", line 254, in _scale\n    scale = self.fc1(scale)\n  File \"/workspace/outputs/survey/code/models.py\", line 84, in channel_sum\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n",
+     "product": "mul_75",
+     "ir": "Pointwise",
+     "after": "Pointwise",
+     "shape": [
+      "1",
+      "52",
+      "208"
+     ]
+    },
+    {
+     "node": "sum_16",
+     "source": "sted-by-the-user-pytorch/work/vision-follow/deps/torchvision/ops/misc.py\", line 260, in forward\n    scale = self._scale(input)\n  File \"/workspace/work/vision-follow/deps/torchvision/ops/misc.py\", line 256, in _scale\n    scale = self.fc2(scale)\n  File \"/workspace/outputs/survey/code/models.py\", line 84, in channel_sum\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n",
+     "product": "mul_76",
+     "ir": "Pointwise",
+     "after": "Pointwise",
+     "shape": [
+      "1",
+      "208",
+      "52"
+     ]
+    },
+    {
+     "node": "sum_17",
+     "source": "sted-by-the-user-pytorch/work/vision-follow/deps/torchvision/ops/misc.py\", line 260, in forward\n    scale = self._scale(input)\n  File \"/workspace/work/vision-follow/deps/torchvision/ops/misc.py\", line 254, in _scale\n    scale = self.fc1(scale)\n  File \"/workspace/outputs/survey/code/models.py\", line 84, in channel_sum\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n",
+     "product": "mul_84",
+     "ir": "Pointwise",
+     "after": "Pointwise",
+     "shape": [
+      "1",
+      "52",
+      "208"
+     ]
+    },
+    {
+     "node": "sum_18",
+     "source": "sted-by-the-user-pytorch/work/vision-follow/deps/torchvision/ops/misc.py\", line 260, in forward\n    scale = self._scale(input)\n  File \"/workspace/work/vision-follow/deps/torchvision/ops/misc.py\", line 256, in _scale\n    scale = self.fc2(scale)\n  File \"/workspace/outputs/survey/code/models.py\", line 84, in channel_sum\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n",
+     "product": "mul_85",
+     "ir": "Pointwise",
+     "after": "Pointwise",
+     "shape": [
+      "1",
+      "208",
+      "52"
+     ]
+    },
+    {
+     "node": "sum_19",
+     "source": "sted-by-the-user-pytorch/work/vision-follow/deps/torchvision/ops/misc.py\", line 260, in forward\n    scale = self._scale(input)\n  File \"/workspace/work/vision-follow/deps/torchvision/ops/misc.py\", line 254, in _scale\n    scale = self.fc1(scale)\n  File \"/workspace/outputs/survey/code/models.py\", line 84, in channel_sum\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n",
+     "product": "mul_93",
+     "ir": "Pointwise",
+     "after": "Pointwise",
+     "shape": [
+      "1",
+      "52",
+      "208"
+     ]
+    },
+    {
+     "node": "sum_20",
+     "source": "sted-by-the-user-pytorch/work/vision-follow/deps/torchvision/ops/misc.py\", line 260, in forward\n    scale = self._scale(input)\n  File \"/workspace/work/vision-follow/deps/torchvision/ops/misc.py\", line 256, in _scale\n    scale = self.fc2(scale)\n  File \"/workspace/outputs/survey/code/models.py\", line 84, in channel_sum\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n",
+     "product": "mul_94",
+     "ir": "Pointwise",
+     "after": "Pointwise",
+     "shape": [
+      "1",
+      "208",
+      "52"
+     ]
+    },
+    {
+     "node": "sum_21",
+     "source": "sted-by-the-user-pytorch/work/vision-follow/deps/torchvision/ops/misc.py\", line 260, in forward\n    scale = self._scale(input)\n  File \"/workspace/work/vision-follow/deps/torchvision/ops/misc.py\", line 254, in _scale\n    scale = self.fc1(scale)\n  File \"/workspace/outputs/survey/code/models.py\", line 84, in channel_sum\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n",
+     "product": "mul_104",
+     "ir": "Pointwise",
+     "after": "Pointwise",
+     "shape": [
+      "1",
+      "52",
+      "440"
+     ]
+    },
+    {
+     "node": "sum_22",
+     "source": "sted-by-the-user-pytorch/work/vision-follow/deps/torchvision/ops/misc.py\", line 260, in forward\n    scale = self._scale(input)\n  File \"/workspace/work/vision-follow/deps/torchvision/ops/misc.py\", line 256, in _scale\n    scale = self.fc2(scale)\n  File \"/workspace/outputs/survey/code/models.py\", line 84, in channel_sum\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n",
+     "product": "mul_105",
+     "ir": "Pointwise",
+     "after": "Pointwise",
+     "shape": [
+      "1",
+      "440",
+      "52"
+     ]
+    },
+    {
+     "node": "sum_23",
+     "source": "sted-by-the-user-pytorch/work/vision-follow/deps/torchvision/ops/misc.py\", line 260, in forward\n    scale = self._scale(input)\n  File \"/workspace/work/vision-follow/deps/torchvision/ops/misc.py\", line 254, in _scale\n    scale = self.fc1(scale)\n  File \"/workspace/outputs/survey/code/models.py\", line 84, in channel_sum\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n",
+     "product": "mul_113",
+     "ir": "Pointwise",
+     "after": "Pointwise",
+     "shape": [
+      "1",
+      "110",
+      "440"
+     ]
+    },
+    {
+     "node": "sum_24",
+     "source": "sted-by-the-user-pytorch/work/vision-follow/deps/torchvision/ops/misc.py\", line 260, in forward\n    scale = self._scale(input)\n  File \"/workspace/work/vision-follow/deps/torchvision/ops/misc.py\", line 256, in _scale\n    scale = self.fc2(scale)\n  File \"/workspace/outputs/survey/code/models.py\", line 84, in channel_sum\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n",
+     "product": "mul_114",
+     "ir": "Pointwise",
+     "after": "Pointwise",
+     "shape": [
+      "1",
+      "440",
+      "110"
+     ]
+    },
+    {
+     "node": "sum_25",
+     "source": "sted-by-the-user-pytorch/work/vision-follow/deps/torchvision/ops/misc.py\", line 260, in forward\n    scale = self._scale(input)\n  File \"/workspace/work/vision-follow/deps/torchvision/ops/misc.py\", line 254, in _scale\n    scale = self.fc1(scale)\n  File \"/workspace/outputs/survey/code/models.py\", line 84, in channel_sum\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n",
+     "product": "mul_122",
+     "ir": "Pointwise",
+     "after": "Pointwise",
+     "shape": [
+      "1",
+      "110",
+      "440"
+     ]
+    },
+    {
+     "node": "sum_26",
+     "source": "sted-by-the-user-pytorch/work/vision-follow/deps/torchvision/ops/misc.py\", line 260, in forward\n    scale = self._scale(input)\n  File \"/workspace/work/vision-follow/deps/torchvision/ops/misc.py\", line 256, in _scale\n    scale = self.fc2(scale)\n  File \"/workspace/outputs/survey/code/models.py\", line 84, in channel_sum\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n",
+     "product": "mul_123",
+     "ir": "Pointwise",
+     "after": "Pointwise",
+     "shape": [
+      "1",
+      "440",
+      "110"
+     ]
+    },
+    {
+     "node": "sum_27",
+     "source": "sted-by-the-user-pytorch/work/vision-follow/deps/torchvision/ops/misc.py\", line 260, in forward\n    scale = self._scale(input)\n  File \"/workspace/work/vision-follow/deps/torchvision/ops/misc.py\", line 254, in _scale\n    scale = self.fc1(scale)\n  File \"/workspace/outputs/survey/code/models.py\", line 84, in channel_sum\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n",
+     "product": "mul_131",
+     "ir": "Pointwise",
+     "after": "Pointwise",
+     "shape": [
+      "1",
+      "110",
+      "440"
+     ]
+    },
+    {
+     "node": "sum_28",
+     "source": "sted-by-the-user-pytorch/work/vision-follow/deps/torchvision/ops/misc.py\", line 260, in forward\n    scale = self._scale(input)\n  File \"/workspace/work/vision-follow/deps/torchvision/ops/misc.py\", line 256, in _scale\n    scale = self.fc2(scale)\n  File \"/workspace/outputs/survey/code/models.py\", line 84, in channel_sum\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n",
+     "product": "mul_132",
+     "ir": "Pointwise",
+     "after": "Pointwise",
+     "shape": [
+      "1",
+      "440",
+      "110"
+     ]
+    },
+    {
+     "node": "sum_29",
+     "source": "sted-by-the-user-pytorch/work/vision-follow/deps/torchvision/ops/misc.py\", line 260, in forward\n    scale = self._scale(input)\n  File \"/workspace/work/vision-follow/deps/torchvision/ops/misc.py\", line 254, in _scale\n    scale = self.fc1(scale)\n  File \"/workspace/outputs/survey/code/models.py\", line 84, in channel_sum\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n",
+     "product": "mul_140",
+     "ir": "Pointwise",
+     "after": "Pointwise",
+     "shape": [
+      "1",
+      "110",
+      "440"
+     ]
+    },
+    {
+     "node": "sum_30",
+     "source": "sted-by-the-user-pytorch/work/vision-follow/deps/torchvision/ops/misc.py\", line 260, in forward\n    scale = self._scale(input)\n  File \"/workspace/work/vision-follow/deps/torchvision/ops/misc.py\", line 256, in _scale\n    scale = self.fc2(scale)\n  File \"/workspace/outputs/survey/code/models.py\", line 84, in channel_sum\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n",
+     "product": "mul_141",
+     "ir": "Pointwise",
+     "after": "Pointwise",
+     "shape": [
+      "1",
+      "440",
+      "110"
+     ]
+    },
+    {
+     "node": "sum_31",
+     "source": "sted-by-the-user-pytorch/work/vision-follow/deps/torchvision/ops/misc.py\", line 260, in forward\n    scale = self._scale(input)\n  File \"/workspace/work/vision-follow/deps/torchvision/ops/misc.py\", line 254, in _scale\n    scale = self.fc1(scale)\n  File \"/workspace/outputs/survey/code/models.py\", line 84, in channel_sum\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n",
+     "product": "mul_149",
+     "ir": "Pointwise",
+     "after": "Pointwise",
+     "shape": [
+      "1",
+      "110",
+      "440"
+     ]
+    },
+    {
+     "node": "sum_32",
+     "source": "sted-by-the-user-pytorch/work/vision-follow/deps/torchvision/ops/misc.py\", line 260, in forward\n    scale = self._scale(input)\n  File \"/workspace/work/vision-follow/deps/torchvision/ops/misc.py\", line 256, in _scale\n    scale = self.fc2(scale)\n  File \"/workspace/outputs/survey/code/models.py\", line 84, in channel_sum\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n",
+     "product": "mul_150",
+     "ir": "Pointwise",
+     "after": "Pointwise",
+     "shape": [
+      "1",
+      "440",
+      "110"
+     ]
+    }
+   ],
+   "generated": 134,
+   "counts": {
+    "Q": 0,
+    "P": 0,
+    "V": 0
+   },
+   "ops": {
+    "convolution.default": 53,
+    "unsqueeze.default": 520,
+    "sub.Tensor": 53,
+    "add.Tensor": 154,
+    "rsqrt.default": 53,
+    "mul.Tensor": 154,
+    "relu.default": 65,
+    "mean.dim": 17,
+    "reshape.default": 65,
+    "sum.dim_IntList": 32,
+    "sigmoid.default": 16,
+    "permute.default": 1,
+    "addmm.default": 1
+   }
+  }
+ ],
+ "checks": [
+  {
+   "seed": 0,
+   "pair": "Ae-Be",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 1.8775463104248047e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 947,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 0,
+   "pair": "Ae-Ac",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 3.0994415283203125e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 970,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 0,
+   "pair": "Ae-Bc",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 2.0265579223632812e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 957,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 0,
+   "pair": "Ac-Bc",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 2.5033950805664062e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 961,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 7,
+   "pair": "Ae-Be",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 2.6226043701171875e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 935,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 7,
+   "pair": "Ae-Ac",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 3.4570693969726562e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 945,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 7,
+   "pair": "Ae-Bc",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 2.86102294921875e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 920,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 7,
+   "pair": "Ac-Bc",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 1.6689300537109375e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 926,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 37,
+   "pair": "Ae-Be",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 3.2782554626464844e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 955,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 37,
+   "pair": "Ae-Ac",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 3.7550926208496094e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 965,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 37,
+   "pair": "Ae-Bc",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 2.9802322387695312e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 949,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 37,
+   "pair": "Ac-Bc",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 2.5033950805664062e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 933,
+     "n": 1000
+    }
+   ]
+  }
+ ],
+ "state": "complete",
+ "gpu": "0",
+ "source": {
+  "Conv2d": {
+   "original": "    def forward(self, input: Tensor) -> Tensor:\n        return self._conv_forward(input, self.weight, self.bias)\n",
+   "original_file": "/workspace/work/venv/lib/python3.14/site-packages/torch/nn/modules/conv.py",
+   "line": 564,
+   "patch": "def channel_sum(self,x):\n    # Only selected standard Conv2d on a 1x1 field with unit kernel and no padding.\n    v=x.flatten(1)\n    y=(v[:,None,:]*self.weight.flatten(1)).sum(dim=-1)\n    if self.bias is not None:y=y+self.bias\n    return y[:,:,None,None]\n"
+  }
+ },
+ "net_events": 32,
+ "l3": true,
+ "correct": true
+}

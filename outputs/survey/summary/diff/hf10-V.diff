@@ -1,0 +1,16 @@
+--- transformers/models/llama/modeling_llama.py#LlamaDecoderLayer.forward:285
++++ hf10-V/LlamaDecoderLayer.py
+@@ -21,11 +21,11 @@
+         position_embeddings=position_embeddings,
+         **kwargs,
+     )
+-    hidden_states = residual + hidden_states
++    hidden_states = (residual.flatten(0,1) + hidden_states.flatten(0,1)).reshape_as(residual)
+ 
+     # Fully Connected
+     residual = hidden_states
+     hidden_states = self.post_attention_layernorm(hidden_states)
+     hidden_states = self.mlp(hidden_states)
+-    hidden_states = residual + hidden_states
++    hidden_states = (residual.flatten(0,1) + hidden_states.flatten(0,1)).reshape_as(residual)
+     return hidden_states

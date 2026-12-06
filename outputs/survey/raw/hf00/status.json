@@ -1,0 +1,1087 @@
+{
+ "id": "hf00",
+ "lib": "hf",
+ "name": "google/mobilebert-uncased",
+ "kind": "encoder",
+ "freeze": true,
+ "start": 1796279982.762368,
+ "device": "2",
+ "state": "complete",
+ "elapsed": 22.99793815612793,
+ "load_info": {
+  "missing_keys": "set()",
+  "unexpected_keys": "set()",
+  "mismatched_keys": "set()",
+  "error_msgs": []
+ },
+ "params": 36597564,
+ "input": [
+  2,
+  32
+ ],
+ "source": "/workspace/work/model/deps/transformers/models/mobilebert/modeling_mobilebert.py",
+ "model_class": "MobileBertForPreTraining",
+ "sites": {
+  "P": [],
+  "Q": [
+   [
+    "net.mobilebert.encoder.layer.0.attention.self.query",
+    "net.mobilebert.encoder.layer.0.attention.self.key"
+   ],
+   [
+    "net.mobilebert.encoder.layer.1.attention.self.query",
+    "net.mobilebert.encoder.layer.1.attention.self.key"
+   ],
+   [
+    "net.mobilebert.encoder.layer.2.attention.self.query",
+    "net.mobilebert.encoder.layer.2.attention.self.key"
+   ],
+   [
+    "net.mobilebert.encoder.layer.3.attention.self.query",
+    "net.mobilebert.encoder.layer.3.attention.self.key"
+   ],
+   [
+    "net.mobilebert.encoder.layer.4.attention.self.query",
+    "net.mobilebert.encoder.layer.4.attention.self.key"
+   ],
+   [
+    "net.mobilebert.encoder.layer.5.attention.self.query",
+    "net.mobilebert.encoder.layer.5.attention.self.key"
+   ],
+   [
+    "net.mobilebert.encoder.layer.6.attention.self.query",
+    "net.mobilebert.encoder.layer.6.attention.self.key"
+   ],
+   [
+    "net.mobilebert.encoder.layer.7.attention.self.query",
+    "net.mobilebert.encoder.layer.7.attention.self.key"
+   ],
+   [
+    "net.mobilebert.encoder.layer.8.attention.self.query",
+    "net.mobilebert.encoder.layer.8.attention.self.key"
+   ],
+   [
+    "net.mobilebert.encoder.layer.9.attention.self.query",
+    "net.mobilebert.encoder.layer.9.attention.self.key"
+   ],
+   [
+    "net.mobilebert.encoder.layer.10.attention.self.query",
+    "net.mobilebert.encoder.layer.10.attention.self.key"
+   ],
+   [
+    "net.mobilebert.encoder.layer.11.attention.self.query",
+    "net.mobilebert.encoder.layer.11.attention.self.key"
+   ],
+   [
+    "net.mobilebert.encoder.layer.12.attention.self.query",
+    "net.mobilebert.encoder.layer.12.attention.self.key"
+   ],
+   [
+    "net.mobilebert.encoder.layer.13.attention.self.query",
+    "net.mobilebert.encoder.layer.13.attention.self.key"
+   ],
+   [
+    "net.mobilebert.encoder.layer.14.attention.self.query",
+    "net.mobilebert.encoder.layer.14.attention.self.key"
+   ],
+   [
+    "net.mobilebert.encoder.layer.15.attention.self.query",
+    "net.mobilebert.encoder.layer.15.attention.self.key"
+   ],
+   [
+    "net.mobilebert.encoder.layer.16.attention.self.query",
+    "net.mobilebert.encoder.layer.16.attention.self.key"
+   ],
+   [
+    "net.mobilebert.encoder.layer.17.attention.self.query",
+    "net.mobilebert.encoder.layer.17.attention.self.key"
+   ],
+   [
+    "net.mobilebert.encoder.layer.18.attention.self.query",
+    "net.mobilebert.encoder.layer.18.attention.self.key"
+   ],
+   [
+    "net.mobilebert.encoder.layer.19.attention.self.query",
+    "net.mobilebert.encoder.layer.19.attention.self.key"
+   ],
+   [
+    "net.mobilebert.encoder.layer.20.attention.self.query",
+    "net.mobilebert.encoder.layer.20.attention.self.key"
+   ],
+   [
+    "net.mobilebert.encoder.layer.21.attention.self.query",
+    "net.mobilebert.encoder.layer.21.attention.self.key"
+   ],
+   [
+    "net.mobilebert.encoder.layer.22.attention.self.query",
+    "net.mobilebert.encoder.layer.22.attention.self.key"
+   ],
+   [
+    "net.mobilebert.encoder.layer.23.attention.self.query",
+    "net.mobilebert.encoder.layer.23.attention.self.key"
+   ]
+  ],
+  "other": []
+ },
+ "first_s": 20.91821168200113,
+ "graphs": 1,
+ "kernels": 293,
+ "executed": true,
+ "baseline": [
+  {
+   "shape": [
+    2,
+    32,
+    30522
+   ],
+   "dtype": "torch.float32",
+   "max_abs": 5.0902366638183594e-05,
+   "outside": 0,
+   "nonfinite": 0,
+   "bits": 1886308,
+   "n": 1953408
+  },
+  {
+   "shape": [
+    2,
+    2
+   ],
+   "dtype": "torch.float32",
+   "max_abs": 160.0,
+   "outside": 0,
+   "nonfinite": 0,
+   "bits": 4,
+   "n": 4
+  }
+ ],
+ "scan": {
+  "counts": {
+   "Q": 24,
+   "P": 0,
+   "V": 1
+  },
+  "hits": [
+   {
+    "kind": "V",
+    "nodes": [
+     "mm",
+     "view_845",
+     "add_343"
+    ],
+    "detail": [
+     {
+      "op": "mm.default",
+      "args": [
+       "view_844",
+       "cat_1"
+      ],
+      "shape": [
+       64,
+       30522
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:505 in forward, code: hidden_states = hidden_states.matmul(torch.cat([self.decoder.weight.t(), self.dense.weight], dim=0))"
+     },
+     {
+      "op": "reshape.default",
+      "args": [
+       "mm",
+       "[2, 32, 30522]"
+      ],
+      "shape": [
+       2,
+       32,
+       30522
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:505 in forward, code: hidden_states = hidden_states.matmul(torch.cat([self.decoder.weight.t(), self.dense.weight], dim=0))"
+     },
+     {
+      "op": "add.Tensor",
+      "args": [
+       "view_845",
+       "arg1116_1"
+      ],
+      "shape": [
+       2,
+       32,
+       30522
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:506 in forward, code: hidden_states += self.decoder.bias"
+     }
+    ]
+   },
+   {
+    "kind": "Q",
+    "nodes": [
+     "addmm_3",
+     "addmm_4"
+    ],
+    "detail": [
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg16_1",
+       "view_6",
+       "permute_3"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+     },
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg18_1",
+       "view_6",
+       "permute_5"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "Q",
+    "nodes": [
+     "addmm_18",
+     "addmm_19"
+    ],
+    "detail": [
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg62_1",
+       "view_41",
+       "permute_22"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+     },
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg64_1",
+       "view_41",
+       "permute_24"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "Q",
+    "nodes": [
+     "addmm_33",
+     "addmm_34"
+    ],
+    "detail": [
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg108_1",
+       "view_76",
+       "permute_41"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+     },
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg110_1",
+       "view_76",
+       "permute_43"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "Q",
+    "nodes": [
+     "addmm_48",
+     "addmm_49"
+    ],
+    "detail": [
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg154_1",
+       "view_111",
+       "permute_60"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+     },
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg156_1",
+       "view_111",
+       "permute_62"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "Q",
+    "nodes": [
+     "addmm_63",
+     "addmm_64"
+    ],
+    "detail": [
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg200_1",
+       "view_146",
+       "permute_79"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+     },
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg202_1",
+       "view_146",
+       "permute_81"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "Q",
+    "nodes": [
+     "addmm_78",
+     "addmm_79"
+    ],
+    "detail": [
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg246_1",
+       "view_181",
+       "permute_98"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+     },
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg248_1",
+       "view_181",
+       "permute_100"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "Q",
+    "nodes": [
+     "addmm_93",
+     "addmm_94"
+    ],
+    "detail": [
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg292_1",
+       "view_216",
+       "permute_117"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+     },
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg294_1",
+       "view_216",
+       "permute_119"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "Q",
+    "nodes": [
+     "addmm_108",
+     "addmm_109"
+    ],
+    "detail": [
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg338_1",
+       "view_251",
+       "permute_136"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+     },
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg340_1",
+       "view_251",
+       "permute_138"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "Q",
+    "nodes": [
+     "addmm_123",
+     "addmm_124"
+    ],
+    "detail": [
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg384_1",
+       "view_286",
+       "permute_155"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+     },
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg386_1",
+       "view_286",
+       "permute_157"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "Q",
+    "nodes": [
+     "addmm_138",
+     "addmm_139"
+    ],
+    "detail": [
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg430_1",
+       "view_321",
+       "permute_174"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+     },
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg432_1",
+       "view_321",
+       "permute_176"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "Q",
+    "nodes": [
+     "addmm_153",
+     "addmm_154"
+    ],
+    "detail": [
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg476_1",
+       "view_356",
+       "permute_193"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+     },
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg478_1",
+       "view_356",
+       "permute_195"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "Q",
+    "nodes": [
+     "addmm_168",
+     "addmm_169"
+    ],
+    "detail": [
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg522_1",
+       "view_391",
+       "permute_212"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+     },
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg524_1",
+       "view_391",
+       "permute_214"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "Q",
+    "nodes": [
+     "addmm_183",
+     "addmm_184"
+    ],
+    "detail": [
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg568_1",
+       "view_426",
+       "permute_231"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+     },
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg570_1",
+       "view_426",
+       "permute_233"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "Q",
+    "nodes": [
+     "addmm_198",
+     "addmm_199"
+    ],
+    "detail": [
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg614_1",
+       "view_461",
+       "permute_250"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+     },
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg616_1",
+       "view_461",
+       "permute_252"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "Q",
+    "nodes": [
+     "addmm_213",
+     "addmm_214"
+    ],
+    "detail": [
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg660_1",
+       "view_496",
+       "permute_269"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+     },
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg662_1",
+       "view_496",
+       "permute_271"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "Q",
+    "nodes": [
+     "addmm_228",
+     "addmm_229"
+    ],
+    "detail": [
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg706_1",
+       "view_531",
+       "permute_288"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+     },
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg708_1",
+       "view_531",
+       "permute_290"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "Q",
+    "nodes": [
+     "addmm_243",
+     "addmm_244"
+    ],
+    "detail": [
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg752_1",
+       "view_566",
+       "permute_307"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+     },
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg754_1",
+       "view_566",
+       "permute_309"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "Q",
+    "nodes": [
+     "addmm_258",
+     "addmm_259"
+    ],
+    "detail": [
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg798_1",
+       "view_601",
+       "permute_326"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+     },
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg800_1",
+       "view_601",
+       "permute_328"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "Q",
+    "nodes": [
+     "addmm_273",
+     "addmm_274"
+    ],
+    "detail": [
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg844_1",
+       "view_636",
+       "permute_345"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+     },
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg846_1",
+       "view_636",
+       "permute_347"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "Q",
+    "nodes": [
+     "addmm_288",
+     "addmm_289"
+    ],
+    "detail": [
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg890_1",
+       "view_671",
+       "permute_364"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+     },
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg892_1",
+       "view_671",
+       "permute_366"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "Q",
+    "nodes": [
+     "addmm_303",
+     "addmm_304"
+    ],
+    "detail": [
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg936_1",
+       "view_706",
+       "permute_383"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+     },
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg938_1",
+       "view_706",
+       "permute_385"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "Q",
+    "nodes": [
+     "addmm_318",
+     "addmm_319"
+    ],
+    "detail": [
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg982_1",
+       "view_741",
+       "permute_402"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+     },
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg984_1",
+       "view_741",
+       "permute_404"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "Q",
+    "nodes": [
+     "addmm_333",
+     "addmm_334"
+    ],
+    "detail": [
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg1028_1",
+       "view_776",
+       "permute_421"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+     },
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg1030_1",
+       "view_776",
+       "permute_423"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+     }
+    ]
+   },
+   {
+    "kind": "Q",
+    "nodes": [
+     "addmm_348",
+     "addmm_349"
+    ],
+    "detail": [
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg1074_1",
+       "view_811",
+       "permute_440"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+     },
+     {
+      "op": "addmm.default",
+      "args": [
+       "arg1076_1",
+       "view_811",
+       "permute_442"
+      ],
+      "shape": [
+       64,
+       128
+      ],
+      "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+     }
+    ]
+   }
+  ],
+  "op_counts": {
+   "embedding.default": 2,
+   "slice.Tensor": 2,
+   "constant_pad_nd.default": 2,
+   "cat.default": 1,
+   "reshape.default": 750,
+   "mm.default": 243,
+   "add.Tensor": 584,
+   "full.default": 5,
+   "mul.Tensor": 195,
+   "addmm.default": 73,
+   "split_with_sizes.default": 24,
+   "permute.default": 96,
+   "torch.ops.prims.iota.default": 2,
+   "unsqueeze.default": 7,
+   "ge.Scalar": 1,
+   "bitwise_and.Tensor": 2,
+   "index.Tensor": 1,
+   "expand.default": 2,
+   "where.self": 1,
+   "_scaled_dot_product_efficient_attention.default": 24,
+   "relu.default": 97,
+   "var_mean.correction": 1,
+   "sub.Tensor": 1,
+   "rsqrt.default": 1,
+   "select.int": 1
+  }
+ },
+ "graph_file": "torchinductor/model__0_inference_0.0/fx_graph_transformed.py",
+ "counts": {
+  "Q": 24,
+  "P": 0,
+  "V": 1
+ }
+}

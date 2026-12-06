@@ -1,0 +1,4 @@
+W1203 06:45:22.062000 4158028 torch/_inductor/debug.py:587] [0/0] model__0_inference_0 debug trace: /workspace/outputs/survey/variants/tv04-P/A/torchinductor/model__0_inference_0.0
+W1203 06:45:29.594000 4158028 torch/_inductor/debug.py:587] [1/0] model__1_inference_1 debug trace: /workspace/outputs/survey/variants/tv04-P/B/torchinductor/model__1_inference_1.1
+W1203 06:45:36.693000 4158028 torch/_inductor/debug.py:587] [0/1] model__2_inference_2 debug trace: /workspace/outputs/survey/variants/tv04-P/B/torchinductor/model__2_inference_2.2
+W1203 06:45:44.274000 4158028 torch/_inductor/debug.py:587] [1/1] model__3_inference_3 debug trace: /workspace/outputs/survey/variants/tv04-P/B/torchinductor/model__3_inference_3.3

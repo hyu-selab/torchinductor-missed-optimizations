@@ -1,0 +1,74 @@
+{
+ "id": "tv15",
+ "lib": "tv",
+ "name": "googlenet",
+ "kind": "CNN",
+ "freeze": false,
+ "start": 1796280235.4270928,
+ "device": "3",
+ "state": "complete",
+ "elapsed": 11.898797988891602,
+ "load_info": {},
+ "params": 6624904,
+ "input": [
+  1,
+  3,
+  224,
+  224
+ ],
+ "source": "/workspace/work/vision-follow/deps/torchvision/models/googlenet.py",
+ "model_class": "GoogLeNet",
+ "sites": {
+  "P": [],
+  "Q": [],
+  "other": []
+ },
+ "first_s": 10.833660463104025,
+ "graphs": 1,
+ "kernels": 64,
+ "executed": true,
+ "baseline": [
+  {
+   "shape": [
+    1,
+    1000
+   ],
+   "dtype": "torch.float32",
+   "max_abs": 8.225440979003906e-06,
+   "outside": 0,
+   "nonfinite": 0,
+   "bits": 981,
+   "n": 1000
+  }
+ ],
+ "scan": {
+  "counts": {
+   "Q": 0,
+   "P": 0,
+   "V": 0
+  },
+  "hits": [],
+  "op_counts": {
+   "select.int": 3,
+   "unsqueeze.default": 459,
+   "mul.Tensor": 117,
+   "add.Tensor": 117,
+   "cat.default": 10,
+   "convolution.default": 57,
+   "sub.Tensor": 57,
+   "rsqrt.default": 57,
+   "relu.default": 57,
+   "torch.ops.prims._low_memory_max_pool_with_offsets.default": 13,
+   "mean.dim": 1,
+   "reshape.default": 1,
+   "permute.default": 1,
+   "addmm.default": 1
+  }
+ },
+ "graph_file": "torchinductor/model__0_inference_0.0/fx_graph_transformed.py",
+ "counts": {
+  "Q": 0,
+  "P": 0,
+  "V": 0
+ }
+}

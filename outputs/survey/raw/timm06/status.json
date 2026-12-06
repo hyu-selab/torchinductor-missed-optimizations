@@ -1,0 +1,88 @@
+{
+ "id": "timm06",
+ "lib": "timm",
+ "name": "efficientformerv2_s0.snap_dist_in1k",
+ "kind": "ViT/hybrid",
+ "freeze": false,
+ "start": 1796280127.4712462,
+ "device": "3",
+ "state": "complete",
+ "elapsed": 14.081478118896484,
+ "load_info": {},
+ "params": 3600256,
+ "input": [
+  1,
+  3,
+  224,
+  224
+ ],
+ "source": "/workspace/work/survey/deps/timm/models/efficientformer_v2.py",
+ "model_class": "EfficientFormerV2",
+ "sites": {
+  "P": [],
+  "Q": [
+   [
+    "net.head",
+    "net.head_dist"
+   ]
+  ],
+  "other": []
+ },
+ "first_s": 12.72249953309074,
+ "graphs": 1,
+ "kernels": 100,
+ "executed": true,
+ "baseline": [
+  {
+   "shape": [
+    1,
+    1000
+   ],
+   "dtype": "torch.float32",
+   "max_abs": 2.9802322387695312e-05,
+   "outside": 0,
+   "nonfinite": 0,
+   "bits": 996,
+   "n": 1000
+  }
+ ],
+ "scan": {
+  "counts": {
+   "Q": 0,
+   "P": 0,
+   "V": 0
+  },
+  "hits": [],
+  "op_counts": {
+   "convolution.default": 83,
+   "unsqueeze.default": 600,
+   "sub.Tensor": 94,
+   "add.Tensor": 232,
+   "rsqrt.default": 75,
+   "mul.Tensor": 288,
+   "erf.default": 35,
+   "reshape.default": 70,
+   "permute.default": 22,
+   "expand.default": 20,
+   "bmm.default": 10,
+   "torch.ops.prims.prepare_softmax_online.default": 5,
+   "exp.default": 5,
+   "div.Tensor": 6,
+   "clone.default": 5,
+   "torch.ops.prims.iota.default": 4,
+   "torch.ops.prims.convert_element_type.default": 8,
+   "clamp_min.default": 8,
+   "clamp_max.default": 8,
+   "_unsafe_index.Tensor": 8,
+   "avg_pool2d.default": 1,
+   "mean.dim": 1,
+   "mm.default": 2
+  }
+ },
+ "graph_file": "torchinductor/model__0_inference_0.0/fx_graph_transformed.py",
+ "counts": {
+  "Q": 0,
+  "P": 0,
+  "V": 0
+ }
+}

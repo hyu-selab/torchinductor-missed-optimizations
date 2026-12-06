@@ -1,0 +1,7 @@
+{
+ "k": "hf04",
+ "arms": {},
+ "comparisons": {},
+ "state": "failed",
+ "error": "KeyError('sites')"
+}

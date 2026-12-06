@@ -1,0 +1,74 @@
+{
+ "id": "tv16",
+ "lib": "tv",
+ "name": "convnext_tiny",
+ "kind": "CNN",
+ "freeze": false,
+ "start": 1796280243.0304635,
+ "device": "0",
+ "state": "complete",
+ "elapsed": 8.05924940109253,
+ "load_info": {},
+ "params": 28589128,
+ "input": [
+  1,
+  3,
+  224,
+  224
+ ],
+ "source": "/workspace/work/vision-follow/deps/torchvision/models/convnext.py",
+ "model_class": "ConvNeXt",
+ "sites": {
+  "P": [],
+  "Q": [],
+  "other": []
+ },
+ "first_s": 6.661004907917231,
+ "graphs": 1,
+ "kernels": 63,
+ "executed": true,
+ "baseline": [
+  {
+   "shape": [
+    1,
+    1000
+   ],
+   "dtype": "torch.float32",
+   "max_abs": 2.1457672119140625e-06,
+   "outside": 0,
+   "nonfinite": 0,
+   "bits": 944,
+   "n": 1000
+  }
+ ],
+ "scan": {
+  "counts": {
+   "Q": 0,
+   "P": 0,
+   "V": 0
+  },
+  "hits": [],
+  "op_counts": {
+   "convolution.default": 22,
+   "permute.default": 83,
+   "clone.default": 1,
+   "var_mean.correction": 23,
+   "sub.Tensor": 23,
+   "add.Tensor": 118,
+   "rsqrt.default": 23,
+   "mul.Tensor": 118,
+   "reshape.default": 73,
+   "mm.default": 36,
+   "erf.default": 18,
+   "mean.dim": 1,
+   "as_strided.default": 1,
+   "addmm.default": 1
+  }
+ },
+ "graph_file": "torchinductor/model__0_inference_0.0/fx_graph_transformed.py",
+ "counts": {
+  "Q": 0,
+  "P": 0,
+  "V": 0
+ }
+}

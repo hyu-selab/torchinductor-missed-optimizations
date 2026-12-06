@@ -1,0 +1,595 @@
+{
+ "model": "hf00",
+ "kind": "Q",
+ "names": [
+  "net.mobilebert.encoder.layer.0.attention.self.query",
+  "net.mobilebert.encoder.layer.0.attention.self.key",
+  "net.mobilebert.encoder.layer.1.attention.self.query",
+  "net.mobilebert.encoder.layer.1.attention.self.key",
+  "net.mobilebert.encoder.layer.2.attention.self.query",
+  "net.mobilebert.encoder.layer.2.attention.self.key",
+  "net.mobilebert.encoder.layer.3.attention.self.query",
+  "net.mobilebert.encoder.layer.3.attention.self.key",
+  "net.mobilebert.encoder.layer.4.attention.self.query",
+  "net.mobilebert.encoder.layer.4.attention.self.key",
+  "net.mobilebert.encoder.layer.5.attention.self.query",
+  "net.mobilebert.encoder.layer.5.attention.self.key",
+  "net.mobilebert.encoder.layer.6.attention.self.query",
+  "net.mobilebert.encoder.layer.6.attention.self.key",
+  "net.mobilebert.encoder.layer.7.attention.self.query",
+  "net.mobilebert.encoder.layer.7.attention.self.key",
+  "net.mobilebert.encoder.layer.8.attention.self.query",
+  "net.mobilebert.encoder.layer.8.attention.self.key",
+  "net.mobilebert.encoder.layer.9.attention.self.query",
+  "net.mobilebert.encoder.layer.9.attention.self.key",
+  "net.mobilebert.encoder.layer.10.attention.self.query",
+  "net.mobilebert.encoder.layer.10.attention.self.key",
+  "net.mobilebert.encoder.layer.11.attention.self.query",
+  "net.mobilebert.encoder.layer.11.attention.self.key",
+  "net.mobilebert.encoder.layer.12.attention.self.query",
+  "net.mobilebert.encoder.layer.12.attention.self.key",
+  "net.mobilebert.encoder.layer.13.attention.self.query",
+  "net.mobilebert.encoder.layer.13.attention.self.key",
+  "net.mobilebert.encoder.layer.14.attention.self.query",
+  "net.mobilebert.encoder.layer.14.attention.self.key",
+  "net.mobilebert.encoder.layer.15.attention.self.query",
+  "net.mobilebert.encoder.layer.15.attention.self.key",
+  "net.mobilebert.encoder.layer.16.attention.self.query",
+  "net.mobilebert.encoder.layer.16.attention.self.key",
+  "net.mobilebert.encoder.layer.17.attention.self.query",
+  "net.mobilebert.encoder.layer.17.attention.self.key",
+  "net.mobilebert.encoder.layer.18.attention.self.query",
+  "net.mobilebert.encoder.layer.18.attention.self.key",
+  "net.mobilebert.encoder.layer.19.attention.self.query",
+  "net.mobilebert.encoder.layer.19.attention.self.key",
+  "net.mobilebert.encoder.layer.20.attention.self.query",
+  "net.mobilebert.encoder.layer.20.attention.self.key",
+  "net.mobilebert.encoder.layer.21.attention.self.query",
+  "net.mobilebert.encoder.layer.21.attention.self.key",
+  "net.mobilebert.encoder.layer.22.attention.self.query",
+  "net.mobilebert.encoder.layer.22.attention.self.key",
+  "net.mobilebert.encoder.layer.23.attention.self.query",
+  "net.mobilebert.encoder.layer.23.attention.self.key"
+ ],
+ "registered": 24,
+ "compiles": [
+  {
+   "label": "A",
+   "elapsed": 20.941005842993036,
+   "graphs": 1,
+   "events": [],
+   "generated": 293,
+   "counts": {
+    "Q": 24,
+    "P": 0,
+    "V": 1
+   },
+   "ops": {
+    "embedding.default": 2,
+    "slice.Tensor": 2,
+    "constant_pad_nd.default": 2,
+    "cat.default": 1,
+    "reshape.default": 750,
+    "mm.default": 243,
+    "add.Tensor": 584,
+    "full.default": 5,
+    "mul.Tensor": 195,
+    "addmm.default": 73,
+    "split_with_sizes.default": 24,
+    "permute.default": 96,
+    "torch.ops.prims.iota.default": 2,
+    "unsqueeze.default": 7,
+    "ge.Scalar": 1,
+    "bitwise_and.Tensor": 2,
+    "index.Tensor": 1,
+    "expand.default": 2,
+    "where.self": 1,
+    "_scaled_dot_product_efficient_attention.default": 24,
+    "relu.default": 97,
+    "var_mean.correction": 1,
+    "sub.Tensor": 1,
+    "rsqrt.default": 1,
+    "select.int": 1
+   }
+  },
+  {
+   "label": "B",
+   "elapsed": 20.978727554203942,
+   "graphs": 1,
+   "events": [
+    {
+     "rule": "matmul_fuse_pattern_two"
+    },
+    {
+     "rule": "matmul_fuse_pattern_two"
+    },
+    {
+     "rule": "matmul_fuse_pattern_two"
+    },
+    {
+     "rule": "matmul_fuse_pattern_two"
+    },
+    {
+     "rule": "matmul_fuse_pattern_two"
+    },
+    {
+     "rule": "matmul_fuse_pattern_two"
+    },
+    {
+     "rule": "matmul_fuse_pattern_two"
+    },
+    {
+     "rule": "matmul_fuse_pattern_two"
+    },
+    {
+     "rule": "matmul_fuse_pattern_two"
+    },
+    {
+     "rule": "matmul_fuse_pattern_two"
+    },
+    {
+     "rule": "matmul_fuse_pattern_two"
+    },
+    {
+     "rule": "matmul_fuse_pattern_two"
+    },
+    {
+     "rule": "matmul_fuse_pattern_two"
+    },
+    {
+     "rule": "matmul_fuse_pattern_two"
+    },
+    {
+     "rule": "matmul_fuse_pattern_two"
+    },
+    {
+     "rule": "matmul_fuse_pattern_two"
+    },
+    {
+     "rule": "matmul_fuse_pattern_two"
+    },
+    {
+     "rule": "matmul_fuse_pattern_two"
+    },
+    {
+     "rule": "matmul_fuse_pattern_two"
+    },
+    {
+     "rule": "matmul_fuse_pattern_two"
+    },
+    {
+     "rule": "matmul_fuse_pattern_two"
+    },
+    {
+     "rule": "matmul_fuse_pattern_two"
+    },
+    {
+     "rule": "matmul_fuse_pattern_two"
+    },
+    {
+     "rule": "matmul_fuse_pattern_two"
+    }
+   ],
+   "generated": 341,
+   "counts": {
+    "Q": 0,
+    "P": 0,
+    "V": 1
+   },
+   "ops": {
+    "embedding.default": 2,
+    "slice.Tensor": 2,
+    "constant_pad_nd.default": 2,
+    "cat.default": 1,
+    "reshape.default": 750,
+    "mm.default": 267,
+    "add.Tensor": 632,
+    "full.default": 5,
+    "mul.Tensor": 195,
+    "addmm.default": 25,
+    "split_with_sizes.default": 48,
+    "permute.default": 96,
+    "torch.ops.prims.iota.default": 2,
+    "unsqueeze.default": 7,
+    "ge.Scalar": 1,
+    "bitwise_and.Tensor": 2,
+    "index.Tensor": 1,
+    "expand.default": 2,
+    "where.self": 1,
+    "_scaled_dot_product_efficient_attention.default": 24,
+    "relu.default": 97,
+    "var_mean.correction": 1,
+    "sub.Tensor": 1,
+    "rsqrt.default": 1,
+    "select.int": 1
+   }
+  }
+ ],
+ "checks": [
+  {
+   "seed": 0,
+   "pair": "Ae-Be",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      32,
+      30522
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 0.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 0,
+     "n": 1953408
+    },
+    {
+     "shape": [
+      2,
+      2
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 0.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 0,
+     "n": 4
+    }
+   ]
+  },
+  {
+   "seed": 0,
+   "pair": "Ae-Ac",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      32,
+      30522
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 5.0902366638183594e-05,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 1886308,
+     "n": 1953408
+    },
+    {
+     "shape": [
+      2,
+      2
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 160.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 4,
+     "n": 4
+    }
+   ]
+  },
+  {
+   "seed": 0,
+   "pair": "Ae-Bc",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      32,
+      30522
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 2.86102294921875e-05,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 1889616,
+     "n": 1953408
+    },
+    {
+     "shape": [
+      2,
+      2
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 160.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 4,
+     "n": 4
+    }
+   ]
+  },
+  {
+   "seed": 0,
+   "pair": "Ac-Bc",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      32,
+      30522
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 6.008148193359375e-05,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 1881790,
+     "n": 1953408
+    },
+    {
+     "shape": [
+      2,
+      2
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 8.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 2,
+     "n": 4
+    }
+   ]
+  },
+  {
+   "seed": 7,
+   "pair": "Ae-Be",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      32,
+      30522
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 0.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 0,
+     "n": 1953408
+    },
+    {
+     "shape": [
+      2,
+      2
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 0.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 0,
+     "n": 4
+    }
+   ]
+  },
+  {
+   "seed": 7,
+   "pair": "Ae-Ac",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      32,
+      30522
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 3.910064697265625e-05,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 1892833,
+     "n": 1953408
+    },
+    {
+     "shape": [
+      2,
+      2
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 88.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 4,
+     "n": 4
+    }
+   ]
+  },
+  {
+   "seed": 7,
+   "pair": "Ae-Bc",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      32,
+      30522
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 3.528594970703125e-05,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 1890632,
+     "n": 1953408
+    },
+    {
+     "shape": [
+      2,
+      2
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 72.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 4,
+     "n": 4
+    }
+   ]
+  },
+  {
+   "seed": 7,
+   "pair": "Ac-Bc",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      32,
+      30522
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 3.528594970703125e-05,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 1885325,
+     "n": 1953408
+    },
+    {
+     "shape": [
+      2,
+      2
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 160.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 4,
+     "n": 4
+    }
+   ]
+  },
+  {
+   "seed": 37,
+   "pair": "Ae-Be",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      32,
+      30522
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 0.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 0,
+     "n": 1953408
+    },
+    {
+     "shape": [
+      2,
+      2
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 0.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 0,
+     "n": 4
+    }
+   ]
+  },
+  {
+   "seed": 37,
+   "pair": "Ae-Ac",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      32,
+      30522
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 5.125999450683594e-05,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 1883613,
+     "n": 1953408
+    },
+    {
+     "shape": [
+      2,
+      2
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 8.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 3,
+     "n": 4
+    }
+   ]
+  },
+  {
+   "seed": 37,
+   "pair": "Ae-Bc",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      32,
+      30522
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 4.76837158203125e-05,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 1881228,
+     "n": 1953408
+    },
+    {
+     "shape": [
+      2,
+      2
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 8.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 4,
+     "n": 4
+    }
+   ]
+  },
+  {
+   "seed": 37,
+   "pair": "Ac-Bc",
+   "outputs": [
+    {
+     "shape": [
+      2,
+      32,
+      30522
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 3.218650817871094e-05,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 1870221,
+     "n": 1953408
+    },
+    {
+     "shape": [
+      2,
+      2
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 16.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 4,
+     "n": 4
+    }
+   ]
+  }
+ ],
+ "state": "complete",
+ "gpu": "2",
+ "source": {
+  "Linear": {
+   "original": "    def forward(self, input: Tensor) -> Tensor:\n        \"\"\"\n        Runs the forward pass.\n        \"\"\"\n        return F.linear(input, self.weight, self.bias)\n",
+   "original_file": "/workspace/work/venv/lib/python3.14/site-packages/torch/nn/modules/linear.py",
+   "line": 130,
+   "patch": "def separate(self,x):\n    flat=x.reshape(-1,x.shape[-1])\n    return (flat@self.weight.T+self.bias).reshape(*x.shape[:-1],self.weight.shape[0])\n"
+  }
+ },
+ "net_events": 24,
+ "l3": true,
+ "correct": true
+}

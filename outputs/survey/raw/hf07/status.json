@@ -1,0 +1,91 @@
+{
+ "id": "hf07",
+ "lib": "hf",
+ "name": "distilbert/distilgpt2",
+ "kind": "decoder",
+ "freeze": true,
+ "start": 1796280293.3761775,
+ "device": "1",
+ "state": "complete",
+ "elapsed": 6.273212194442749,
+ "load_info": {
+  "missing_keys": "set()",
+  "unexpected_keys": "set()",
+  "mismatched_keys": "set()",
+  "error_msgs": []
+ },
+ "params": 81912576,
+ "input": [
+  2,
+  32
+ ],
+ "source": "/workspace/work/model/deps/transformers/models/gpt2/modeling_gpt2.py",
+ "model_class": "GPT2LMHeadModel",
+ "sites": {
+  "P": [],
+  "Q": [],
+  "other": []
+ },
+ "first_s": 4.58252645120956,
+ "graphs": 1,
+ "kernels": 23,
+ "executed": true,
+ "baseline": [
+  {
+   "shape": [
+    2,
+    32,
+    50257
+   ],
+   "dtype": "torch.float32",
+   "max_abs": 6.866455078125e-05,
+   "outside": 0,
+   "nonfinite": 0,
+   "bits": 2848596,
+   "n": 3216448
+  }
+ ],
+ "scan": {
+  "counts": {
+   "Q": 0,
+   "P": 0,
+   "V": 0
+  },
+  "hits": [],
+  "op_counts": {
+   "embedding.default": 2,
+   "torch.ops.prims.iota.default": 2,
+   "unsqueeze.default": 7,
+   "add.Tensor": 69,
+   "var_mean.correction": 13,
+   "sub.Tensor": 15,
+   "rsqrt.default": 13,
+   "mul.Tensor": 50,
+   "reshape.default": 74,
+   "addmm.default": 6,
+   "split.Tensor": 6,
+   "permute.default": 24,
+   "full.default": 3,
+   "expand.default": 3,
+   "index.Tensor": 4,
+   "le.Tensor": 1,
+   "bitwise_and.Tensor": 2,
+   "slice.Tensor": 3,
+   "cat.default": 1,
+   "ne.Scalar": 1,
+   "cumsum.default": 1,
+   "eq.Tensor": 1,
+   "where.self": 1,
+   "_scaled_dot_product_efficient_attention.default": 6,
+   "mm.default": 19,
+   "pow.Tensor_Scalar": 6,
+   "tanh.default": 6
+  }
+ },
+ "graph_file": "torchinductor/model__0_inference_0.0/fx_graph_transformed.py",
+ "counts": {
+  "Q": 0,
+  "P": 0,
+  "V": 0
+ }
+}

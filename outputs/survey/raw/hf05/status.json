@@ -1,0 +1,85 @@
+{
+ "id": "hf05",
+ "lib": "hf",
+ "name": "google/electra-small-discriminator",
+ "kind": "encoder",
+ "freeze": true,
+ "start": 1796280115.7967887,
+ "device": "0",
+ "state": "complete",
+ "elapsed": 8.822797060012817,
+ "load_info": {
+  "missing_keys": "set()",
+  "unexpected_keys": "{'discriminator_predictions.dense_prediction.weight', 'discriminator_predictions.dense.weight', 'discriminator_predictions.dense.bias', 'discriminator_predictions.dense_prediction.bias'}",
+  "mismatched_keys": "set()",
+  "error_msgs": []
+ },
+ "params": 13483008,
+ "input": [
+  2,
+  32
+ ],
+ "source": "/workspace/work/model/deps/transformers/models/electra/modeling_electra.py",
+ "model_class": "ElectraModel",
+ "sites": {
+  "P": [],
+  "Q": [],
+  "other": []
+ },
+ "first_s": 7.10553683899343,
+ "graphs": 1,
+ "kernels": 49,
+ "executed": true,
+ "baseline": [
+  {
+   "shape": [
+    2,
+    32,
+    256
+   ],
+   "dtype": "torch.float32",
+   "max_abs": 9.581446647644043e-06,
+   "outside": 0,
+   "nonfinite": 0,
+   "bits": 15568,
+   "n": 16384
+  }
+ ],
+ "scan": {
+  "counts": {
+   "Q": 0,
+   "P": 0,
+   "V": 0
+  },
+  "hits": [],
+  "op_counts": {
+   "embedding.default": 1,
+   "add.Tensor": 124,
+   "var_mean.correction": 25,
+   "sub.Tensor": 25,
+   "rsqrt.default": 25,
+   "mul.Tensor": 86,
+   "reshape.default": 170,
+   "addmm.default": 13,
+   "split_with_sizes.default": 12,
+   "permute.default": 48,
+   "full.default": 4,
+   "torch.ops.prims.iota.default": 2,
+   "unsqueeze.default": 7,
+   "ge.Scalar": 1,
+   "bitwise_and.Tensor": 2,
+   "index.Tensor": 1,
+   "expand.default": 2,
+   "where.self": 1,
+   "_scaled_dot_product_efficient_attention.default": 12,
+   "mm.default": 36,
+   "erf.default": 12
+  }
+ },
+ "graph_file": "torchinductor/model__0_inference_0.0/fx_graph_transformed.py",
+ "counts": {
+  "Q": 0,
+  "P": 0,
+  "V": 0
+ }
+}

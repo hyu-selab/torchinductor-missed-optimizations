@@ -1,0 +1,431 @@
+{
+ "model": "timm11",
+ "kind": "V",
+ "names": [
+  "net.blocks.0.attn.proj_l",
+  "net.blocks.0.attn.proj_w",
+  "net.blocks.1.attn.proj_l",
+  "net.blocks.1.attn.proj_w",
+  "net.blocks.2.attn.proj_l",
+  "net.blocks.2.attn.proj_w",
+  "net.blocks.3.attn.proj_l",
+  "net.blocks.3.attn.proj_w",
+  "net.blocks.4.attn.proj_l",
+  "net.blocks.4.attn.proj_w",
+  "net.blocks.5.attn.proj_l",
+  "net.blocks.5.attn.proj_w",
+  "net.blocks.6.attn.proj_l",
+  "net.blocks.6.attn.proj_w",
+  "net.blocks.7.attn.proj_l",
+  "net.blocks.7.attn.proj_w",
+  "net.blocks.8.attn.proj_l",
+  "net.blocks.8.attn.proj_w",
+  "net.blocks.9.attn.proj_l",
+  "net.blocks.9.attn.proj_w",
+  "net.blocks.10.attn.proj_l",
+  "net.blocks.10.attn.proj_w",
+  "net.blocks.11.attn.proj_l",
+  "net.blocks.11.attn.proj_w",
+  "net.blocks.12.attn.proj_l",
+  "net.blocks.12.attn.proj_w",
+  "net.blocks.13.attn.proj_l",
+  "net.blocks.13.attn.proj_w",
+  "net.blocks.14.attn.proj_l",
+  "net.blocks.14.attn.proj_w",
+  "net.blocks.15.attn.proj_l",
+  "net.blocks.15.attn.proj_w",
+  "net.blocks.16.attn.proj_l",
+  "net.blocks.16.attn.proj_w",
+  "net.blocks.17.attn.proj_l",
+  "net.blocks.17.attn.proj_w",
+  "net.blocks.18.attn.proj_l",
+  "net.blocks.18.attn.proj_w",
+  "net.blocks.19.attn.proj_l",
+  "net.blocks.19.attn.proj_w",
+  "net.blocks.20.attn.proj_l",
+  "net.blocks.20.attn.proj_w",
+  "net.blocks.21.attn.proj_l",
+  "net.blocks.21.attn.proj_w",
+  "net.blocks.22.attn.proj_l",
+  "net.blocks.22.attn.proj_w",
+  "net.blocks.23.attn.proj_l",
+  "net.blocks.23.attn.proj_w"
+ ],
+ "registered": 48,
+ "compiles": [
+  {
+   "label": "A",
+   "elapsed": 14.421723504085094,
+   "graphs": 1,
+   "events": [],
+   "generated": 252,
+   "counts": {
+    "Q": 0,
+    "P": 0,
+    "V": 48
+   },
+   "ops": {
+    "convolution.default": 1,
+    "reshape.default": 509,
+    "permute.default": 334,
+    "add.Tensor": 311,
+    "clone.default": 96,
+    "var_mean.correction": 53,
+    "sub.Tensor": 77,
+    "rsqrt.default": 53,
+    "mul.Tensor": 260,
+    "addmm.default": 31,
+    "select.int": 75,
+    "expand.default": 97,
+    "bmm.default": 48,
+    "mm.default": 126,
+    "torch.ops.prims.prepare_softmax_online.default": 24,
+    "exp.default": 24,
+    "div.Tensor": 24,
+    "erf.default": 26,
+    "cat.default": 3,
+    "unsqueeze.default": 2,
+    "_scaled_dot_product_efficient_attention.default": 2
+   }
+  },
+  {
+   "label": "B",
+   "elapsed": 12.9997313269414,
+   "graphs": 1,
+   "events": [
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    },
+    {
+     "rule": "post_grad.addmm"
+    }
+   ],
+   "generated": 228,
+   "counts": {
+    "Q": 0,
+    "P": 0,
+    "V": 0
+   },
+   "ops": {
+    "convolution.default": 1,
+    "reshape.default": 509,
+    "permute.default": 334,
+    "add.Tensor": 287,
+    "clone.default": 96,
+    "var_mean.correction": 53,
+    "sub.Tensor": 77,
+    "rsqrt.default": 53,
+    "mul.Tensor": 260,
+    "addmm.default": 55,
+    "select.int": 75,
+    "expand.default": 97,
+    "bmm.default": 48,
+    "mm.default": 102,
+    "torch.ops.prims.prepare_softmax_online.default": 24,
+    "exp.default": 24,
+    "div.Tensor": 24,
+    "erf.default": 26,
+    "cat.default": 3,
+    "unsqueeze.default": 2,
+    "_scaled_dot_product_efficient_attention.default": 2
+   }
+  }
+ ],
+ "checks": [
+  {
+   "seed": 0,
+   "pair": "Ae-Be",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 0.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 0,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 0,
+   "pair": "Ae-Ac",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 3.4570693969726562e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 959,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 0,
+   "pair": "Ae-Bc",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 4.887580871582031e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 961,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 0,
+   "pair": "Ac-Bc",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 2.5033950805664062e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 949,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 7,
+   "pair": "Ae-Be",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 0.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 0,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 7,
+   "pair": "Ae-Ac",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 1.2636184692382812e-05,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 982,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 7,
+   "pair": "Ae-Bc",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 5.7220458984375e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 970,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 7,
+   "pair": "Ac-Bc",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 6.9141387939453125e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 984,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 37,
+   "pair": "Ae-Be",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 0.0,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 0,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 37,
+   "pair": "Ae-Ac",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 6.198883056640625e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 978,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 37,
+   "pair": "Ae-Bc",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 4.0531158447265625e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 978,
+     "n": 1000
+    }
+   ]
+  },
+  {
+   "seed": 37,
+   "pair": "Ac-Bc",
+   "outputs": [
+    {
+     "shape": [
+      1,
+      1000
+     ],
+     "dtype": "torch.float32",
+     "max_abs": 4.291534423828125e-06,
+     "outside": 0,
+     "nonfinite": 0,
+     "bits": 974,
+     "n": 1000
+    }
+   ]
+  }
+ ],
+ "state": "complete",
+ "gpu": "1",
+ "source": {
+  "Linear": {
+   "original": "    def forward(self, input: Tensor) -> Tensor:\n        \"\"\"\n        Runs the forward pass.\n        \"\"\"\n        return F.linear(input, self.weight, self.bias)\n",
+   "original_file": "/workspace/work/venv/lib/python3.14/site-packages/torch/nn/modules/linear.py",
+   "line": 130,
+   "patch": "def separate(self,x):\n    flat=x.reshape(-1,x.shape[-1])\n    return (flat@self.weight.T+self.bias).reshape(*x.shape[:-1],self.weight.shape[0])\n"
+  }
+ },
+ "net_events": 24,
+ "l3": true,
+ "correct": true
+}

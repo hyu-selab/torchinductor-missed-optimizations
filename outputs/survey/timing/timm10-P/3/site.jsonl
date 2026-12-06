@@ -1,0 +1,2 @@
+{"arm": "A", "input": [1, 72, 1, 1], "names": ["net.blocks.2.0.se.conv_reduce"], "seconds": 0.08290076907724142}
+{"arm": "B", "input": [1, 72, 1, 1], "names": ["net.blocks.2.0.se.conv_reduce"], "seconds": 0.09729862306267023}

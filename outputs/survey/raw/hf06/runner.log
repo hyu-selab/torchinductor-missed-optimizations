@@ -1,0 +1,13 @@
+[transformers] [1mAlbertModel LOAD REPORT[0m from: work/survey/weights/hf06
+Key                          | Status     |  | 
+-----------------------------+------------+--+-
+predictions.LayerNorm.bias   | UNEXPECTED |  | 
+predictions.bias             | UNEXPECTED |  | 
+predictions.dense.weight     | UNEXPECTED |  | 
+predictions.decoder.bias     | UNEXPECTED |  | 
+predictions.dense.bias       | UNEXPECTED |  | 
+predictions.LayerNorm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+W1203 06:42:18.457000 4153169 torch/_inductor/debug.py:587] [0/0] model__0_inference_0 debug trace: /workspace/outputs/survey/raw/hf06/torchinductor/model__0_inference_0.0

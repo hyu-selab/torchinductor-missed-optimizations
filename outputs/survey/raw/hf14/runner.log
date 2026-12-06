@@ -1,0 +1,19 @@
+[transformers] [1mDebertaV2Model LOAD REPORT[0m from: work/survey/weights/hf14
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+mask_predictions.LayerNorm.bias            | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.weight        | UNEXPECTED |  | 
+mask_predictions.dense.weight              | UNEXPECTED |  | 
+mask_predictions.classifier.bias           | UNEXPECTED |  | 
+deberta.embeddings.word_embeddings._weight | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.bias      | UNEXPECTED |  | 
+lm_predictions.lm_head.bias                | UNEXPECTED |  | 
+lm_predictions.lm_head.dense.bias          | UNEXPECTED |  | 
+mask_predictions.LayerNorm.weight          | UNEXPECTED |  | 
+lm_predictions.lm_head.LayerNorm.weight    | UNEXPECTED |  | 
+mask_predictions.dense.bias                | UNEXPECTED |  | 
+mask_predictions.classifier.weight         | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+W1203 06:44:36.559000 4157148 torch/_inductor/debug.py:587] [0/0] model__0_inference_0 debug trace: /workspace/outputs/survey/raw/hf14/torchinductor/model__0_inference_0.0

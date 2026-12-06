@@ -1,0 +1,81 @@
+{
+ "id": "hf08",
+ "lib": "hf",
+ "name": "facebook/bart-base",
+ "kind": "encoder-decoder",
+ "freeze": true,
+ "start": 1796280160.352557,
+ "device": "3",
+ "state": "complete",
+ "elapsed": 9.848244905471802,
+ "load_info": {
+  "missing_keys": "set()",
+  "unexpected_keys": "set()",
+  "mismatched_keys": "set()",
+  "error_msgs": []
+ },
+ "params": 139420416,
+ "input": [
+  2,
+  32
+ ],
+ "source": "/workspace/work/model/deps/transformers/models/bart/modeling_bart.py",
+ "model_class": "BartModel",
+ "sites": {
+  "P": [],
+  "Q": [],
+  "other": []
+ },
+ "first_s": 8.078064665896818,
+ "graphs": 1,
+ "kernels": 44,
+ "executed": true,
+ "baseline": [
+  {
+   "shape": [
+    2,
+    16,
+    768
+   ],
+   "dtype": "torch.float32",
+   "max_abs": 1.5735626220703125e-05,
+   "outside": 0,
+   "nonfinite": 0,
+   "bits": 24033,
+   "n": 24576
+  }
+ ],
+ "scan": {
+  "counts": {
+   "Q": 0,
+   "P": 0,
+   "V": 0
+  },
+  "hits": [],
+  "op_counts": {
+   "embedding.default": 4,
+   "torch.ops.prims.iota.default": 2,
+   "expand.default": 1,
+   "add.Tensor": 152,
+   "var_mean.correction": 32,
+   "sub.Tensor": 32,
+   "rsqrt.default": 32,
+   "mul.Tensor": 100,
+   "reshape.default": 229,
+   "addmm.default": 22,
+   "split_with_sizes.default": 16,
+   "permute.default": 72,
+   "_scaled_dot_product_efficient_attention.default": 18,
+   "mm.default": 42,
+   "erf.default": 12,
+   "slice.Tensor": 1,
+   "unsqueeze.default": 1
+  }
+ },
+ "graph_file": "torchinductor/model__0_inference_0.0/fx_graph_transformed.py",
+ "counts": {
+  "Q": 0,
+  "P": 0,
+  "V": 0
+ }
+}

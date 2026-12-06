@@ -1,0 +1,148 @@
+{
+ "id": "hf14",
+ "lib": "hf",
+ "name": "microsoft/deberta-v3-xsmall",
+ "kind": "encoder",
+ "freeze": true,
+ "start": 1796280263.782374,
+ "device": "0",
+ "state": "complete",
+ "elapsed": 13.250099182128906,
+ "load_info": {
+  "missing_keys": "set()",
+  "unexpected_keys": "{'mask_predictions.LayerNorm.bias', 'lm_predictions.lm_head.dense.weight', 'mask_predictions.dense.weight', 'mask_predictions.classifier.bias', 'deberta.embeddings.word_embeddings._weight', 'lm_predictions.lm_head.LayerNorm.bias', 'lm_predictions.lm_head.bias', 'lm_predictions.lm_head.dense.bias', 'mask_predictions.LayerNorm.weight', 'lm_predictions.lm_head.LayerNorm.weight', 'mask_predictions.dense.bias', 'mask_predictions.classifier.weight'}",
+  "mismatched_keys": "set()",
+  "error_msgs": []
+ },
+ "params": 70682112,
+ "input": [
+  2,
+  32
+ ],
+ "source": "/workspace/work/model/deps/transformers/models/deberta_v2/modeling_deberta_v2.py",
+ "model_class": "DebertaV2Model",
+ "sites": {
+  "P": [],
+  "Q": [
+   [
+    "net.encoder.layer.0.attention.self.query_proj",
+    "net.encoder.layer.0.attention.self.key_proj"
+   ],
+   [
+    "net.encoder.layer.1.attention.self.query_proj",
+    "net.encoder.layer.1.attention.self.key_proj"
+   ],
+   [
+    "net.encoder.layer.2.attention.self.query_proj",
+    "net.encoder.layer.2.attention.self.key_proj"
+   ],
+   [
+    "net.encoder.layer.3.attention.self.query_proj",
+    "net.encoder.layer.3.attention.self.key_proj"
+   ],
+   [
+    "net.encoder.layer.4.attention.self.query_proj",
+    "net.encoder.layer.4.attention.self.key_proj"
+   ],
+   [
+    "net.encoder.layer.5.attention.self.query_proj",
+    "net.encoder.layer.5.attention.self.key_proj"
+   ],
+   [
+    "net.encoder.layer.6.attention.self.query_proj",
+    "net.encoder.layer.6.attention.self.key_proj"
+   ],
+   [
+    "net.encoder.layer.7.attention.self.query_proj",
+    "net.encoder.layer.7.attention.self.key_proj"
+   ],
+   [
+    "net.encoder.layer.8.attention.self.query_proj",
+    "net.encoder.layer.8.attention.self.key_proj"
+   ],
+   [
+    "net.encoder.layer.9.attention.self.query_proj",
+    "net.encoder.layer.9.attention.self.key_proj"
+   ],
+   [
+    "net.encoder.layer.10.attention.self.query_proj",
+    "net.encoder.layer.10.attention.self.key_proj"
+   ],
+   [
+    "net.encoder.layer.11.attention.self.query_proj",
+    "net.encoder.layer.11.attention.self.key_proj"
+   ]
+  ],
+  "other": []
+ },
+ "first_s": 11.324367091059685,
+ "graphs": 1,
+ "kernels": 97,
+ "executed": true,
+ "baseline": [
+  {
+   "shape": [
+    2,
+    32,
+    384
+   ],
+   "dtype": "torch.float32",
+   "max_abs": 1.2874603271484375e-05,
+   "outside": 0,
+   "nonfinite": 0,
+   "bits": 23895,
+   "n": 24576
+  }
+ ],
+ "scan": {
+  "counts": {
+   "Q": 0,
+   "P": 0,
+   "V": 0
+  },
+  "hits": [],
+  "op_counts": {
+   "embedding.default": 1,
+   "var_mean.correction": 25,
+   "sub.Tensor": 38,
+   "add.Tensor": 161,
+   "rsqrt.default": 25,
+   "mul.Tensor": 88,
+   "reshape.default": 240,
+   "mm.default": 48,
+   "split_with_sizes.default": 12,
+   "full.default": 5,
+   "permute.default": 72,
+   "clone.default": 48,
+   "div.Tensor": 50,
+   "bmm.default": 48,
+   "torch.ops.prims.iota.default": 1,
+   "unsqueeze.default": 4,
+   "lt.Scalar": 1,
+   "gt.Scalar": 1,
+   "bitwise_and.Tensor": 1,
+   "abs.default": 1,
+   "where.self": 14,
+   "le.Scalar": 1,
+   "torch.ops.prims.convert_element_type.default": 2,
+   "log.default": 1,
+   "ceil.default": 1,
+   "sign.default": 1,
+   "clamp_min.default": 2,
+   "clamp_max.default": 2,
+   "squeeze.dim": 2,
+   "expand.default": 2,
+   "gather.default": 24,
+   "neg.default": 1,
+   "torch.ops.prims.prepare_softmax_online.default": 12,
+   "exp.default": 12,
+   "erf.default": 12
+  }
+ },
+ "graph_file": "torchinductor/model__0_inference_0.0/fx_graph_transformed.py",
+ "counts": {
+  "Q": 0,
+  "P": 0,
+  "V": 0
+ }
+}

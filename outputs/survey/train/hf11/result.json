@@ -1,0 +1,187 @@
+{
+ "k": "hf11",
+ "arms": {
+  "Ae": {
+   "loss": 17.04244613647461,
+   "elapsed_s": 0.47650170186534524,
+   "n_grad": 76,
+   "graphs": 0,
+   "grad_finite": true,
+   "fx": {}
+  },
+  "Ac": {
+   "loss": 17.04248809814453,
+   "elapsed_s": 8.305927878944203,
+   "n_grad": 76,
+   "graphs": 1,
+   "grad_finite": true,
+   "fx": {
+    "torchinductor/model__0_backward_3.1/fx_graph_transformed.py": {
+     "counts": {
+      "Q": 0,
+      "P": 0,
+      "V": 0
+     },
+     "hits": [],
+     "op_counts": {
+      "reshape.default": 99,
+      "permute.default": 87,
+      "mm.default": 50,
+      "mul.Tensor": 146,
+      "sum.dim_IntList": 76,
+      "sub.Tensor": 27,
+      "erf.default": 6,
+      "add.Tensor": 60,
+      "exp.default": 6,
+      "expand.default": 2,
+      "_scaled_dot_product_efficient_attention_backward.default": 6,
+      "slice.Tensor": 48,
+      "torch.ops.prims.iota.default": 1,
+      "unsqueeze.default": 6,
+      "torch.ops.prims.convert_element_type.default": 1,
+      "clone.default": 7,
+      "sin.default": 1,
+      "neg.default": 12,
+      "full.default": 3,
+      "slice_scatter.default": 48,
+      "cos.default": 1,
+      "cat.default": 6,
+      "div.Tensor": 1,
+      "ge.Scalar": 1,
+      "lt.Scalar": 1,
+      "bitwise_and.Tensor": 2,
+      "ne.Scalar": 1,
+      "_unsafe_masked_index_put_accumulate.default": 1
+     }
+    },
+    "torchinductor/model__0_forward_1.0/fx_graph_transformed.py": {
+     "counts": {
+      "Q": 0,
+      "P": 0,
+      "V": 0
+     },
+     "hits": [],
+     "op_counts": {
+      "embedding.default": 1,
+      "torch.ops.prims.iota.default": 2,
+      "unsqueeze.default": 11,
+      "expand.default": 4,
+      "slice.Tensor": 51,
+      "sub.Tensor": 9,
+      "cat.default": 25,
+      "ne.Scalar": 1,
+      "cumsum.default": 1,
+      "full.default": 3,
+      "index.Tensor": 4,
+      "le.Tensor": 1,
+      "bitwise_and.Tensor": 2,
+      "eq.Tensor": 1,
+      "torch.ops.prims.convert_element_type.default": 1,
+      "mul.Tensor": 63,
+      "clone.default": 1,
+      "reshape.default": 63,
+      "cos.default": 1,
+      "sin.default": 1,
+      "var_mean.correction": 7,
+      "add.Tensor": 62,
+      "rsqrt.default": 7,
+      "permute.default": 37,
+      "addmm.default": 12,
+      "split.Tensor": 6,
+      "neg.default": 12,
+      "where.self": 1,
+      "_scaled_dot_product_efficient_attention.default": 6,
+      "mm.default": 13,
+      "erf.default": 6,
+      "div.Tensor": 6
+     }
+    }
+   }
+  }
+ },
+ "comparisons": {
+  "Ae-Ac": {
+   "output": {
+    "tensors": 1,
+    "elements": 3219456,
+    "outside": 0,
+    "examples": []
+   },
+   "grads": {
+    "tensors": 76,
+    "elements": 70426624,
+    "outside": 13156231,
+    "examples": [
+     [
+      "net.gpt_neox.embed_in.weight",
+      25755648,
+      31593
+     ],
+     [
+      "net.gpt_neox.layers.0.input_layernorm.weight",
+      512,
+      506
+     ],
+     [
+      "net.gpt_neox.layers.0.input_layernorm.bias",
+      512,
+      507
+     ],
+     [
+      "net.gpt_neox.layers.0.post_attention_layernorm.weight",
+      512,
+      507
+     ],
+     [
+      "net.gpt_neox.layers.0.post_attention_layernorm.bias",
+      512,
+      502
+     ],
+     [
+      "net.gpt_neox.layers.0.attention.query_key_value.weight",
+      786432,
+      763137
+     ],
+     [
+      "net.gpt_neox.layers.0.attention.query_key_value.bias",
+      1536,
+      1076
+     ],
+     [
+      "net.gpt_neox.layers.0.attention.dense.weight",
+      262144,
+      257487
+     ],
+     [
+      "net.gpt_neox.layers.0.attention.dense.bias",
+      512,
+      510
+     ],
+     [
+      "net.gpt_neox.layers.0.mlp.dense_h_to_4h.weight",
+      1048576,
+      990551
+     ]
+    ]
+   },
+   "updated": {
+    "tensors": 76,
+    "elements": 70426624,
+    "outside": 0,
+    "examples": []
+   },
+   "buffers": {
+    "tensors": 2,
+    "elements": 16,
+    "outside": 0,
+    "examples": []
+   }
+  }
+ },
+ "input_shape": [
+  2,
+  32
+ ],
+ "locations": [],
+ "state": "complete"
+}
