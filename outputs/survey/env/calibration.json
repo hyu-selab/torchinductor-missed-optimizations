@@ -1,0 +1,1674 @@
+{
+ "mobile": {
+  "A": {
+   "file": "outputs/followup/mobile/runs/qk-trace/A/torchinductor/model__1_inference_1.1/fx_graph_transformed.py",
+   "counts": {
+    "Q": 24,
+    "P": 0,
+    "V": 1
+   },
+   "hits": [
+    {
+     "kind": "V",
+     "nodes": [
+      "mm",
+      "view_845",
+      "add_343"
+     ],
+     "detail": [
+      {
+       "op": "mm.default",
+       "args": [
+        "view_844",
+        "cat_1"
+       ],
+       "shape": [
+        128,
+        30522
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:505 in forward, code: hidden_states = hidden_states.matmul(torch.cat([self.decoder.weight.t(), self.dense.weight], dim=0))"
+      },
+      {
+       "op": "reshape.default",
+       "args": [
+        "mm",
+        "[2, 64, 30522]"
+       ],
+       "shape": [
+        2,
+        64,
+        30522
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:505 in forward, code: hidden_states = hidden_states.matmul(torch.cat([self.decoder.weight.t(), self.dense.weight], dim=0))"
+      },
+      {
+       "op": "add.Tensor",
+       "args": [
+        "view_845",
+        "arg1116_1"
+       ],
+       "shape": [
+        2,
+        64,
+        30522
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:506 in forward, code: hidden_states += self.decoder.bias"
+      }
+     ]
+    },
+    {
+     "kind": "Q",
+     "nodes": [
+      "addmm_3",
+      "addmm_4"
+     ],
+     "detail": [
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg16_1",
+        "view_6",
+        "permute_3"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+      },
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg18_1",
+        "view_6",
+        "permute_5"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+      }
+     ]
+    },
+    {
+     "kind": "Q",
+     "nodes": [
+      "addmm_18",
+      "addmm_19"
+     ],
+     "detail": [
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg62_1",
+        "view_41",
+        "permute_22"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+      },
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg64_1",
+        "view_41",
+        "permute_24"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+      }
+     ]
+    },
+    {
+     "kind": "Q",
+     "nodes": [
+      "addmm_33",
+      "addmm_34"
+     ],
+     "detail": [
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg108_1",
+        "view_76",
+        "permute_41"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+      },
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg110_1",
+        "view_76",
+        "permute_43"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+      }
+     ]
+    },
+    {
+     "kind": "Q",
+     "nodes": [
+      "addmm_48",
+      "addmm_49"
+     ],
+     "detail": [
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg154_1",
+        "view_111",
+        "permute_60"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+      },
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg156_1",
+        "view_111",
+        "permute_62"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+      }
+     ]
+    },
+    {
+     "kind": "Q",
+     "nodes": [
+      "addmm_63",
+      "addmm_64"
+     ],
+     "detail": [
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg200_1",
+        "view_146",
+        "permute_79"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+      },
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg202_1",
+        "view_146",
+        "permute_81"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+      }
+     ]
+    },
+    {
+     "kind": "Q",
+     "nodes": [
+      "addmm_78",
+      "addmm_79"
+     ],
+     "detail": [
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg246_1",
+        "view_181",
+        "permute_98"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+      },
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg248_1",
+        "view_181",
+        "permute_100"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+      }
+     ]
+    },
+    {
+     "kind": "Q",
+     "nodes": [
+      "addmm_93",
+      "addmm_94"
+     ],
+     "detail": [
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg292_1",
+        "view_216",
+        "permute_117"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+      },
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg294_1",
+        "view_216",
+        "permute_119"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+      }
+     ]
+    },
+    {
+     "kind": "Q",
+     "nodes": [
+      "addmm_108",
+      "addmm_109"
+     ],
+     "detail": [
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg338_1",
+        "view_251",
+        "permute_136"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+      },
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg340_1",
+        "view_251",
+        "permute_138"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+      }
+     ]
+    },
+    {
+     "kind": "Q",
+     "nodes": [
+      "addmm_123",
+      "addmm_124"
+     ],
+     "detail": [
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg384_1",
+        "view_286",
+        "permute_155"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+      },
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg386_1",
+        "view_286",
+        "permute_157"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+      }
+     ]
+    },
+    {
+     "kind": "Q",
+     "nodes": [
+      "addmm_138",
+      "addmm_139"
+     ],
+     "detail": [
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg430_1",
+        "view_321",
+        "permute_174"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+      },
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg432_1",
+        "view_321",
+        "permute_176"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+      }
+     ]
+    },
+    {
+     "kind": "Q",
+     "nodes": [
+      "addmm_153",
+      "addmm_154"
+     ],
+     "detail": [
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg476_1",
+        "view_356",
+        "permute_193"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+      },
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg478_1",
+        "view_356",
+        "permute_195"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+      }
+     ]
+    },
+    {
+     "kind": "Q",
+     "nodes": [
+      "addmm_168",
+      "addmm_169"
+     ],
+     "detail": [
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg522_1",
+        "view_391",
+        "permute_212"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+      },
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg524_1",
+        "view_391",
+        "permute_214"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+      }
+     ]
+    },
+    {
+     "kind": "Q",
+     "nodes": [
+      "addmm_183",
+      "addmm_184"
+     ],
+     "detail": [
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg568_1",
+        "view_426",
+        "permute_231"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+      },
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg570_1",
+        "view_426",
+        "permute_233"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+      }
+     ]
+    },
+    {
+     "kind": "Q",
+     "nodes": [
+      "addmm_198",
+      "addmm_199"
+     ],
+     "detail": [
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg614_1",
+        "view_461",
+        "permute_250"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+      },
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg616_1",
+        "view_461",
+        "permute_252"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+      }
+     ]
+    },
+    {
+     "kind": "Q",
+     "nodes": [
+      "addmm_213",
+      "addmm_214"
+     ],
+     "detail": [
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg660_1",
+        "view_496",
+        "permute_269"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+      },
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg662_1",
+        "view_496",
+        "permute_271"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+      }
+     ]
+    },
+    {
+     "kind": "Q",
+     "nodes": [
+      "addmm_228",
+      "addmm_229"
+     ],
+     "detail": [
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg706_1",
+        "view_531",
+        "permute_288"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+      },
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg708_1",
+        "view_531",
+        "permute_290"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+      }
+     ]
+    },
+    {
+     "kind": "Q",
+     "nodes": [
+      "addmm_243",
+      "addmm_244"
+     ],
+     "detail": [
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg752_1",
+        "view_566",
+        "permute_307"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+      },
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg754_1",
+        "view_566",
+        "permute_309"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+      }
+     ]
+    },
+    {
+     "kind": "Q",
+     "nodes": [
+      "addmm_258",
+      "addmm_259"
+     ],
+     "detail": [
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg798_1",
+        "view_601",
+        "permute_326"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+      },
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg800_1",
+        "view_601",
+        "permute_328"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+      }
+     ]
+    },
+    {
+     "kind": "Q",
+     "nodes": [
+      "addmm_273",
+      "addmm_274"
+     ],
+     "detail": [
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg844_1",
+        "view_636",
+        "permute_345"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+      },
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg846_1",
+        "view_636",
+        "permute_347"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+      }
+     ]
+    },
+    {
+     "kind": "Q",
+     "nodes": [
+      "addmm_288",
+      "addmm_289"
+     ],
+     "detail": [
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg890_1",
+        "view_671",
+        "permute_364"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+      },
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg892_1",
+        "view_671",
+        "permute_366"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+      }
+     ]
+    },
+    {
+     "kind": "Q",
+     "nodes": [
+      "addmm_303",
+      "addmm_304"
+     ],
+     "detail": [
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg936_1",
+        "view_706",
+        "permute_383"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+      },
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg938_1",
+        "view_706",
+        "permute_385"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+      }
+     ]
+    },
+    {
+     "kind": "Q",
+     "nodes": [
+      "addmm_318",
+      "addmm_319"
+     ],
+     "detail": [
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg982_1",
+        "view_741",
+        "permute_402"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+      },
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg984_1",
+        "view_741",
+        "permute_404"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+      }
+     ]
+    },
+    {
+     "kind": "Q",
+     "nodes": [
+      "addmm_333",
+      "addmm_334"
+     ],
+     "detail": [
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg1028_1",
+        "view_776",
+        "permute_421"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+      },
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg1030_1",
+        "view_776",
+        "permute_423"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+      }
+     ]
+    },
+    {
+     "kind": "Q",
+     "nodes": [
+      "addmm_348",
+      "addmm_349"
+     ],
+     "detail": [
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg1074_1",
+        "view_811",
+        "permute_440"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:201 in forward, code: query_layer = self.query(query_tensor).view(*hidden_shape).transpose(1, 2)"
+      },
+      {
+       "op": "addmm.default",
+       "args": [
+        "arg1076_1",
+        "view_811",
+        "permute_442"
+       ],
+       "shape": [
+        128,
+        128
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:202 in forward, code: key_layer = self.key(key_tensor).view(*hidden_shape).transpose(1, 2)"
+      }
+     ]
+    }
+   ],
+   "op_counts": {
+    "embedding.default": 2,
+    "slice.Tensor": 2,
+    "constant_pad_nd.default": 2,
+    "cat.default": 1,
+    "reshape.default": 750,
+    "mm.default": 243,
+    "add.Tensor": 584,
+    "full.default": 4,
+    "mul.Tensor": 195,
+    "addmm.default": 73,
+    "split_with_sizes.default": 24,
+    "permute.default": 96,
+    "torch.ops.prims.iota.default": 2,
+    "unsqueeze.default": 7,
+    "ge.Scalar": 1,
+    "bitwise_and.Tensor": 2,
+    "torch.ops.prims.convert_element_type.default": 1,
+    "index.Tensor": 1,
+    "expand.default": 2,
+    "where.self": 1,
+    "_scaled_dot_product_efficient_attention.default": 24,
+    "relu.default": 97,
+    "var_mean.correction": 1,
+    "sub.Tensor": 1,
+    "rsqrt.default": 1,
+    "select.int": 1
+   }
+  },
+  "all": {
+   "file": "outputs/followup/mobile/runs/qk-trace/all/torchinductor/model__0_inference_0.0/fx_graph_transformed.py",
+   "counts": {
+    "Q": 0,
+    "P": 0,
+    "V": 1
+   },
+   "hits": [
+    {
+     "kind": "V",
+     "nodes": [
+      "mm_48",
+      "view_797",
+      "add_391"
+     ],
+     "detail": [
+      {
+       "op": "mm.default",
+       "args": [
+        "view_796",
+        "cat_1"
+       ],
+       "shape": [
+        128,
+        30522
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:505 in forward, code: hidden_states = hidden_states.matmul(torch.cat([self.decoder.weight.t(), self.dense.weight], dim=0))"
+      },
+      {
+       "op": "reshape.default",
+       "args": [
+        "mm_48",
+        "[2, 64, 30522]"
+       ],
+       "shape": [
+        2,
+        64,
+        30522
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:505 in forward, code: hidden_states = hidden_states.matmul(torch.cat([self.decoder.weight.t(), self.dense.weight], dim=0))"
+      },
+      {
+       "op": "add.Tensor",
+       "args": [
+        "view_797",
+        "arg1116_1"
+       ],
+       "shape": [
+        2,
+        64,
+        30522
+       ],
+       "source": "transformers/models/mobilebert/modeling_mobilebert.py:506 in forward, code: hidden_states += self.decoder.bias"
+      }
+     ]
+    }
+   ],
+   "op_counts": {
+    "embedding.default": 2,
+    "slice.Tensor": 2,
+    "constant_pad_nd.default": 2,
+    "cat.default": 1,
+    "reshape.default": 702,
+    "mm.default": 267,
+    "add.Tensor": 632,
+    "full.default": 4,
+    "mul.Tensor": 195,
+    "addmm.default": 25,
+    "split_with_sizes.default": 48,
+    "permute.default": 96,
+    "torch.ops.prims.iota.default": 2,
+    "unsqueeze.default": 7,
+    "ge.Scalar": 1,
+    "bitwise_and.Tensor": 2,
+    "torch.ops.prims.convert_element_type.default": 1,
+    "index.Tensor": 1,
+    "expand.default": 2,
+    "where.self": 1,
+    "_scaled_dot_product_efficient_attention.default": 24,
+    "relu.default": 97,
+    "var_mean.correction": 1,
+    "sub.Tensor": 1,
+    "rsqrt.default": 1,
+    "select.int": 1
+   }
+  }
+ },
+ "vision": {
+  "A": {
+   "file": "outputs/followup/vision/data/se-causal-trace/trace/A/torchinductor/model__0_inference_0.0/fx_graph_transformed.py",
+   "counts": {
+    "Q": 0,
+    "P": 18,
+    "V": 0
+   },
+   "hits": [
+    {
+     "kind": "P",
+     "nodes": [
+      "convolution_2"
+     ],
+     "detail": [
+      {
+       "op": "convolution.default",
+       "args": [
+        "mean",
+        "arg11_1",
+        "arg12_1",
+        "[1, 1]",
+        "[0, 0]",
+        "[1, 1]",
+        "False",
+        "[0, 0]",
+        "1"
+       ],
+       "shape": [
+        1,
+        8,
+        1,
+        1
+       ],
+       "source": "torchvision/ops/misc.py:254 in _scale, code: scale = self.fc1(scale)"
+      }
+     ]
+    },
+    {
+     "kind": "P",
+     "nodes": [
+      "convolution_3"
+     ],
+     "detail": [
+      {
+       "op": "convolution.default",
+       "args": [
+        "relu_1",
+        "arg13_1",
+        "arg14_1",
+        "[1, 1]",
+        "[0, 0]",
+        "[1, 1]",
+        "False",
+        "[0, 0]",
+        "1"
+       ],
+       "shape": [
+        1,
+        16,
+        1,
+        1
+       ],
+       "source": "torchvision/ops/misc.py:256 in _scale, code: scale = self.fc2(scale)"
+      }
+     ]
+    },
+    {
+     "kind": "P",
+     "nodes": [
+      "convolution_13"
+     ],
+     "detail": [
+      {
+       "op": "convolution.default",
+       "args": [
+        "mean_1",
+        "arg60_1",
+        "arg61_1",
+        "[1, 1]",
+        "[0, 0]",
+        "[1, 1]",
+        "False",
+        "[0, 0]",
+        "1"
+       ],
+       "shape": [
+        1,
+        24,
+        1,
+        1
+       ],
+       "source": "torchvision/ops/misc.py:254 in _scale, code: scale = self.fc1(scale)"
+      }
+     ]
+    },
+    {
+     "kind": "P",
+     "nodes": [
+      "convolution_14"
+     ],
+     "detail": [
+      {
+       "op": "convolution.default",
+       "args": [
+        "relu_6",
+        "arg62_1",
+        "arg63_1",
+        "[1, 1]",
+        "[0, 0]",
+        "[1, 1]",
+        "False",
+        "[0, 0]",
+        "1"
+       ],
+       "shape": [
+        1,
+        96,
+        1,
+        1
+       ],
+       "source": "torchvision/ops/misc.py:256 in _scale, code: scale = self.fc2(scale)"
+      }
+     ]
+    },
+    {
+     "kind": "P",
+     "nodes": [
+      "convolution_18"
+     ],
+     "detail": [
+      {
+       "op": "convolution.default",
+       "args": [
+        "mean_2",
+        "arg79_1",
+        "arg80_1",
+        "[1, 1]",
+        "[0, 0]",
+        "[1, 1]",
+        "False",
+        "[0, 0]",
+        "1"
+       ],
+       "shape": [
+        1,
+        64,
+        1,
+        1
+       ],
+       "source": "torchvision/ops/misc.py:254 in _scale, code: scale = self.fc1(scale)"
+      }
+     ]
+    },
+    {
+     "kind": "P",
+     "nodes": [
+      "convolution_19"
+     ],
+     "detail": [
+      {
+       "op": "convolution.default",
+       "args": [
+        "relu_7",
+        "arg81_1",
+        "arg82_1",
+        "[1, 1]",
+        "[0, 0]",
+        "[1, 1]",
+        "False",
+        "[0, 0]",
+        "1"
+       ],
+       "shape": [
+        1,
+        240,
+        1,
+        1
+       ],
+       "source": "torchvision/ops/misc.py:256 in _scale, code: scale = self.fc2(scale)"
+      }
+     ]
+    },
+    {
+     "kind": "P",
+     "nodes": [
+      "convolution_23"
+     ],
+     "detail": [
+      {
+       "op": "convolution.default",
+       "args": [
+        "mean_3",
+        "arg98_1",
+        "arg99_1",
+        "[1, 1]",
+        "[0, 0]",
+        "[1, 1]",
+        "False",
+        "[0, 0]",
+        "1"
+       ],
+       "shape": [
+        1,
+        64,
+        1,
+        1
+       ],
+       "source": "torchvision/ops/misc.py:254 in _scale, code: scale = self.fc1(scale)"
+      }
+     ]
+    },
+    {
+     "kind": "P",
+     "nodes": [
+      "convolution_24"
+     ],
+     "detail": [
+      {
+       "op": "convolution.default",
+       "args": [
+        "relu_8",
+        "arg100_1",
+        "arg101_1",
+        "[1, 1]",
+        "[0, 0]",
+        "[1, 1]",
+        "False",
+        "[0, 0]",
+        "1"
+       ],
+       "shape": [
+        1,
+        240,
+        1,
+        1
+       ],
+       "source": "torchvision/ops/misc.py:256 in _scale, code: scale = self.fc2(scale)"
+      }
+     ]
+    },
+    {
+     "kind": "P",
+     "nodes": [
+      "convolution_28"
+     ],
+     "detail": [
+      {
+       "op": "convolution.default",
+       "args": [
+        "mean_4",
+        "arg117_1",
+        "arg118_1",
+        "[1, 1]",
+        "[0, 0]",
+        "[1, 1]",
+        "False",
+        "[0, 0]",
+        "1"
+       ],
+       "shape": [
+        1,
+        32,
+        1,
+        1
+       ],
+       "source": "torchvision/ops/misc.py:254 in _scale, code: scale = self.fc1(scale)"
+      }
+     ]
+    },
+    {
+     "kind": "P",
+     "nodes": [
+      "convolution_29"
+     ],
+     "detail": [
+      {
+       "op": "convolution.default",
+       "args": [
+        "relu_9",
+        "arg119_1",
+        "arg120_1",
+        "[1, 1]",
+        "[0, 0]",
+        "[1, 1]",
+        "False",
+        "[0, 0]",
+        "1"
+       ],
+       "shape": [
+        1,
+        120,
+        1,
+        1
+       ],
+       "source": "torchvision/ops/misc.py:256 in _scale, code: scale = self.fc2(scale)"
+      }
+     ]
+    },
+    {
+     "kind": "P",
+     "nodes": [
+      "convolution_33"
+     ],
+     "detail": [
+      {
+       "op": "convolution.default",
+       "args": [
+        "mean_5",
+        "arg136_1",
+        "arg137_1",
+        "[1, 1]",
+        "[0, 0]",
+        "[1, 1]",
+        "False",
+        "[0, 0]",
+        "1"
+       ],
+       "shape": [
+        1,
+        40,
+        1,
+        1
+       ],
+       "source": "torchvision/ops/misc.py:254 in _scale, code: scale = self.fc1(scale)"
+      }
+     ]
+    },
+    {
+     "kind": "P",
+     "nodes": [
+      "convolution_34"
+     ],
+     "detail": [
+      {
+       "op": "convolution.default",
+       "args": [
+        "relu_10",
+        "arg138_1",
+        "arg139_1",
+        "[1, 1]",
+        "[0, 0]",
+        "[1, 1]",
+        "False",
+        "[0, 0]",
+        "1"
+       ],
+       "shape": [
+        1,
+        144,
+        1,
+        1
+       ],
+       "source": "torchvision/ops/misc.py:256 in _scale, code: scale = self.fc2(scale)"
+      }
+     ]
+    },
+    {
+     "kind": "P",
+     "nodes": [
+      "convolution_38"
+     ],
+     "detail": [
+      {
+       "op": "convolution.default",
+       "args": [
+        "mean_6",
+        "arg155_1",
+        "arg156_1",
+        "[1, 1]",
+        "[0, 0]",
+        "[1, 1]",
+        "False",
+        "[0, 0]",
+        "1"
+       ],
+       "shape": [
+        1,
+        72,
+        1,
+        1
+       ],
+       "source": "torchvision/ops/misc.py:254 in _scale, code: scale = self.fc1(scale)"
+      }
+     ]
+    },
+    {
+     "kind": "P",
+     "nodes": [
+      "convolution_39"
+     ],
+     "detail": [
+      {
+       "op": "convolution.default",
+       "args": [
+        "relu_11",
+        "arg157_1",
+        "arg158_1",
+        "[1, 1]",
+        "[0, 0]",
+        "[1, 1]",
+        "False",
+        "[0, 0]",
+        "1"
+       ],
+       "shape": [
+        1,
+        288,
+        1,
+        1
+       ],
+       "source": "torchvision/ops/misc.py:256 in _scale, code: scale = self.fc2(scale)"
+      }
+     ]
+    },
+    {
+     "kind": "P",
+     "nodes": [
+      "convolution_43"
+     ],
+     "detail": [
+      {
+       "op": "convolution.default",
+       "args": [
+        "mean_7",
+        "arg174_1",
+        "arg175_1",
+        "[1, 1]",
+        "[0, 0]",
+        "[1, 1]",
+        "False",
+        "[0, 0]",
+        "1"
+       ],
+       "shape": [
+        1,
+        144,
+        1,
+        1
+       ],
+       "source": "torchvision/ops/misc.py:254 in _scale, code: scale = self.fc1(scale)"
+      }
+     ]
+    },
+    {
+     "kind": "P",
+     "nodes": [
+      "convolution_44"
+     ],
+     "detail": [
+      {
+       "op": "convolution.default",
+       "args": [
+        "relu_12",
+        "arg176_1",
+        "arg177_1",
+        "[1, 1]",
+        "[0, 0]",
+        "[1, 1]",
+        "False",
+        "[0, 0]",
+        "1"
+       ],
+       "shape": [
+        1,
+        576,
+        1,
+        1
+       ],
+       "source": "torchvision/ops/misc.py:256 in _scale, code: scale = self.fc2(scale)"
+      }
+     ]
+    },
+    {
+     "kind": "P",
+     "nodes": [
+      "convolution_48"
+     ],
+     "detail": [
+      {
+       "op": "convolution.default",
+       "args": [
+        "mean_8",
+        "arg193_1",
+        "arg194_1",
+        "[1, 1]",
+        "[0, 0]",
+        "[1, 1]",
+        "False",
+        "[0, 0]",
+        "1"
+       ],
+       "shape": [
+        1,
+        144,
+        1,
+        1
+       ],
+       "source": "torchvision/ops/misc.py:254 in _scale, code: scale = self.fc1(scale)"
+      }
+     ]
+    },
+    {
+     "kind": "P",
+     "nodes": [
+      "convolution_49"
+     ],
+     "detail": [
+      {
+       "op": "convolution.default",
+       "args": [
+        "relu_13",
+        "arg195_1",
+        "arg196_1",
+        "[1, 1]",
+        "[0, 0]",
+        "[1, 1]",
+        "False",
+        "[0, 0]",
+        "1"
+       ],
+       "shape": [
+        1,
+        576,
+        1,
+        1
+       ],
+       "source": "torchvision/ops/misc.py:256 in _scale, code: scale = self.fc2(scale)"
+      }
+     ]
+    }
+   ],
+   "op_counts": {
+    "convolution.default": 52,
+    "unsqueeze.default": 272,
+    "sub.Tensor": 34,
+    "add.Tensor": 103,
+    "rsqrt.default": 34,
+    "mul.Tensor": 96,
+    "clamp_min.default": 28,
+    "clamp_max.default": 28,
+    "div.Tensor": 28,
+    "relu.default": 14,
+    "mean.dim": 10,
+    "reshape.default": 1,
+    "permute.default": 2,
+    "mm.default": 1,
+    "addmm.default": 1
+   }
+  },
+  "B": {
+   "file": "outputs/followup/vision/data/se-causal-trace/trace/B/torchinductor/model__3_inference_3.3/fx_graph_transformed.py",
+   "counts": {
+    "Q": 0,
+    "P": 0,
+    "V": 0
+   },
+   "hits": [],
+   "op_counts": {
+    "convolution.default": 34,
+    "unsqueeze.default": 290,
+    "sub.Tensor": 34,
+    "add.Tensor": 121,
+    "rsqrt.default": 34,
+    "mul.Tensor": 114,
+    "clamp_min.default": 28,
+    "clamp_max.default": 28,
+    "div.Tensor": 28,
+    "relu.default": 14,
+    "mean.dim": 10,
+    "reshape.default": 37,
+    "sum.dim_IntList": 18,
+    "permute.default": 2,
+    "mm.default": 1,
+    "addmm.default": 1
+   }
+  }
+ },
+ "falcon": {
+  "A-on": {
+   "file": "outputs/falcon/raw/qkv-trace-0-32/A-on/torchinductor/model__1_inference_1.1/fx_graph_transformed.py",
+   "counts": {
+    "Q": 0,
+    "P": 0,
+    "V": 1
+   },
+   "hits": [
+    {
+     "kind": "V",
+     "nodes": [
+      "mm",
+      "view_1",
+      "add"
+     ],
+     "detail": [
+      {
+       "op": "mm.default",
+       "args": [
+        "view",
+        "permute"
+       ],
+       "shape": [
+        64,
+        6144
+       ],
+       "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+      },
+      {
+       "op": "reshape.default",
+       "args": [
+        "mm",
+        "[2, 32, 6144]"
+       ],
+       "shape": [
+        2,
+        32,
+        6144
+       ],
+       "source": "transformers/models/falcon/modeling_falcon.py:60 in forward, code: hidden_states = input @ self.weight.T"
+      },
+      {
+       "op": "add.Tensor",
+       "args": [
+        "view_1",
+        "arg2_1"
+       ],
+       "shape": [
+        2,
+        32,
+        6144
+       ],
+       "source": "transformers/models/falcon/modeling_falcon.py:63 in forward, code: return hidden_states + self.bias"
+      }
+     ]
+    }
+   ],
+   "op_counts": {
+    "reshape.default": 2,
+    "permute.default": 1,
+    "mm.default": 1,
+    "add.Tensor": 1
+   }
+  },
+  "B-on": {
+   "file": "outputs/falcon/raw/qkv-trace-0-32/B-on/torchinductor/model__3_inference_3.3/fx_graph_transformed.py",
+   "counts": {
+    "Q": 0,
+    "P": 0,
+    "V": 0
+   },
+   "hits": [],
+   "op_counts": {
+    "reshape.default": 2,
+    "permute.default": 1,
+    "addmm.default": 1
+   }
+  }
+ }
+}

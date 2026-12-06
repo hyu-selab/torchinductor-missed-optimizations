@@ -1,0 +1,15 @@
+{
+ "id": "tv13",
+ "lib": "tv",
+ "name": "regnet_x_400mf",
+ "kind": "CNN",
+ "freeze": false,
+ "time": 1796280142.6470754,
+ "files": {
+  "state.pth": "62229a5ff3d944ad793b874a78d77a2b32fae1d392b4084b3449316e58fd3e5a"
+ },
+ "url": "https://download.pytorch.org/models/regnet_x_400mf-62229a5f.pth",
+ "enum": "RegNet_X_400MF_Weights.IMAGENET1K_V2",
+ "ready": true,
+ "elapsed": 12.33870244026184
+}

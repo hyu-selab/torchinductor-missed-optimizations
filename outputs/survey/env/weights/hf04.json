@@ -1,0 +1,17 @@
+{
+ "id": "hf04",
+ "lib": "hf",
+ "name": "prajjwal1/bert-tiny",
+ "kind": "encoder",
+ "freeze": true,
+ "time": 1796279936.812595,
+ "files": {
+  "config.json": "cf3179684f7c360dd6185962d480e7d426ceb8fe49f5db7b64bdc15dba0b8798",
+  "pytorch_model.bin": "dab2c2bddcfb48ea430ef63fd76d46d67d704487844d967256a50dd7d7fd0a66"
+ },
+ "repo": "prajjwal1/bert-tiny",
+ "rev": "6f75de8b60a9f8a2fdf7b69cbd86d9e64bcb3837",
+ "weights": "pytorch_model.bin",
+ "ready": true,
+ "elapsed": 9.260210514068604
+}

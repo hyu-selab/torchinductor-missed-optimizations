@@ -1,0 +1,15 @@
+{
+ "id": "tv16",
+ "lib": "tv",
+ "name": "convnext_tiny",
+ "kind": "CNN",
+ "freeze": false,
+ "time": 1796280181.6569762,
+ "files": {
+  "state.pth": "983f1562536e84ff750a1576fb08e54de751dbf2e17c0d8a4a13704341fdcd3d"
+ },
+ "url": "https://download.pytorch.org/models/convnext_tiny-983f1562.pth",
+ "enum": "ConvNeXt_Tiny_Weights.IMAGENET1K_V1",
+ "ready": true,
+ "elapsed": 42.47074890136719
+}

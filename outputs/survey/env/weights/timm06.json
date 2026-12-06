@@ -1,0 +1,16 @@
+{
+ "id": "timm06",
+ "lib": "timm",
+ "name": "efficientformerv2_s0.snap_dist_in1k",
+ "kind": "ViT/hybrid",
+ "freeze": false,
+ "time": 1796279947.6958578,
+ "files": {
+  "model.safetensors": "ad4ce93472a2589572d46370ea214937a10bd522e35da9ccb7b10fd7eeb68f0c"
+ },
+ "repo": "timm/efficientformerv2_s0.snap_dist_in1k",
+ "rev": "aa226e91a076e760bc7957e5990f19f6ae322c5f",
+ "weights": "model.safetensors",
+ "ready": true,
+ "elapsed": 9.694259405136108
+}

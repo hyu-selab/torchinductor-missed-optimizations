@@ -1,0 +1,17 @@
+{
+ "id": "hf05",
+ "lib": "hf",
+ "name": "google/electra-small-discriminator",
+ "kind": "encoder",
+ "freeze": true,
+ "time": 1796279946.336133,
+ "files": {
+  "config.json": "9708dadc5705ed0b5b8f6a63e723e959fe52b18aceedd9e704d8058739d3747b",
+  "pytorch_model.bin": "735154b1a8a78ba97da3c8c53c2e3d1d58b8dec5fa5caf0e144661c8bbe0e787"
+ },
+ "repo": "google/electra-small-discriminator",
+ "rev": "fa8239aadc095e9164941d05878b98afe9b953c3",
+ "weights": "pytorch_model.bin",
+ "ready": true,
+ "elapsed": 13.150660276412964
+}

@@ -1,0 +1,15 @@
+{
+ "id": "tv07",
+ "lib": "tv",
+ "name": "alexnet",
+ "kind": "CNN",
+ "freeze": false,
+ "time": 1796279957.390693,
+ "files": {
+  "state.pth": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02"
+ },
+ "url": "https://download.pytorch.org/models/alexnet-owt-7be5be79.pth",
+ "enum": "AlexNet_Weights.IMAGENET1K_V1",
+ "ready": true,
+ "elapsed": 84.01156544685364
+}

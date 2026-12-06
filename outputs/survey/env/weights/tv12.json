@@ -1,0 +1,15 @@
+{
+ "id": "tv12",
+ "lib": "tv",
+ "name": "efficientnet_b1",
+ "kind": "CNN",
+ "freeze": false,
+ "time": 1796280130.6311574,
+ "files": {
+  "state.pth": "c27df63ce6eb17ef8bcea58922fd3a254cba910c720f41ee89d64d99fb7a4ddf"
+ },
+ "url": "https://download.pytorch.org/models/efficientnet_b1-c27df63c.pth",
+ "enum": "EfficientNet_B1_Weights.IMAGENET1K_V2",
+ "ready": true,
+ "elapsed": 8.348411560058594
+}

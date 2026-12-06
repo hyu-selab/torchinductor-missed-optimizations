@@ -1,0 +1,17 @@
+{
+ "id": "hf02",
+ "lib": "hf",
+ "name": "google-t5/t5-small",
+ "kind": "encoder-decoder",
+ "freeze": true,
+ "time": 1796279926.8149261,
+ "files": {
+  "config.json": "530e25060e3a8d5f7b0fcf53bfea9f3601165161f3b1914676e98d97cf07bcf1",
+  "model.safetensors": "bd944e5f1b3ad9b70dd9d00010a517059e19265671076b8b0a4a58d9491842bc"
+ },
+ "repo": "google-t5/t5-small",
+ "rev": "df1b051c49625cf57a3d0d8d3863ed4d13564fe4",
+ "weights": "model.safetensors",
+ "ready": true,
+ "elapsed": 97.55264115333557
+}

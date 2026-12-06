@@ -1,0 +1,16 @@
+{
+ "id": "timm04",
+ "lib": "timm",
+ "name": "tiny_vit_5m_224.in1k",
+ "kind": "ViT/hybrid",
+ "freeze": false,
+ "time": 1796279934.6097248,
+ "files": {
+  "model.safetensors": "285c2673929cf01ea3c2051243451aed2ae853a095787e7621eebf6b60e52f8e"
+ },
+ "repo": "timm/tiny_vit_5m_224.in1k",
+ "rev": "4d672dcce358110c372bb8379c6607b9738f002d",
+ "weights": "model.safetensors",
+ "ready": true,
+ "elapsed": 11.72586989402771
+}

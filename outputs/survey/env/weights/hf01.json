@@ -1,0 +1,15 @@
+{
+ "id": "hf01",
+ "lib": "hf",
+ "name": "tiiuae/falcon-rw-1b",
+ "kind": "decoder",
+ "freeze": true,
+ "time": 1796279924.1144617,
+ "files": {
+  "config.json": "290abb8e65179fdde051605b65ab2256f090c6da5d558bc5c72eddb533ee438f",
+  "pytorch_model.bin": "3a0d68f0309c8f7ec913f51edf8bf2eca849477c9f53db727f49ffa2f6019251"
+ },
+ "local": "work/falcon/checkpoint",
+ "ready": true,
+ "elapsed": 1.768765926361084
+}

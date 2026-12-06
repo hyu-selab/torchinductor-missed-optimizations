@@ -1,0 +1,17 @@
+{
+ "id": "hf14",
+ "lib": "hf",
+ "name": "microsoft/deberta-v3-xsmall",
+ "kind": "encoder",
+ "freeze": true,
+ "time": 1796280160.4772313,
+ "files": {
+  "config.json": "dec93c511390776d961b33e560ccbb8505f8bb11e04fc0428eac55f562231c04",
+  "pytorch_model.bin": "e96369113d0ea430d5827a651182f3079438ef1191b608a312b893ce98052c0a"
+ },
+ "repo": "microsoft/deberta-v3-xsmall",
+ "rev": "4b419818330868dff6a60ad3e6b1c730f8b8c0c6",
+ "weights": "pytorch_model.bin",
+ "ready": true,
+ "elapsed": 95.03619074821472
+}

@@ -1,0 +1,16 @@
+{
+ "id": "timm00",
+ "lib": "timm",
+ "name": "deit_tiny_patch16_224.fb_in1k",
+ "kind": "ViT/hybrid",
+ "freeze": false,
+ "time": 1796279923.9973557,
+ "files": {
+  "model.safetensors": "21d4764d94f6c3ffdb6da3581115a0a1ee2d505537d96883b540e54766407c9e"
+ },
+ "repo": "timm/deit_tiny_patch16_224.fb_in1k",
+ "rev": "80e968688553f219e4a86f940ed945a23709c16f",
+ "weights": "model.safetensors",
+ "ready": true,
+ "elapsed": 23.697858810424805
+}

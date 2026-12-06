@@ -1,0 +1,15 @@
+{
+ "id": "tv02",
+ "lib": "tv",
+ "name": "shufflenet_v2_x1_0",
+ "kind": "CNN",
+ "freeze": false,
+ "time": 1796279925.8836524,
+ "files": {
+  "state.pth": "5666bf0f80d1e7f8fb61f6a65742b9c27c37f3208c1f087cdcd7c1ec1aa8b848"
+ },
+ "url": "https://download.pytorch.org/models/shufflenetv2_x1-5666bf0f80.pth",
+ "enum": "ShuffleNet_V2_X1_0_Weights.IMAGENET1K_V1",
+ "ready": true,
+ "elapsed": 0.00911402702331543
+}

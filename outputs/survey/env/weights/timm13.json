@@ -1,0 +1,16 @@
+{
+ "id": "timm13",
+ "lib": "timm",
+ "name": "pvt_v2_b0.in1k",
+ "kind": "ViT/hybrid",
+ "freeze": false,
+ "time": 1796280154.554993,
+ "files": {
+  "model.safetensors": "d0927f8c963fa7ae1ca6cd459449a076a954c561245ca6025103fceffd2df34c"
+ },
+ "repo": "timm/pvt_v2_b0.in1k",
+ "rev": "05b6ee72c4090dfd6e0b95a73db6e20cd1e75e9f",
+ "weights": "model.safetensors",
+ "ready": true,
+ "elapsed": 5.921895265579224
+}

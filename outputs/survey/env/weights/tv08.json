@@ -1,0 +1,15 @@
+{
+ "id": "tv08",
+ "lib": "tv",
+ "name": "densenet121",
+ "kind": "CNN",
+ "freeze": false,
+ "time": 1796279964.574404,
+ "files": {
+  "state.pth": "a639ec97d7c33b07ae66f0b5fb7d0192f95a3b11b7576c66c0126c2a727c4395"
+ },
+ "url": "https://download.pytorch.org/models/densenet121-a639ec97.pth",
+ "enum": "DenseNet121_Weights.IMAGENET1K_V1",
+ "ready": true,
+ "elapsed": 10.413958311080933
+}

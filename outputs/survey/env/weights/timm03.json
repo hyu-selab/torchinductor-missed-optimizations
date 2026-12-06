@@ -1,0 +1,16 @@
+{
+ "id": "timm03",
+ "lib": "timm",
+ "name": "vit_tiny_patch16_224.augreg_in21k_ft_in1k",
+ "kind": "ViT/hybrid",
+ "freeze": false,
+ "time": 1796279931.944428,
+ "files": {
+  "model.safetensors": "fecf81b492bd13ee7a5297cb74d1d417aac8bf7e1b7d96aed89c4691984587ed"
+ },
+ "repo": "timm/vit_tiny_patch16_224.augreg_in21k_ft_in1k",
+ "rev": "7d3afdd0cf93ad84d986eb2d6bcc5812ebd0b106",
+ "weights": "model.safetensors",
+ "ready": true,
+ "elapsed": 15.742002010345459
+}

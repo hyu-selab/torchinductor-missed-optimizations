@@ -1,0 +1,16 @@
+{
+ "id": "hf03",
+ "lib": "hf",
+ "name": "YituTech/conv-bert-small",
+ "kind": "encoder",
+ "freeze": true,
+ "time": 1796279933.9199579,
+ "files": {
+  "config.json": "0573ab7d100ef963288ffc3f32b2d4ffde5f278d770addee770530600de2dc49",
+  "pytorch_model.bin": "61638a461bf5546413549d0d1f1646974cb536d97c318c15f2ea14b08ad71ccd",
+  "vocab.txt": "ce0ab0a373c6ce1fe777eea87d927294379f2ce187e240f0a9e24d4e9ac22fa0"
+ },
+ "local": "work/followup-attention/checkpoint",
+ "ready": true,
+ "elapsed": 0.037644147872924805
+}

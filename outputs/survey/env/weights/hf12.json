@@ -1,0 +1,17 @@
+{
+ "id": "hf12",
+ "lib": "hf",
+ "name": "google/bert_uncased_L-4_H-256_A-4",
+ "kind": "encoder",
+ "freeze": true,
+ "time": 1796280138.979862,
+ "files": {
+  "config.json": "61716a972c73e9cc1d6f1165e27e577c1f4012a3cc480e431f427a78d5071ece",
+  "pytorch_model.bin": "01671831dfec6818302153919efbfd6ee4ad91dd9fba7f3649bdd6cb7b0f16e4"
+ },
+ "repo": "google/bert_uncased_L-4_H-256_A-4",
+ "rev": "387825ce42dbb39b87911cdf8e383ee3b25184f8",
+ "weights": "pytorch_model.bin",
+ "ready": true,
+ "elapsed": 16.00263524055481
+}

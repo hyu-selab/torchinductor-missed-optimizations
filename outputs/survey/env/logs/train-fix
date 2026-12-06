@@ -1,0 +1,17 @@
+[transformers] [1mBertModel LOAD REPORT[0m from: work/survey/weights/hf04
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.decoder.weight             | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.decoder.bias               | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+W1203 06:45:23.736000 4158027 torch/_inductor/debug.py:587] [0/0] model__0_forward_1 debug trace: /workspace/outputs/survey/train-retry/hf04/Ac/torchinductor/model__0_forward_1.0
+W1203 06:45:26.573000 4158027 torch/_inductor/debug.py:587] [0/0] model__0_backward_3 debug trace: /workspace/outputs/survey/train-retry/hf04/Ac/torchinductor/model__0_backward_3.1

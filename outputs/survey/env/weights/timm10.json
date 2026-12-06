@@ -1,0 +1,16 @@
+{
+ "id": "timm10",
+ "lib": "timm",
+ "name": "semnasnet_075.rmsp_in1k",
+ "kind": "CNN",
+ "freeze": false,
+ "time": 1796280041.402607,
+ "files": {
+  "model.safetensors": "54c298046de209655b07e68b75e076b95b7f5c17dcff5541175a260e04dda113"
+ },
+ "repo": "timm/semnasnet_075.rmsp_in1k",
+ "rev": "18a7cb0bcb891cc1d3784237e7e65e5d2d46b8b2",
+ "weights": "model.safetensors",
+ "ready": true,
+ "elapsed": 6.5284764766693115
+}

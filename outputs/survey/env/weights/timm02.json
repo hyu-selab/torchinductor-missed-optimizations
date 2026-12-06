@@ -1,0 +1,16 @@
+{
+ "id": "timm02",
+ "lib": "timm",
+ "name": "lcnet_050.ra2_in1k",
+ "kind": "CNN",
+ "freeze": false,
+ "time": 1796279925.8929555,
+ "files": {
+  "model.safetensors": "d4f14612fea88f058cbd73123ebc8b5ed17d12a66d158dc93668af16d62fd3a9"
+ },
+ "repo": "timm/lcnet_050.ra2_in1k",
+ "rev": "7d724d70bd001f453d812e733aa9b1931a69f6c2",
+ "weights": "model.safetensors",
+ "ready": true,
+ "elapsed": 6.051123142242432
+}

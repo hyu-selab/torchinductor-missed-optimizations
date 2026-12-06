@@ -1,0 +1,16 @@
+{
+ "id": "timm07",
+ "lib": "timm",
+ "name": "edgenext_xx_small.in1k",
+ "kind": "CNN",
+ "freeze": false,
+ "time": 1796279959.4872444,
+ "files": {
+  "model.safetensors": "73c3aa9ed636622ddd270c9fd52f206ed1b5b46ba86ad1cb2ec508f4558da9e9"
+ },
+ "repo": "timm/edgenext_xx_small.in1k",
+ "rev": "e10d04b6e70f33cfb54ebd4bce2ede078f4c9ba2",
+ "weights": "model.safetensors",
+ "ready": true,
+ "elapsed": 4.241518259048462
+}

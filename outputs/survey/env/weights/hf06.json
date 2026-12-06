@@ -1,0 +1,17 @@
+{
+ "id": "hf06",
+ "lib": "hf",
+ "name": "albert/albert-base-v2",
+ "kind": "encoder",
+ "freeze": true,
+ "time": 1796279947.709188,
+ "files": {
+  "config.json": "f5b7ef285a15ebbc7043b23284e60ac6f6de8d0a6051e282dfdf81da9351dc03",
+  "model.safetensors": "d24c30ec641e40087eed68adf958afe2dab0432790ec3ffa88b31ce773ae33eb"
+ },
+ "repo": "albert/albert-base-v2",
+ "rev": "8e2f239c5f8a2c0f253781ca60135db913e5c80c",
+ "weights": "model.safetensors",
+ "ready": true,
+ "elapsed": 19.420836925506592
+}

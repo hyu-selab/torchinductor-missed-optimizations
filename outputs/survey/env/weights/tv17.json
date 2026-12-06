@@ -1,0 +1,15 @@
+{
+ "id": "tv17",
+ "lib": "tv",
+ "name": "swin_t",
+ "kind": "ViT/hybrid",
+ "freeze": false,
+ "time": 1796280210.7015975,
+ "files": {
+  "state.pth": "704ceda373461b0a224fcdddd75cd2a5e9f8064512ed47adbddef7f343fd147b"
+ },
+ "url": "https://download.pytorch.org/models/swin_t-704ceda3.pth",
+ "enum": "Swin_T_Weights.IMAGENET1K_V1",
+ "ready": true,
+ "elapsed": 40.966052293777466
+}

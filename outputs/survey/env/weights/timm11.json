@@ -1,0 +1,16 @@
+{
+ "id": "timm11",
+ "lib": "timm",
+ "name": "cait_xxs24_224.fb_dist_in1k",
+ "kind": "ViT/hybrid",
+ "freeze": false,
+ "time": 1796280057.3298352,
+ "files": {
+  "model.safetensors": "396b92244e28808d4bd719d7e7a9d7ca13ac903686ed4d218504a40a4d70080c"
+ },
+ "repo": "timm/cait_xxs24_224.fb_dist_in1k",
+ "rev": "9ad79270f9b75b6d9f2afb74a94e38046eae7f83",
+ "weights": "model.safetensors",
+ "ready": true,
+ "elapsed": 16.29478168487549
+}

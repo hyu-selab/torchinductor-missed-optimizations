@@ -1,0 +1,15 @@
+{
+ "id": "tv15",
+ "lib": "tv",
+ "name": "googlenet",
+ "kind": "CNN",
+ "freeze": false,
+ "time": 1796280162.9489348,
+ "files": {
+  "state.pth": "1378be20a8e875cf1568b8a71654e704449655e34711a959a38b04fb34905cef"
+ },
+ "url": "https://download.pytorch.org/models/googlenet-1378be20.pth",
+ "enum": "GoogLeNet_Weights.IMAGENET1K_V1",
+ "ready": true,
+ "elapsed": 18.7076678276062
+}

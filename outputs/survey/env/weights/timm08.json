@@ -1,0 +1,16 @@
+{
+ "id": "timm08",
+ "lib": "timm",
+ "name": "ghostnet_100.in1k",
+ "kind": "CNN",
+ "freeze": false,
+ "time": 1796279967.1305532,
+ "files": {
+  "model.safetensors": "8efbcf55d97872c828768b096d4ebebc51f8b7e29623fd3b3933d78cc230e2e2"
+ },
+ "repo": "timm/ghostnet_100.in1k",
+ "rev": "e524c2ee5d5a9412f802ce38ff895aba07b30910",
+ "weights": "model.safetensors",
+ "ready": true,
+ "elapsed": 15.162380695343018
+}

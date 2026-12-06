@@ -1,0 +1,16 @@
+{
+ "id": "timm05",
+ "lib": "timm",
+ "name": "convnext_atto.d2_in1k",
+ "kind": "CNN",
+ "freeze": false,
+ "time": 1796279946.0844646,
+ "files": {
+  "model.safetensors": "0f70bc49f1896c8c15af857d2d1d418abfaf097a62b4e29a35e6e65b752f5953"
+ },
+ "repo": "timm/convnext_atto.d2_in1k",
+ "rev": "435c0a8d02d5b872e90c8cde36887465982cb399",
+ "weights": "model.safetensors",
+ "ready": true,
+ "elapsed": 18.48931622505188
+}

@@ -1,0 +1,15 @@
+{
+ "id": "tv01",
+ "lib": "tv",
+ "name": "resnet18",
+ "kind": "CNN",
+ "freeze": false,
+ "time": 1796279923.9993365,
+ "files": {
+  "state.pth": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec"
+ },
+ "url": "https://download.pytorch.org/models/resnet18-f37072fd.pth",
+ "enum": "ResNet18_Weights.IMAGENET1K_V1",
+ "ready": true,
+ "elapsed": 9.92028284072876
+}

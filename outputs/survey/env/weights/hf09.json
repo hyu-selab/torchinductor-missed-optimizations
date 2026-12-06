@@ -1,0 +1,17 @@
+{
+ "id": "hf09",
+ "lib": "hf",
+ "name": "Helsinki-NLP/opus-mt-en-de",
+ "kind": "encoder-decoder",
+ "freeze": true,
+ "time": 1796280031.036881,
+ "files": {
+  "config.json": "41c7890e6f6c1f72c5c626569cfe739a8362080940edbb1747f25173f541653b",
+  "pytorch_model.bin": "da068344b1b0c20e6d4a8f77f48e06646b90d679029006b18579e68977206bdd"
+ },
+ "repo": "Helsinki-NLP/opus-mt-en-de",
+ "rev": "6183067f769a302e3861815543b9f312c71b0ca4",
+ "weights": "pytorch_model.bin",
+ "ready": true,
+ "elapsed": 179.66428518295288
+}

@@ -1,0 +1,6 @@
+Collecting timm
+  Downloading timm-1.0.31-py3-none-any.whl.metadata (42 kB)
+Downloading timm-1.0.31-py3-none-any.whl (2.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.8/2.8 MB 11.4 MB/s eta 0:00:00
+Installing collected packages: timm
+Successfully installed timm-1.0.31

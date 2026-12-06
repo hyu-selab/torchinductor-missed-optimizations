@@ -1,0 +1,5 @@
+index, name, uuid, memory.total [MiB], memory.free [MiB], utilization.gpu [%], driver_version, temperature.gpu, pstate
+0, NVIDIA RTX PRO 4500 Blackwell, GPU-index-0, 32623 MiB, 32126 MiB, 0 %, 595.99.02, 29, P8
+1, NVIDIA RTX PRO 4500 Blackwell, GPU-index-1, 32623 MiB, 32126 MiB, 0 %, 595.99.02, 29, P8
+2, NVIDIA RTX PRO 4500 Blackwell, GPU-index-2, 32623 MiB, 32126 MiB, 0 %, 595.99.02, 28, P8
+3, NVIDIA RTX PRO 4500 Blackwell, GPU-index-3, 32623 MiB, 32126 MiB, 0 %, 595.99.02, 29, P8

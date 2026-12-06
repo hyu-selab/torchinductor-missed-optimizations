@@ -1,0 +1,15 @@
+{
+ "id": "tv09",
+ "lib": "tv",
+ "name": "resnext50_32x4d",
+ "kind": "CNN",
+ "freeze": false,
+ "time": 1796279982.2934508,
+ "files": {
+  "state.pth": "1a0047aaa8b5f4685983624fae23f335fb44c300dd448d80ed9ed34ba584546d"
+ },
+ "url": "https://download.pytorch.org/models/resnext50_32x4d-1a0047aa.pth",
+ "enum": "ResNeXt50_32X4D_Weights.IMAGENET1K_V2",
+ "ready": true,
+ "elapsed": 48.74253511428833
+}

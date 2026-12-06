@@ -1,0 +1,16 @@
+{
+ "id": "timm01",
+ "lib": "timm",
+ "name": "mobilevit_xxs.cvnets_in1k",
+ "kind": "ViT/hybrid",
+ "freeze": false,
+ "time": 1796279923.9999402,
+ "files": {
+  "model.safetensors": "3b720d6c98b8fe845554c66b1dae95c15bc44444b117303df4c8cc7f2296a3b8"
+ },
+ "repo": "timm/mobilevit_xxs.cvnets_in1k",
+ "rev": "2c62d71504c6fbba9bb322f728586c4a235e5fa4",
+ "weights": "model.safetensors",
+ "ready": true,
+ "elapsed": 2.814546585083008
+}

@@ -1,0 +1,15 @@
+{
+ "id": "hf00",
+ "lib": "hf",
+ "name": "google/mobilebert-uncased",
+ "kind": "encoder",
+ "freeze": true,
+ "time": 1796279923.9980674,
+ "files": {
+  "config.json": "02ec0540a16fac5fc3217d1d4815a208001f24aed1134391ff6d3ded04173459",
+  "pytorch_model.bin": "e3468adf28d7c30a6105f8704d199510c7c238484f2fe0fa9b6242b5b0e6a53c"
+ },
+ "local": "work/model/checkpoint",
+ "ready": true,
+ "elapsed": 0.11586856842041016
+}

@@ -1,0 +1,17 @@
+{
+ "id": "hf11",
+ "lib": "hf",
+ "name": "EleutherAI/pythia-70m",
+ "kind": "decoder",
+ "freeze": true,
+ "time": 1796280073.625099,
+ "files": {
+  "config.json": "002050231a9b1ec3ac77aa6b9b3bbdc4d923f4068a7dd33b8da72a9bd6ad9a43",
+  "model.safetensors": "ebfa4e2f18696ebd83716a0d39fe2c025f2ff8483f72a83ca59c475692fc9d15"
+ },
+ "repo": "EleutherAI/pythia-70m",
+ "rev": "a39f36b100fe8a5377810d56c3f4789b9c53ac42",
+ "weights": "model.safetensors",
+ "ready": true,
+ "elapsed": 57.00563716888428
+}

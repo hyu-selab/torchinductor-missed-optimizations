@@ -1,0 +1,15 @@
+{
+ "id": "tv10",
+ "lib": "tv",
+ "name": "resnet34",
+ "kind": "CNN",
+ "freeze": false,
+ "time": 1796280031.934447,
+ "files": {
+  "state.pth": "b627a593bcbe140c234610266fe4f8ae95ea42fc881d091c9b6052e6b1d0590f"
+ },
+ "url": "https://download.pytorch.org/models/resnet34-b627a593.pth",
+ "enum": "ResNet34_Weights.IMAGENET1K_V1",
+ "ready": true,
+ "elapsed": 21.203209161758423
+}

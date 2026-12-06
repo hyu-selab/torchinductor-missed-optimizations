@@ -1,0 +1,16 @@
+{
+ "id": "timm12",
+ "lib": "timm",
+ "name": "pit_ti_224.in1k",
+ "kind": "ViT/hybrid",
+ "freeze": false,
+ "time": 1796280136.1327782,
+ "files": {
+  "model.safetensors": "61521301637b9cdc4b8728a5c86f64d79d9945a7226487004f8ce1e72ad3207f"
+ },
+ "repo": "timm/pit_ti_224.in1k",
+ "rev": "c04b525c26f6d380afc7d0935095d9954bcd240b",
+ "weights": "model.safetensors",
+ "ready": true,
+ "elapsed": 6.513853549957275
+}

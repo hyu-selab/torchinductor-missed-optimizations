@@ -1,0 +1,4 @@
+export PYTHONPATH="$PWD/work/survey/deps:$PWD/work/vision-follow/deps:$PWD/work/model/deps"
+export PYTHONDONTWRITEBYTECODE=1 HF_HOME="$PWD/work/survey/hf" TORCH_HOME="$PWD/work/survey/torch"
+export TORCHINDUCTOR_CACHE_DIR="$PWD/work/survey/cache" TRITON_CACHE_DIR="$PWD/work/survey/triton"
+export PYTHONUNBUFFERED=1 TORCHINDUCTOR_COMPILE_THREADS=3 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 HF_HUB_DISABLE_PROGRESS_BARS=1

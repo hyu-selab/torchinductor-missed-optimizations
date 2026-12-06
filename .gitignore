@@ -1,0 +1,11 @@
+/build/
+/runs/
+/.venv*/
+__pycache__/
+*.py[cod]
+*.safetensors
+*.pth
+*.pt
+*.bin
+.env
+.DS_Store

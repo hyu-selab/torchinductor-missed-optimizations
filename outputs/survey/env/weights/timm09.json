@@ -1,0 +1,16 @@
+{
+ "id": "timm09",
+ "lib": "timm",
+ "name": "repghostnet_050.in1k",
+ "kind": "CNN",
+ "freeze": false,
+ "time": 1796280024.368049,
+ "files": {
+  "model.safetensors": "1113b67dd8459afa557de736b0aeab9bc07d6f6867b945fdb517608a207165d4"
+ },
+ "repo": "timm/repghostnet_050.in1k",
+ "rev": "9c537efdcc831135597f3fb1055f389a70d396da",
+ "weights": "model.safetensors",
+ "ready": true,
+ "elapsed": 7.565897703170776
+}

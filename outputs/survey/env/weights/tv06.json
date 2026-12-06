@@ -1,0 +1,15 @@
+{
+ "id": "tv06",
+ "lib": "tv",
+ "name": "mobilenet_v3_small",
+ "kind": "CNN",
+ "freeze": false,
+ "time": 1796279947.6869981,
+ "files": {
+  "state.pth": "047dcff4addef86ea5bc2eff13c9614dc11f47ab1160d0a71a25e7db994f4e1f"
+ },
+ "url": "https://download.pytorch.org/models/mobilenet_v3_small-047dcff4.pth",
+ "enum": "MobileNet_V3_Small_Weights.IMAGENET1K_V1",
+ "ready": true,
+ "elapsed": 0.021772384643554688
+}

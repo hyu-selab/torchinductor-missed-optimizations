@@ -1,0 +1,308 @@
+fx_passes/freezing_patterns.py 20757e52df9229cd7b1752ab41df1227de262861fc00a1ebc805f8a7866a4ef8
+  172     def check_concat_weights(match):
+  173         is_cpu = match.kwargs["inp"].meta["val"].is_cpu
+  174         if is_cpu and not config.cpp.enable_concat_linear:
+  175             return False
+  176 
+  177         weight_inputs = ["w1", "w2"]
+  178         if "w3" in match.kwargs:
+  179             weight_inputs.append("w3")
+  180 
+  181         equal_shape_inputs = [weight_inputs]
+  182 
+  183         if "b1" in match.kwargs:
+  184             bias_inputs = ["b1", "b2"]
+  185             if "b3" in match.kwargs:
+  186                 bias_inputs.append("b3")
+  187 
+  188             equal_shape_inputs.append(bias_inputs)
+  189 
+  190         for equal_shape_group in equal_shape_inputs:
+  191             inps = [match.kwargs[name] for name in equal_shape_group]
+  192 
+  193             if not all(
+  194                 inp.op == "get_attr"
+  195                 and inp.meta["val"].shape[:-1] == inps[0].meta["val"].shape[:-1]
+  196                 for inp in inps
+  197             ):
+  198                 return False
+  199         return True
+  200 
+  248     def matmul_fuse_pattern_two(inp, w1, w2):
+  249         return (inp @ w1, inp @ w2)
+  250 
+  251     def matmul_replacement_two(inp, w1, w2):
+  252         weights = (w1, w2)
+  253         cat_t = torch.cat(weights, dim=1)
+  254         mm = inp @ cat_t
+  255         return mm.split([w.size(1) for w in weights], dim=1)
+  256 
+  257     register_replacement(
+  258         # pyrefly: ignore [bad-argument-type]
+  259         matmul_fuse_pattern_two,
+  260         # pyrefly: ignore [bad-argument-type]
+  261         matmul_replacement_two,
+  262         [val(), val(), val()],
+  263         # pyrefly: ignore [bad-argument-type]
+  264         fwd_only,
+  265         # pyrefly: ignore [bad-argument-type]
+  266         pass_patterns[0],
+  267         extra_check=check_concat_weights,
+  268         exclusive_arg_names=("w1", "w2"),
+  269     )
+  270 
+  271     def addmm_fuse_pattern_second(inp, w1, w2, w3, b1, b2, b3):
+  272         return (
+  273             aten.addmm(b1, inp, w1),
+  274             aten.addmm(b2, inp, w2),
+  275             aten.addmm(b3, inp, w3),
+  276         )
+  277 
+  278     def addmm_fuse_replacement_second(inp, w1, w2, w3, b1, b2, b3):
+  279         weights = (w1, w2, w3)
+  280         cat_w = torch.cat(weights, dim=1)
+  281         cat_b = torch.cat((b1, b2, b3))
+  282         return aten.addmm(cat_b, inp, cat_w).split([w.size(1) for w in weights], dim=1)
+  283 
+  284     register_replacement(
+  285         # pyrefly: ignore [bad-argument-type]
+fx_passes/post_grad.py 47eaeffd6503e7e322327cf4eaec13cca25a39cb03bf16f1a49fa0ee77ee6590
+ 2082 def should_prefer_unfused_addmm(match):
+ 2083     inp = match.kwargs["inp"]
+ 2084     if not is_gpu(inp.meta["val"].device.type):
+ 2085         return False
+ 2086     if match.output_node().meta.get(_PRESERVE_FLEX_GEMM_GEMM_OP):
+ 2087         return False
+ 2088     mat1, mat2 = match.args
+ 2089     inp_val = inp.meta["val"]
+ 2090     mat1_val = mat1.meta["val"]
+ 2091     mat2_val = mat2.meta["val"]
+ 2092     if inp_val.dtype != mat1_val.dtype or inp_val.dtype != mat2_val.dtype:
+ 2093         return False
+ 2094     if inp_val.device != mat1_val.device or inp_val.device != mat2_val.device:
+ 2095         return False
+ 2096     beta = match.kwargs.get("beta", 1)
+ 2097     if inp_val.device.type != "cuda" and beta == 0:
+ 2098         mm_shape = mat1_val.shape[0], mat2_val.shape[1]
+ 2099         if not is_expandable_to(inp_val.shape, mm_shape):
+ 2100             return False
+ 2101 
+ 2102     output = match.output_node()
+ 2103     if not _is_bias_like_addmm_input(inp, output):
+ 2104         return False
+ 2105     return all(is_pointwise_use(use) for use in output.users)
+ 2106 
+ 2212 def is_valid_addmm_fusion(match):
+ 2213     if any(
+ 2214         node.target is aten.mm.default and node.meta.get(_PRESERVE_FLEX_GEMM_GEMM_OP)
+ 2215         for node in match.nodes
+ 2216     ):
+ 2217         return False
+ 2218 
+ 2219     mat1, mat2 = match.args
+ 2220     inp = match.kwargs["inp"]
+ 2221 
+ 2222     if not (
+ 2223         isinstance(inp, torch.fx.Node) and isinstance(inp.meta["val"], torch.Tensor)
+ 2224     ):
+ 2225         return False  # Input is a number
+ 2226 
+ 2227     in_shape = inp.meta["val"].shape
+ 2228     mm_shape = mat1.meta["val"].shape[0], mat2.meta["val"].shape[1]
+ 2229     matched = is_expandable_to(in_shape, mm_shape)
+ 2230     if not matched:
+ 2231         return False  # Shape mismatch
+ 2232 
+ 2233     inp_dtype = inp.meta["val"].dtype
+ 2234 
+ 2235     # aten cublas integration assumes equal dtypes
+ 2236     if inp_dtype != mat1.meta["val"].dtype or inp_dtype != mat2.meta["val"].dtype:
+ 2237         return False
+ 2238 
+ 2239     return not should_prefer_unfused_addmm(match)
+ 2240 
+ 2241 
+ 2242 @register_graph_pattern(
+ 2243     CallFunction(
+ 2244         aten.add,
+ 2245         CallFunction(aten.mm, Arg(), Arg()),
+ 2246         KeywordArg("inp"),
+ 2247     ),
+ 2248     # pyrefly: ignore [bad-argument-type]
+ 2249     pass_dict=pass_patterns[2],
+ 2250     extra_check=is_valid_addmm_fusion,
+ 2251 )
+ 2252 @register_graph_pattern(
+ 2253     CallFunction(
+ 2254         aten.add,
+ 2255         KeywordArg("inp"),
+ 2256         CallFunction(aten.mm, Arg(), Arg()),
+ 2257     ),
+ 2258     # pyrefly: ignore [bad-argument-type]
+ 2259     pass_dict=pass_patterns[2],
+ 2260     extra_check=is_valid_addmm_fusion,
+ 2261 )
+ 2262 def addmm(match, mat1, mat2, *, inp):
+ 2263     def repl(inp, mat1, mat2):
+ 2264         return aten.addmm(inp, mat1, mat2)
+ 2265 
+ 2266     match.replace_by_example(repl, [inp, mat1, mat2])
+ 2267 
+kernel/conv.py 04cfc86ac8a138cabe0005898e4f969a03b8c415e81481e3de82d6a965021a74
+  450 def convolution(
+  451     x: TensorBox,
+  452     weight: TensorBox,
+  453     bias: TensorBox | None,
+  454     stride: Sequence[int],
+  455     padding: Sequence[int],
+  456     dilation: Sequence[int],
+  457     transposed: bool,
+  458     output_padding: Sequence[int],
+  459     groups: int,
+  460 ):
+  461     """Lower aten.convolution using Inductor convolution kernels or fallbacks."""
+  462     stride = tuple(stride)
+  463     padding = tuple(padding)
+  464     dilation = tuple(dilation)
+  465     output_padding = tuple(output_padding)
+  466     if not isinstance(groups, int):
+  467         groups = V.graph.sizevars.guard_int(groups)
+  468     if not isinstance(groups, int):
+  469         raise AssertionError(f"Expected int for groups, got {type(groups)}")
+  470 
+  471     # Need use hint for triton template since the template does not
+  472     # work with a dynamic shape.
+  473     #
+  474     # Dilation must also be guarded for transposed convolutions because the
+  475     # backward-input template substitutes DILATION_H/W as tl.constexpr.
+  575         x = ir.ExternKernel.require_channels_last(x)  # type: ignore[assignment]
+  576         # TODO maybe we can convert weights to channels last just once before
+  577         # running the model.
+  578         weight = ir.ExternKernel.require_channels_last(weight)  # type: ignore[assignment]
+  579         layout = conv_layout(x, weight, None, **kwargs)
+  580     else:
+  581         layout = conv_layout(x, weight, None, **kwargs)
+  582         # TODO: This does not guard on the stride order decision,
+  583         # shall we use optimization_hint to handle unbacked?
+  584         req_stride_order = ir.get_stride_order(
+  585             V.graph.sizevars.guarding_hints_or_throw(layout.stride)
+  586         )
+  587         x = ir.ExternKernel.require_stride_order(x, req_stride_order)  # type: ignore[assignment]
+  588         weight = ir.ExternKernel.require_stride_order(weight, req_stride_order)  # type: ignore[assignment]
+  589 
+  590     ordered_kwargs_for_cpp_kernel = [
+  591         "stride",
+  592         "padding",
+  593         "dilation",
+  594         "transposed",
+  595         "output_padding",
+  596         "groups",
+  597     ]
+  598     if bias is None:
+  599         args = [x, weight]
+  600         kwargs["bias"] = None  # type: ignore[typeddict-unknown-key]
+  601         ordered_kwargs_for_cpp_kernel.insert(0, "bias")
+  602     else:
+  603         bias = ir.ExternKernel.realize_input(bias)  # type: ignore[assignment]
+  604         if bias is None:
+  605             raise AssertionError("bias must not be None after realize_input")
+lowering.py 41293d559269f4a6c4d4aa13bd5a2b804bc356ca9ecf7cd6dcb0eb9eff796efb
+  734 def make_pointwise(
+  735     fn: Callable[..., Any],
+  736     override_return_dtype: torch.dtype | None = None,
+  737     override_device: torch.device | None = None,
+  738     override_fn_when_input_bool: Callable[..., Any] | None = None,
+  739     allow_alpha: bool = False,
+  740     use_fma_for_alpha: bool = False,
+  741     triton_fallback: Callable[..., _T] | None = None,
+  742     round_scalars_to_tensor_dtype: bool = False,
+  743 ) -> Callable[..., TensorBox | _T]:
+  744     """Wraps a pointwise fn and returns a function representing the pointwise in
+  745     the define-by-run IR."""
+  746 
+  747     def inner(*inputs: Any, alpha=None) -> TensorBox | _T:  # noqa: docstring_linter
+  748         if triton_fallback is not None and any(
+ 7415     else:
+ 7416         new_size = kept_sizes
+ 7417 
+ 7418     inner_loader = x.make_loader()
+ 7419     return dict(
+ 7420         device=x.get_device(),
+ 7421         dst_dtype=override_return_dtype or x.get_dtype(),
+ 7422         src_dtype=x.get_dtype(),
+ 7423         inner_fn=loader,
+ 7424         ranges=new_size,
+ 7425         reduction_ranges=reduced_sizes,
+ 7426     )
+ 7427 
+ 7428 
+ 7429 def make_reduction(
+ 7430     reduction_type: ReductionType,
+ 7431     override_return_dtype=None,
+ 7432     *,
+ 7433     strict_reduction: bool = False,
+ 7434 ) -> Callable[..., TensorBox]:
+ 7435     def inner(x, axis=None, keepdims=False, *, dtype=None) -> TensorBox:
+ 7436         # For argmax/argmin on boolean tensors, cast to int32 first to ensure
+ 7437         # correct comparison. Boolean comparisons can produce incorrect indices
+ 7438         # on multiple backends (Triton, CPU, etc.).
+ 7439         # See https://github.com/pytorch/pytorch/issues/174069
+ 7440         # and https://github.com/pytorch/pytorch/issues/184893
+ 7441         if reduction_type in ("argmax", "argmin") and x.get_dtype() == torch.bool:
+ 7442             x = to_dtype(x, torch.int32)
+ 7443         kwargs = _make_reduction_inner(
+ 7444             x,
+ 7445             axis=axis,
+ 7446             keepdims=keepdims,
+ 7447             dtype=dtype,
+ 7448             override_return_dtype=override_return_dtype,
+ 7449             reduction_type=reduction_type,
+ 7450         )
+ 7451         result = Reduction.create(
+ 7452             reduction_type=reduction_type,
+ 7453             input_node=x,
+ 7454             strict_reduction=strict_reduction,
+ 7455             **kwargs,
+ 7456         )
+ 7457         if isinstance(
+ 7458             result.data.data,  # type: ignore[attr-defined, attr-type, union-attr]
+ 7459             Reduction,
+ 7460         ):  # Only realize if reduction isn't unrolled
+ 7461             result.realize()
+ 7462         return result
+ 7463 
+ 7464     return inner
+ 8076 @register_lowering([aten.sum, prims.sum])
+ 8077 def sum_(x, axis=None, keepdims=False, *, dtype=None):
+ 8078     strict_reduction = _strict_reduction_layout_eligible(axis, dtype)
+ 8079     if (
+ 8080         is_integer_dtype(x.get_dtype()) or is_boolean_dtype(x.get_dtype())
+ 8081     ) and dtype is None:
+ 8082         dtype = torch.int64
+ 8083 
+ 8084     fn = make_reduction(
+ 8085         "sum", override_return_dtype=dtype, strict_reduction=strict_reduction
+ 8086     )
+ 8087     return fn(x, axis, keepdims, dtype=dtype)
+ 8088 
+ 8089 
+ 8090 fallback_cumsum = fallback_handler(aten.cumsum.default)
+ 8091 fallback_cumprod = fallback_handler(aten.cumprod.default)
+ 8092 fallback_logcumsumexp = fallback_handler(aten.logcumsumexp.default)
+ 8093 fallback_cummax = fallback_handler(aten.cummax.default)
+ 8094 fallback_cummin = fallback_handler(aten.cummin.default)
+ 8095 
+ 8096 
+ir.py 710bb5bcbab1b4fb7dff4900bef5a865c84f73abc85babf45579ba25a9d13ff4
+ 1250 
+ 1251 @ir_dataclass
+ 1252 class Pointwise(Loops):
+ 1253     def make_loader(self) -> Callable[[Sequence[Expr]], OpsValue]:
+ 1254         # Make zero-element loops into a no-op
+ 1255         if self.is_zero_elements():
+ 1256             return partial(nop_loader_fn, dtype=self.dtype)
+ 1257 
+ 1258         return self.inner_fn
+ 1259 
+ 1260     def __str__(self) -> str:
+ 1261         return self._to_str(("ranges",))

@@ -1,0 +1,15 @@
+{
+ "id": "tv14",
+ "lib": "tv",
+ "name": "mnasnet1_0",
+ "kind": "CNN",
+ "freeze": false,
+ "time": 1796280154.9862714,
+ "files": {
+  "state.pth": "f206786ef8a6d33af1091698bd667528dd506020f45e65bc4d4f00ce4e9990f0"
+ },
+ "url": "https://download.pytorch.org/models/mnasnet1.0_top1_73.512-f206786ef8.pth",
+ "enum": "MNASNet1_0_Weights.IMAGENET1K_V1",
+ "ready": true,
+ "elapsed": 3.513767957687378
+}

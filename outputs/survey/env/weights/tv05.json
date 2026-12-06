@@ -1,0 +1,15 @@
+{
+ "id": "tv05",
+ "lib": "tv",
+ "name": "squeezenet1_1",
+ "kind": "CNN",
+ "freeze": false,
+ "time": 1796279946.07338,
+ "files": {
+  "state.pth": "b8a52dc049b60e4b6ab68ad0df457362afab8b6304b2febdc1650a5dab4d7e7b"
+ },
+ "url": "https://download.pytorch.org/models/squeezenet1_1-b8a52dc0.pth",
+ "enum": "SqueezeNet1_1_Weights.IMAGENET1K_V1",
+ "ready": true,
+ "elapsed": 0.010737419128417969
+}
